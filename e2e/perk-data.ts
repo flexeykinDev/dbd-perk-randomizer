@@ -7,8 +7,10 @@
 // against a UI that is behaving correctly, which is a false alarm pointing
 // at the wrong place.
 import perksJson from "../data/perks.json";
+import names from "../data/game-names.json";
 import { isAvailable } from "../lib/availability";
 
-export const perks = (perksJson as { availableFrom?: string }[]).filter((p) =>
-  isAvailable(p),
-) as (typeof perksJson)[number][];
+const labels: Record<string, { ru: string; en: string }> = names;
+export const perks = perksJson
+  .filter(p => isAvailable(p as { availableFrom?: string }))
+  .map(p => ({ ...p, name: labels[p.slug] ?? p.name }));

@@ -281,17 +281,18 @@ test("text clears WCAG AA in every theme", async ({ page }) => {
  * addedAt forward cannot quietly turn this into a test of the unbadged case.
  */
 test("every card in a build shares its top and bottom edge", async ({ browser }) => {
-  const newest = perkData
+  const killers = perkData
     .filter((p) => p.role === "killer")
-    .map((p) => new Date(p.addedAt).getTime())
-    .sort((a, b) => b - a)[0];
+    .sort((a, b) => Date.parse(b.addedAt) - Date.parse(a.addedAt));
+  const newest = Date.parse(killers[0].addedAt);
   // One day after the newest perk was first seen: inside the 30-day window
   // whatever the data says today.
   const insideNewWindow = new Date(newest + 24 * 60 * 60 * 1000);
 
   const page = await browser.newPage();
   await page.clock.setFixedTime(insideNewWindow);
-  await page.goto("/?role=killer");
+  const slugs = [killers[0], ...killers.slice(-3)].map(p => p.slug);
+  await page.goto("/?role=killer&perks=" + slugs.join(","));
   await expect(page.locator("[data-perk-card]")).toHaveCount(4);
 
   async function measure() {
@@ -323,16 +324,8 @@ test("every card in a build shares its top and bottom edge", async ({ browser })
     return measure();
   }
 
-  let cards = await settledCards();
-  for (let roll = 0; roll < 15 && !cards.some((c) => c.badged); roll++) {
-    await page.getByRole("button", { name: "Сгенерировать новый билд" }).click();
-    cards = await settledCards();
-  }
-
-  expect(
-    cards.some((c) => c.badged),
-    "no NEW badge appeared in 15 rolls — the clock override is no longer inside the window",
-  ).toBe(true);
+  const cards = await settledCards();
+  expect(cards[0].badged, "the newest perk should carry the NEW badge").toBe(true);
   expect(cards.every((c) => c.settled), "cards were still animating").toBe(true);
 
   const tops = cards.map((c) => c.top);

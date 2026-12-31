@@ -1488,7 +1488,7 @@ export function RandomizerBoard() {
            title carries where it comes from, for anyone who wonders why the
            line appears on some rolls and not others. */
         <p
-          className="min-h-[1.0625rem] text-hint text-muted"
+          className="build-theme min-h-[1.0625rem] text-hint text-muted"
           /* Empty, it is a spacer — not something to read out as a blank line
              or to offer a tooltip that explains nothing. */
           aria-hidden={!buildTheme}

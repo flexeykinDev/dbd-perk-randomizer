@@ -50,7 +50,7 @@ test.describe("DBD randomizer", () => {
   }) => {
     await page.goto("/");
     await expect(
-      page.getByRole("heading", { name: "Dead by Daylight" }),
+      page.getByRole("heading", { name: "Случайный билд", level: 1 }),
     ).toBeVisible();
 
     const perkGrid = page.locator("main");
@@ -58,7 +58,8 @@ test.describe("DBD randomizer", () => {
 
     // Role toggle switches the pool.
     await page.getByRole("button", { name: "Убийца" }).click();
-    await expect(page.getByText("Случайный билд для убийцы")).toBeVisible();
+    await expect(page.getByRole("button", { name: "Убийца", exact: true })).toHaveAttribute("aria-pressed", "true");
+    await expect(page.locator('[data-perk-card] img[src*="/perks/killer/"]')).toHaveCount(4);
 
     // Regenerating updates the shareable URL query string (compact scheme:
     // r=<role short code>, p=<comma-separated short perk IDs> — see
@@ -1380,8 +1381,8 @@ test.describe("Preset builds", () => {
     await page.getByRole("button", { name: /^Тихий выживший/ }).click();
 
     await expect.poll(() => liveBuild(page)).toEqual([
-      "Железная воля",
-      "Городской бег",
+      "Железная Воля",
+      "Городской Бег",
       "Искажение",
       "Легковес",
     ]);
@@ -1410,7 +1411,7 @@ test.describe("Preset builds", () => {
   test("Generate replaces a preset with a fresh random build", async ({ page }) => {
     await openPresets(page);
     await page.getByRole("button", { name: /^Охота на тотемы/ }).click();
-    await expect.poll(async () => (await liveBuild(page))[0]).toBe("Мелкая дичь");
+    await expect.poll(async () => (await liveBuild(page))[0]).toBe("Мелкая Дичь");
 
     await page
       .getByRole("button", { name: "Сгенерировать новый билд" })
@@ -1775,7 +1776,8 @@ test.describe("Shortcut discoverability", () => {
     // appended here — a legend grows with every shortcut, a label does not.
     await page.goto("/?role=survivor");
     await expect(page.locator("[data-perk-card]")).toHaveCount(4);
-    const keys = await page.locator("kbd").allInnerTexts();
+    await expect(page.locator(".board-roll kbd")).toHaveText("Space");
+    const keys = await page.locator("kbd:not([aria-hidden])").allInnerTexts();
     expect(keys.map((k) => k.trim())).toEqual(["Space", "C", "S"]);
   });
 });
@@ -1796,7 +1798,9 @@ test.describe("Role from the URL", () => {
     test(`${url} opens ${expected}`, async ({ page }) => {
       await page.goto(url);
       await expect(page.locator("[data-perk-card]").first()).toBeVisible();
-      await expect(page.locator("main")).toContainText(`для ${expected}`);
+      const side = expected === "убийцы" ? "killer" : "survivor";
+      await expect(page.locator(".build-board")).toHaveAttribute("data-side", side);
+      await expect(page.locator(`[data-perk-card] img[src*="/perks/${side}/"]`)).toHaveCount(4);
     });
   }
 
@@ -1816,6 +1820,6 @@ test.describe("Role from the URL", () => {
   test("an unknown role is ignored rather than obeyed", async ({ page }) => {
     await page.goto("/?r=zzz");
     await expect(page.locator("[data-perk-card]").first()).toBeVisible();
-    await expect(page.locator("main")).toContainText("для выжившего");
+    await expect(page.locator(".build-board")).toHaveAttribute("data-side", "survivor");
   });
 });

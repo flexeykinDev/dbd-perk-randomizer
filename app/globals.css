@@ -660,9 +660,9 @@ svg {
   border-radius: 8px;
   border-color: var(--color-border);
   background: radial-gradient(ellipse at 50% 40%,color-mix(in srgb,var(--side) 9%,var(--color-surface)),var(--color-surface) 78%);
-  box-shadow: none;
   justify-content:center;
 }
+.dbd-home [data-perk-card]:not(.ring-2):not(:focus-visible) { box-shadow: none; }
 .dbd-home [data-perk-card]:hover { border-color:var(--side); }
 .dbd-home [data-perk-card]::before {
   content:"";
@@ -678,7 +678,7 @@ svg {
 }
 .dbd-home [data-perk-card] img { position:relative; }
 .dbd-home .board-roll { border-radius:6px; box-shadow:none; }
-.dbd-home .build-board > p[aria-hidden="true"]:empty { display:none; }
+.dbd-home .build-board > p.build-theme { margin-block: -.65rem; }
 @media(max-width:639px) {
   .board-tools { gap:4px; justify-content:space-between; }
   .board-tools > button, .board-tools > div > button { padding-inline:6px; font-size:12px; }
