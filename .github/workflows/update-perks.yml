@@ -259,9 +259,6 @@ jobs:
         if: steps.worth.outputs.any == 'true'
         uses: peter-evans/create-pull-request@v8
         with:
-          # Belt and braces behind the check above: if the diff still comes
-          # out empty here, exit cleanly rather than erroring.
-          skip-when-empty: true
           commit-message: "chore: update DBD perk and loadout data from wiki"
           title: "Update DBD perk and loadout data"
           body-path: pr-body.md

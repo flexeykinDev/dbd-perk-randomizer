@@ -612,7 +612,11 @@ test("an add-on that does two things says both, downside included", () => {
   const cases: Array<[string, string, RegExp[]]> = [
     ["trapper-sack", "en", [/inventory/i, /only reset|no longer pick up/i]],
     ["lab-photo", "en", [/break/i, /no longer vault/i]],
-    ["never-sleep-pills", "en", [/\+\*\*10 seconds\*\*/, /4\.6/]],
+    // The wiki gives the penalty as a delta, the game gives the resulting speed.
+    ["never-sleep-pills", "en", [
+      /\+\*\*10 seconds\*\*/,
+      /reduces the starting movement speed of feral frenzy (?:to \*\*4\.6|by -\*\*0\.6) m\*\*\/s/i,
+    ]],
     ["rusty-shackles", "en", [/tripped/i, /Mud Phantasms/i]],
     ["unique-wedding-ring", "ru", [/ауры друг друга/i, /100 %/]],
   ];
