@@ -424,6 +424,9 @@
   "perk:killer/funny-business": "https://deadbydaylight.wiki.gg/images/T_UI_iconsPerks_FunnyBusiness.png?1cae32@256",
   "perk:killer/kill-spree": "https://deadbydaylight.wiki.gg/images/T_UI_iconsPerks_KillSpree.png?e91831@256",
   "perk:killer/laughingstock": "https://deadbydaylight.wiki.gg/images/T_UI_iconsPerks_Laughingstock.png?7d6fcf@256",
-  "character:Sienna": "https://deadbydaylight.wiki.gg/images/S55_SiennaShaw_Portrait.png?a390c7@256",
-  "character:Terrifier": "https://deadbydaylight.wiki.gg/images/K45_TheTerrifier_Portrait.png?4c56ab@256"
+  "character:Sienna": "https://deadbydaylight.wiki.gg/images/S55_SiennaShaw_Portrait.png?a8a189@256",
+  "character:Terrifier": "https://deadbydaylight.wiki.gg/images/K45_TheTerrifier_Portrait.png?4c56ab@256",
+  "perk:killer/gaining-steam": "https://deadbydaylight.wiki.gg/images/IconPerks_GainingSteam.png?e20dca@256",
+  "perk:killer/hex-eye-for-an-eye": "https://deadbydaylight.wiki.gg/images/IconPerks_HExEyeForAnEye.png?78d303@256",
+  "perk:killer/one-track-mind": "https://deadbydaylight.wiki.gg/images/IconPerks_OneTrackMind.png?acc675@256"
 }

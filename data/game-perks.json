@@ -1,0 +1,1343 @@
+{
+  "a-place-for-us": {
+    "ru": "Если лечите другого выжившего, вы оба получаете эффект «Ускользание».\nКогда завершаете лечение объекта одержимости, вы оба получаете эффект «Ускользание» на 20/25/30 сек.\nВ начале матча шанс, что убийца будет одержим вами, уменьшается.",
+    "en": "While healing another Survivor, you both gain Elusive.\nWhenever you finish healing the Obsession, you both gain Elusive for 20/25/30s.\nWhen the trial starts, you are less likely to be the Obsession."
+  },
+  "ace-in-the-hole": {
+    "ru": "Когда вы берете предмет из сундука:\nон будет иметь улучшение с уровнем редкости вплоть до «крайне редкого»;\nон с вероятностью 50/75/100% будет иметь улучшение с уровнем редкости вплоть до «необычного»;\nпри побеге вы сохраняете свои улучшения.",
+    "en": "Whenever you loot an item from a Chest, it will have:\nA Visceral or lower rarity add-on.\n50/75/100% chance for an Uncommon or lower rarity add-on.\nWhen you escape, you keep your add-ons."
+  },
+  "adrenaline": {
+    "ru": "Если вы смертельно или просто ранены в момент завершения ремонта всех генераторов, то мгновенно исцеляетесь. После этого игнорируется эффект «Усталость»:\nвы получаете 50% эффекта «Спешка» на 4 сек.;\nполучаете эффект «Усталость» на 60/50/40 сек.",
+    "en": "When all Generators are completed, if you are downed or injured, heal instantly. Then, ignoring Exhausted:\nYou gain 50% Haste for 4s.\nYou gain Exhausted for 60/50/40s."
+  },
+  "aftercare": {
+    "ru": "Вы и выжившие (до 1/2/3 чел.) видите ауры друг друга, когда:\nвы снимаете их или они снимают вас с крюка;\nполностью исцеляете их или они полностью исцеляют вас.\nЭффект длится, пока вы не окажетесь на крюке.",
+    "en": "You and up to 1/2/3 Survivors see each other's Auras whenever:\nYou unhook them, or they unhook you.\nYou finish healing them, or they finish healing you.\nThis effect lasts until you are hooked.",
+    "ruCore": "Ауры последних 1/2/3 выживших, с которыми вы взаимодействовали, открываются вам навсегда.\nВзаимодействия: вы сняли их с крюка, они сняли с крюка вас, вы вылечили их, они вылечили вас.\nЭти выжившие тоже видят вашу ауру.\nЭффект сбрасывается, когда вас вешают на крюк."
+  },
+  "alert": {
+    "ru": "Когда убийца ломает доску, разрушаемую стену или повреждает генератор:\nраздается звуковой сигнал;\nвы видите его ауру в течение 3/4/5 сек.",
+    "en": "Whenever the Killer breaks a Pallet or Breakable Wall, or damages a Generator:\nYou hear a sound cue.\nYou see their Aura for 3/4/5s."
+  },
+  "any-means-necessary": {
+    "ru": "Рядом с упавшей доской удерживайте кнопка активной способности 1 5/4/3 сек., чтобы вернуть ее на место.\nВы видите ауры упавших досок.",
+    "en": "While next to a Dropped Pallet, use Activatable Button 1 for 5/4/3s to reset it.\nYou see the Auras of Dropped Pallets."
+  },
+  "apocalyptic-ingenuity": {
+    "ru": "Обыскав или открыв сундуки 1 раз(а), вы можете встать рядом со сломанной доской и удерживать кнопка активной способности 1 в течение 3 сек., чтобы создать хрупкую доску.\nВы видите ауры сломанных досок в радиусе 24/28/32 м.",
+    "en": "After you rummage or unlock 1 Chest, while next to a Broken Pallet, use Activatable Button 1 for 3s to create a Fragile Pallet.\nWithin 24/28/32m, you see the Auras of Broken Pallets."
+  },
+  "appraisal": {
+    "ru": "В начале матча вы получаете жетоны (4 шт.).\nЗа 1 шт. можно обыскать пустой сундук. Так можно сделать до 2 раз.\nВы обыскиваете сундуки на 40/60/80% быстрее.",
+    "en": "When the trial starts, you earn 4 Tokens.\nSpend 1 Token to rummage an empty Chest, up to 2 times per Chest.\nYou rummage Chests 40/60/80% faster."
+  },
+  "autodidact": {
+    "ru": "Вы начинаете матч с жетонами (0 шт., максимум — 3/4/5), а ваши базовые проверки лечения приносят на 15% меньше прогресса.\nКогда вы лечитесь без аптечки:\nпроходя базовую проверку, вы получаете жетоны (1);\nза каждый жетон при каждой базовой проверке ваш прогресс увеличивается еще на 15%;\nотличные базовые проверки реакции недоступны.",
+    "en": "You start the trial with 0 Tokens, up to 3/4/5, and your good basic healing Skill Checks give 15% less progress.\nWhile healing another Survivor without a Med-Kit:\nWhenever you hit a basic Skill Check, you earn 1 token.\nWhenever you hit a basic Skill Check, for each Token, you gain 15% more progress.\nYou cannot get great basic Skill Checks."
+  },
+  "babysitter": {
+    "ru": "Когда вы снимаете выжившего с крюка:\nон получает 10% эффекта «Спешка» на 20/25/30 сек.;\nон не оставляет пятна крови в течение 20/25/30 сек.;\nне оставляет следы-трещины в течение 20/25/30 сек.;\nвы видите ауру убийцы на протяжении 8 сек.",
+    "en": "Whenever you unhook a Survivor:\nThey gain 10% Haste for 20/25/30s.\nThey leave no Pools of Blood for 20/25/30s.\nThey leave no Scratch Marks for 20/25/30s.\nYou see the Killer's Aura for 8s.",
+    "ruCore": "После спасения с крюка вы видите ауру убийцы 8 сек.\nСпасённый получает +10% к «Спешке» и не оставляет следов и крови 20/25/30 сек."
+  },
+  "background-player": {
+    "ru": "Когда убийца поднимает другого выжившего, если в течение 10 сек. вы побежите, то:\nполучите 50% эффекта «Спешка» на 5 сек.;\nполучите эффект «Усталость» на 30/25/20 сек.",
+    "en": "Whenever the Killer picks-up another Survivor, for the next 10s, when you start running:\nGain 50% Haste for 5s.\nGain Exhausted for 30/25/20s."
+  },
+  "bada-bada-boom": {
+    "ru": "После починки 20% генераторов, нажмите кнопка активной способности 2 возле окна, чтобы установить ловушку, действующую 40/50/60 сек. В течение этого времени все выжившие видят ауру этого окна.\nЕсли убийца выпрыгнет в это окно, ловушка взорвется и наложит на него 50% эффекта «Замедление» на 4 сек.",
+    "en": "After repairing 20% of Generators, while next to a Window, use Activatable Button 2 to trap it for 40/50/60s. All Survivors see that Window's Aura for that time.\nWhen the Killer vaults that Window, the trap explodes and they gain 50% Hindered for 4s."
+  },
+  "balanced-landing": {
+    "ru": "Когда вы падаете с высоты не менее 1,25 м:\nвы получаете 50% эффекта «Спешка» на 3 сек.;\nвы получаете эффект «Усталость» на 60/50/40 сек.;\nваше оглушение проходит на 75% быстрее;\nваши стоны от падения звучат на 100% тише.",
+    "en": "Whenever you fall from at least 1.25m:\nYou gain 50% Haste for 3s.\nYou gain Exhausted for 60/50/40s.\nYour stagger is 75% shorter.\nYour Grunts from falling are 100% quieter."
+  },
+  "bardic-inspiration": {
+    "ru": "Если вы бездействуете, нажмите кнопка активной способности 1, чтобы начать выступление, приободряя всех выживших в радиусе 16 м. Максимальная продолжительность: 15 сек. Пока вы выступаете, остальные выжившие видят вашу ауру. Бросьте d20:\n1 | Вы кричите, но ничего не происходит.\n2–10 | Базовые проверки реакции дают +1% прогресса.\n11–19 | Базовые проверки реакции дают +2% прогресса.\n20 | Базовые проверки реакции дают +3% прогресса.\nЕсли вы завершите выступление, эффект сохранится еще на 90 сек. Перезарядка: 110/100/90 сек.",
+    "en": "While idle, use Activatable Button 1 to perform, empowering all Survivors within 16m for up to 15s. While you are performing, other Survivors will see your Aura. Roll a d20:\n1 | You scream, but nothing happens.\n2-10 | Basic Skill Checks give +1% progress.\n11-19 | Basic Skill Checks give +2% progress.\n20 | Basic Skill Checks give +3% progress.\nIf you complete the performance, this effect ends after 90s. Cooldown: 110/100/90s.",
+    "ruCore": "Выступайте до 15 сек. Союзники в радиусе 16 м получают бонус к проверкам на 90 сек.\nБросок d20 даёт +1% (2–10), +2% (11–19) или +3% (20). На единице вы только кричите.\nПерезарядка после выступления или отмены — 110/100/90 сек."
+  },
+  "best-gift-ever": {
+    "ru": "В начале матча вы получаете 4/5/6 шт. жетонов.\nРоняя предмет каждого типа в первый раз, вы тратите один жетон, после чего упавший предмет поглощается. Эффект зависит от типа предмета:\nфонарик: оглушая убийцу, вы еще и ослепляете того на 2 сек.;\nфлакон с Туманом: в течение 5 сек. после быстрого преодоления препятствия ваши следы-трещины исчезают на 50% быстрее;\nключ: вы получаете +1 к обыску любого сундука;\nкарта: вы видите ауры дольше на 1 сек.;\nаптечка: занимаясь лечением другого выжившего, вы также получаете лечение со скоростью 25%;\nящик с инструментами: вы видите ауры 3 генераторов, находящихся ближе всего друг к другу.",
+    "en": "At the start of the trial, you earn 4/5/6 Tokens.\nThe first time you drop an Item of each type, spend 1 Token, then the dropped item is consumed. Then, based on the item's type:\nFlashlight: Whenever you stun the Killer, they are also blinded for 2s.\nFog Vial: Whenever you fast-vault, for 5s, your Scratch Marks disappear 50% faster.\nKey: You gain +1 rummage on each chest.\nMap: Auras you see for a duration last +1s.\nMedkit: While healing another Survivor, you also gain healing progress at 25% speed.\nToolbox: You see the Auras of the 3 Generators closest to each other."
+  },
+  "better-together": {
+    "ru": "Пока вы чините генератор:\nвыжившие видят ауру генератора, который вы чините;\nкогда убийца наносит смертельное ранение выжившему, вы видите ауры остальных своих товарищей в течение 20/25/30 сек.",
+    "en": "While you are repairing a Generator:\nOther Survivors see that Generator's Aura.\nWhenever the Killer downs a Survivor, you see the Auras of all Survivors for 20/25/30s."
+  },
+  "better-than-new": {
+    "ru": "Когда вы завершаете лечение другого выжившего, до следующего получения урона он:\nблагословляет и очищает тотемы на 40/45/50% быстрее;\nлечит на 40/45/50% быстрее;\nоткрывает сундуки на 40/45/50% быстрее.",
+    "en": "Whenever you finish healing another Survivor, until they take damage:\nThey bless and cleanse Totems 40/45/50% faster.\nThey heal 40/45/50% faster.\nThey unlock Chests 40/45/50% faster."
+  },
+  "bite-the-bullet": {
+    "ru": "Во время лечения вы и исцеляемый выживший не шумите и не стонете от боли. Если вы проваливаете базовую проверку реакции:\nтеряется только 3/2/1% прогресса;\nубийца ничего не замечает.",
+    "en": "While healing, you and the healed Survivor make no noises or Grunts of Pain. Whenever you miss a basic Skill Check:\nYou lose only 3/2/1% progress.\nThe Killer is not alerted."
+  },
+  "blast-mine": {
+    "ru": "После починки 40% генераторов нажмите кнопка активной способности 2 рядом с генератором, чтобы поставить на него ловушку, которая останется на 100/110/120 сек. Пока она действует, все выжившие видят ауру этого генератора.\nКогда убийца повреждает этот генератор, ловушка взрывается и:\nоглушает убийцу на 4 сек.;\nвсе, кто смотрел на взрыв, слепнут.",
+    "en": "After repairing 40% of Generators, while next to a Generator, use Activatable Button 2 to trap it for 100/110/120s. All Survivors see that Generator's Aura for that time.\nWhen the Killer damages that Generator, the trap explodes, then:\nThey are stunned for 4s.\nEveryone nearby looking at the detonation is blinded."
+  },
+  "blood-pact": {
+    "ru": "Пока убийца одержим не вами:\nкогда вы или объект одержимости получаете ранение, вы видите ауры друг друга;\nесли вы завершаете лечение объекта одержимости или он завершает лечить вас, пока вы остаетесь в пределах 16 м друг от друга, вы оба получаете 5/6/7% эффекта «Спешка».\nЕсли убийца одержим вами и подвешивает вас на крюк, объектом одержимости становится другой выживший.\nВ начале матча шанс, что убийца будет одержим вами, снижается.",
+    "en": "While you are not the Obsession:\nWhile you or the Obsession are injured, you see each other's Auras.\nWhenever you finish healing the Obsession, or they finish healing you, while within 16m of each other, you both gain 5/6/7% Haste.\nWhile you are the Obsession, if you are hooked, another Survivor becomes the Obsession.\nWhen the trial starts, you are less likely to be the Obsession.",
+    "ruCore": "Если один из вас ранен, вы и объект одержимости видите ауры друг друга.\nПосле лечения друг друга вы оба получаете 5/6/7% «Спешки», пока между вами не больше 16 м.\nЕсли объект одержимости вы, на крюке этот статус переходит к другому выжившему."
+  },
+  "blood-rush": {
+    "ru": "Если вас снимают с крюка до завершения ремонта всех генераторов, в течение 40/50/60 сек., пока на вас действует эффект «Усталость», нажмите кнопка активной способности 1, чтобы мгновенно избавиться от эффекта «Усталость».\nДействия, привлекающие внимание, отменяют этот эффект.",
+    "en": "Until all Generators are completed, whenever you are unhooked, for the next 40/50/60s, while Exhausted, use Activatable Button 1 to lose Exhausted instantly.\nThis is disabled by conspicuous actions."
+  },
+  "boil-over": {
+    "ru": "Пока убийца вас несёт: когда убийца падает с высоты не менее 1.2 м, попытки вырваться приносят на 33% больше прогресса; вы вырываетесь на 60/70/80% сильнее; убийца не видит ауры крюков в радиусе 16 м.",
+    "en": "While carried by the Killer:\nWhenever the Killer falls from at least 1.2m, you gain 33% of your current wiggle progress.\nYour wiggle is 60/70/80% stronger.\nWithin 16m, the Killer cannot see Hook Auras."
+  },
+  "bond": {
+    "ru": "Вы видите ауры других выживших в радиусе 20/28/36 м.",
+    "en": "Within 20/28/36m, you see other Survivors' Auras."
+  },
+  "boon-circle-of-healing": {
+    "ru": "Когда вы стоите рядом с тотемом, нажмите кнопка активной способности 1, чтобы благословить его и создать уникальный дарующий тотем со всеми вашими дарами.\nВыжившие в радиусе этого тотема получают следующие эффекты:\nво время лечения без аптечки они исцеляют товарищей на 50/75/100% быстрее;\nкогда они ранены, остальные выжившие видят их ауры.",
+    "en": "While next to a Totem, use Activatable Button 1 to bless it, creating a unique Boon Totem that combines all your Boons.\nSurvivors within the Boon's range:\nWhile healing without a Med-Kit, they heal others 50/75/100% faster.\nWhile injured, other Survivors see their Aura."
+  },
+  "boon-dark-theory": {
+    "ru": "Когда вы стоите рядом с тотемом, нажмите кнопка активной способности 1, чтобы благословить его и создать уникальный дарующий тотем со всеми вашими дарами.\nВыжившие в радиусе действия этого тотема получают 3% эффекта «Спешка». После выхода из этой области эффект сохраняется еще 2/3/4 сек.",
+    "en": "While next to a Totem, use Activatable Button 1 to bless it, creating a unique Boon Totem that combines all your Boons.\nSurvivors within the Boon's range gain 3% Haste. When leaving the range, this ends after 2/3/4s."
+  },
+  "boon-exponential": {
+    "ru": "Когда вы стоите рядом с тотемом, нажмите кнопка активной способности 1, чтобы благословить его и создать уникальный дарующий тотем со всеми вашими дарами.\nСмертельно раненые выжившие в радиусе действия этого тотема:\nвосстанавливаются на 90/95/100% быстрее;\nмогут восстановиться полностью.",
+    "en": "While next to a Totem, use Activatable Button 1 to bless it, creating a unique Boon Totem that combines all your Boons.\nDowned Survivors within the Boon's range:\nRecover 90/95/100% faster.\nCan fully recover."
+  },
+  "boon-illumination": {
+    "ru": "Стоя рядом с тотемом, нажмите кнопка активной способности 1, чтобы благословить его и создать уникальный дарующий тотем со всеми вашими дарами.\nВыжившие в области действия этого тотема видят:\nауры сундуков;\nауры генераторов.\nПока действует дарующий тотем, вы благословляете на 150/175/200% быстрее.",
+    "en": "While next to a Totem, use Activatable Button 1 to bless it, creating a unique Boon Totem that combines all your Boons.\nSurvivors within the Boon's range:\nSee the Auras of Chests.\nSee the Auras of Generators.\nWhile you have a Boon Totem, you bless 150/175/200% faster."
+  },
+  "boon-shadow-step": {
+    "ru": "Когда вы стоите рядом с тотемом, нажмите кнопка активной способности 1, чтобы благословить его и создать уникальный дарующий тотем со всеми вашими дарами. Выжившие в радиусе действия этого тотема:\nне оставляют следы-трещины;\nубийца не может видеть их ауры.\nПосле выхода из этой области эффект сохраняется еще 2/3/4 сек.",
+    "en": "While next to a Totem, use Activatable Button 1 to bless it, creating a unique Boon Totem that combines all your Boons. Survivors within the Boon's range:\nLeave no Scratch Marks.\nTheir Auras cannot be seen by the Killer.\nWhen leaving the range, this ends after 2/3/4s."
+  },
+  "boon-steadfast": {
+    "ru": "Находясь рядом с тотемом, используйте кнопка активной способности 1, чтобы его благословить и создать уникальный дарующий тотем, впитывающий в себя все ваши дары.\nГенераторы в пределах действия такого тотема:\nпортятся на 50% медленнее;\nвыжившие ремонтируют их на 8/9/10% быстрее.\nВыжившие в пределах действия дарующего тотема видят ауры подверженных его воздействию генераторов.",
+    "en": "While next to a Totem, use Activatable Button 1 to bless it, creating a unique Boon Totem that combines all your Boons.\nGenerators within the Boon's range:\nRegress 50% slower.\nSurvivors repair them 8/9/10% faster.\nSurvivors within the Boon's range see the Auras of affected Generators."
+  },
+  "borrowed-time": {
+    "ru": "Когда вы снимаете выжившего с крюка:\nего эффект «Стойкость» после снятия действует на 6/8/10 сек. дольше;\nего эффект «Спешка» после снятия действует на 10 сек. дольше.",
+    "en": "Whenever you unhook a Survivor:\nThey retain their unhook Endurance for 6/8/10s longer.\nThey retain their unhook Haste for 10s longer."
+  },
+  "botany-knowledge": {
+    "ru": "Скорость лечения увеличивается на 30/40/50%.",
+    "en": "You heal 30/40/50% faster."
+  },
+  "bound-by-obsession": {
+    "ru": "Пока убийца одержим вами, каждые 30 сек. он видит вашу ауру в течение 4 сек.\nПока убийца видит вашу ауру:\nвы видите его ауру;\nвы благословляете и очищаете тотемы на 8/9/10% быстрее;\nвы лечите на 8/9/10% быстрее;\nвы ремонтируете на 8/9/10% быстрее.\nВ начале матча у вас больше шансов стать объектом одержимости.",
+    "en": "While you are the Obsession, every 30s, the Killer sees your Aura for 4s.\nWhile the Killer sees your Aura:\nYou see their Aura.\nYou bless and cleanse Totems 8/9/10% faster.\nYou heal 8/9/10% faster.\nYou repair 8/9/10% faster.\nWhen the trial starts, you are more likely to be the Obsession."
+  },
+  "breakdown": {
+    "ru": "Когда вас снимают с крюка:\nкрюк ломается, затем чинится через 180 сек.;\nвы видите ауру убийцы в течение 4/5/6 сек.",
+    "en": "Whenever you are unhooked:\nThe Hook breaks, then is repaired after 180s.\nYou see the Killer's Aura for 4/5/6s."
+  },
+  "breakout": {
+    "ru": "Когда вы находитесь в пределах 5 м от выжившего, которого несут:\nвы получаете 6/8/10% эффекта «Спешка»;\nвыживший, которого несут, вырывается на 25% быстрее.",
+    "en": "Within 5m of a carried Survivor:\nYou gain 6/8/10% Haste.\nThe carried Survivor wiggles 25% faster."
+  },
+  "buckle-up": {
+    "ru": "Когда лечите смертельно раненого выжившего, вы оба видите ауру убийцы.\nВсякий раз после завершения лечения смертельно раненого выжившего или полного исцеления он:\nполучает 50% эффекта «Спешка» на 3/4/5 сек.;\nне оставляет следы-трещины в течение 3/4/5 сек.",
+    "en": "While healing a downed Survivor, you both see the Killer's Aura.\nWhenever you finish healing a downed Survivor or fully recover:\nThe Survivor gains 50% Haste for 3/4/5s.\nThe Survivor leaves no Scratch Marks for 3/4/5s."
+  },
+  "built-to-last": {
+    "ru": "Если вы прятались в шкафчике в течение 14/12/10 сек., держа в руках полностью разряженный предмет, он восстанавливает 99% заряда.\nПри каждой повторной подобной перезарядке, зарядов восстанавливается на 33% меньше.",
+    "en": "While holding a depleted item, after hiding in a Locker for 14/12/10s, it is recharged to 99%.\nEach time you recharge an item this way, it recharges 33% fewer Charges."
+  },
+  "calm-spirit": {
+    "ru": "Вы не пугаете ворон и не кричите.\nВы благословляете и очищаете тотемы и открываете сундуки бесшумно, и на 23/24/25% быстрее.",
+    "en": "You do not scare Crows or scream.\nYou bless and cleanse Totems, and unlock Chests silently, and 23/24/25% faster."
+  },
+  "camaraderie": {
+    "ru": "Пока вы боретесь на крюке, а другой выживший находится в пределах 16 м, таймер приостанавливается на 26/30/34 сек.",
+    "en": "While you are struggling on Hook, when another Survivor gets within 16m, the timer is paused for 26/30/34s."
+  },
+  "champion-of-light": {
+    "ru": "Если вы используете фонарик, то получаете 50% эффекта «Спешка».\nКогда вы ослепляете убийцу, он получает 20% эффекта «Замедление» на 6 сек. Перезарядка: 60/50/40 сек.",
+    "en": "While you are using a Flashlight, you gain 50% Haste.\nWhenever you blind the Killer, they gain 20% Hindered for 6s. Cooldown: 60/50/40s."
+  },
+  "change-of-plan": {
+    "ru": "В начале матча вы получаете жетоны (2 шт.).\nПока вы прячетесь в шкафчике и держите в руках ящик с инструментами, не относящийся к событию, нажмите кнопка активной способности 2, чтобы потратить 1 жетон и превратить ящик с инструментами и улучшения в аптечку той же редкости с 80/90/100% зарядов и случайными улучшениями той же редкости.",
+    "en": "When the trial starts, you earn 2 Tokens.\nWhile hiding in a Locker and holding a non-event Toolbox, use Activatable Button 2 and spend 1 Token to transform your Toolbox and add-ons into a Med-Kit of the same rarity with 80/90/100% Charges and random add-ons of the same rarity.",
+    "ruCore": "В начале матча у вас 2 жетона.\nВ шкафчике обменяйте ящик вне события и 1 жетон на аптечку той же редкости.\nАптечка получит случайное улучшение той же редкости и 80/90/100% зарядов."
+  },
+  "chemical-trap": {
+    "ru": "После починки 20% генераторов, нажмите кнопка активной способности 2 возле упавшей доски, чтобы установить ловушку, действующую 40/50/60 сек. В течение этого времени все выжившие видят ауру этой доски.\nЕсли убийца сломает эту доску, ловушка взорвется и наложит на него 50% эффекта «Замедление» на 4 сек.",
+    "en": "After repairing 20% of Generators, while next to a Dropped Pallet, use Activatable Button 2 to trap it for 40/50/60s. All Survivors see that Pallet's Aura for that time.\nWhen the Killer breaks that Pallet, the trap explodes and they gain 50% Hindered for 4s."
+  },
+  "clairvoyance": {
+    "ru": "Если вы благословляете или очищаете тотем, не имея при себе предмета, нажмите использовать предмет:\nдо 10/11/12 сек. в радиусе 64 м будут видны ауры сундуков;\nрубильников ворот;\nгенераторов;\nлюка;\nкрюков.",
+    "en": "Whenever you bless or cleanse a Totem, while not holding an item, use Use Item to, for up to 10/11/12s and within 64m:\nSee the Auras of Chests.\nSee the Auras of Exit Gate Switches.\nSee the Auras of Generators.\nSee the Aura of the Hatch.\nSee the Auras of Hooks."
+  },
+  "clean-break": {
+    "ru": "Когда вы завершаете лечение другого выжившего, пока кто-то лечит вас, нажмите кнопка активной способности 1, чтобы получить эффект «Ослабление».\nЕсли вы не получите смертельного ранения в течение 75/60/45 сек., то мгновенно исцелитесь.",
+    "en": "Whenever you finish healing another Survivor, while being healed by another Survivor, use Activatable Button 1 to gain Broken.\nAfter 75/60/45s, if you are not downed, you are instantly healed."
+  },
+  "come-and-get-me": {
+    "ru": "Если вы снимаете выжившего с крюка, пригнувшись и бездействуя, нажмите кнопка активной способности 1, чтобы раненые и смертельно раненые выжившие в радиусе 24 м:\nне кричали от боли в течение 10/12,5/15 сек.;\nне оставляли лужи крови в течение 10/12,5/15 сек.;\nне оставляли следы-трещины в течение 10/12,5/15 сек.\nВы кричите, и убийца видит вашу ауру в течение 5 сек.",
+    "en": "Whenever you unhook a Survivor, while crouched and idle, use Activatable Button 1 to have injured and downed Survivors within 24m:\nMake no Grunts of Pain for 10/12.5/15s.\nLeave no Pools of Blood for 10/12.5/15s.\nLeave no Scratch Marks for 10/12.5/15s.\nYou scream, then the Killer sees your Aura for 5s."
+  },
+  "conviction": {
+    "ru": "После 1-го исцеления других выживших, если вы смертельно ранены и прогресс восстановления достиг 25%, нажмите кнопка активной способности 1, чтобы восстановиться мгновенно.\nВы получите эффект «Ослабление», а через 20/25/30 сек. снова будете смертельно ранены.",
+    "en": "After you finish healing 1 other Survivor, while downed with at least 25% recovery, use Activatable Button 1 to recover instantly.\nYou gain Broken, then, after 20/25/30s, you are downed instantly."
+  },
+  "corrective-action": {
+    "ru": "В начале матча вы получаете жетоны (1/2/3 шт., максимум —5).\nОтлично проходя базовую проверку реакции, вы получаете жетоны (1).\nКогда другой выживший проваливает базовую проверку реакции, вы тратите жетоны (1) и:\nпроверка реакции считается пройденной с хорошим результатом;\nвы видите ауру этого выжившего в течение 6 сек.",
+    "en": "When the trial starts, you earn 1/2/3 Tokens, up to 5.\nWhenever you hit a great basic Skill Check, earn 1 Token.\nWhenever another Survivor misses a basic Skill Check, spend 1 Token:\nThe missed Skill Check becomes a good Skill Check.\nYou see that Survivor's Aura for 6s.",
+    "ruCore": "Вы начинаете матч с 1/2/3 жетоном(ами).\nЗа каждую отличную проверку реакции получаете +1 жетон (максимум 5).\nТратя жетон, превращаете провальную проверку реакции другого выжившего в хорошую — его аура открывается вам на 6 секунд.\nНе действует на особые проверки реакции."
+  },
+  "counterforce": {
+    "ru": "В начале матча вы получаете жетоны (1 шт.).\nЕсли вы очищаете тотем, то получаете жетоны (1 шт.), а затем в течение 10/12/14 сек. видите ауру самого далекого от вас тотема.\nЗа каждый жетон скорость очищения тотемов увеличивается на 25%.",
+    "en": "When the trial starts, you earn 1 Token.\nWhenever you cleanse a Totem, earn 1 Token, then, you see the Aura of the farthest Totem for 10/12/14s.\nFor each Token, you cleanse Totems 25% faster."
+  },
+  "cross-examination": {
+    "ru": "Пока вы находитесь в пределах радиуса террора убийцы, и убийца вас не преследует, он оставляет следы света, сохраняющиеся на 10 сек. Вы можете видеть эти следы. Находясь на следах света убийцы, вы получаете эффект «Ускользание», действующий в течение 3/4/5 сек.",
+    "en": "While in the Killer's Terror Radius and not being chased by the Killer, they leave Light Marks that last for 10s that you can see. While on the Killer's Light Marks, you gain Elusive. This ends after 3/4/5s."
+  },
+  "cut-loose": {
+    "ru": "Если вас преследует убийца, ваши средние и быстрые прыжки:\nстановятся бесшумными на 4/5/6 сек.;\nсредние или быстрые прыжки, совершенные в это время, сбрасывают этот таймер.\nПерезарядка: 45 сек.",
+    "en": "While chased by the Killer, whenever you medium or fast-vault:\nFor up to 4/5/6s, your medium and fast vaults are silent.\nDuring that time, whenever you medium or fast-vault, the timer is reset.\nCooldown: 45s."
+  },
+  "dance-with-me": {
+    "ru": "Быстро выбираясь из шкафчика или прыгая на средней или большой скорости через препятствие, вы не оставляете следы-трещины в течение 5 сек. Перезарядка: 25/20/15 сек.",
+    "en": "Whenever you fast-exit a Locker, medium-vault, or fast-vault, you leave no Scratch Marks for 5s. Cooldown: 25/20/15s."
+  },
+  "dark-sense": {
+    "ru": "После начала матча и успешной починки генератора вы получаете 1 шт. жетонов (макс. 5).\nКогда убийца оказывается в пределах 20 м от вас, расходуется 1 шт. жетонов. Затем, в течение следующих 13/14/15 сек.:\nвы видите ауры досок и окон в пределах 32 м;\nвидите ауры остальных выживших;\nвидите ауру убийцы.",
+    "en": "When the trial starts, and after a Generator is completed, you earn 1 Token, up to 5.\nWhen the Killer gets within 20m of you, spend 1 Token. Then, for the next 13/14/15s:\nYou see the Auras of Pallets and Windows within 32m.\nYou see the Auras of other Survivors.\nYou see the Killer's Aura."
+  },
+  "dead-hard": {
+    "ru": "Покидая крюк, имея ранение и бегая, нажмите кнопка активной способности 1:\nвы получаете эффект «Стойкость» на 0,5 сек.;\nвы получаете эффект «Усталость» на 60/50/40 сек.",
+    "en": "Whenever you are unhooked, while injured and running, use Activatable Button 1:\nYou gain Endurance for 0.5s.\nYou gain Exhausted for 60/50/40s."
+  },
+  "deadline": {
+    "ru": "Если вы ранены, базовые проверки реакции:\nпроисходят на 6/8/10% чаще;\nпоявляются в случайных местах.\nПроваливая базовую проверку, вы теряете на 50% меньше прогресса.",
+    "en": "While injured, basic Skill Checks:\nAre 6/8/10% more likely to appear.\nAppear in random places.\nWhenever you miss a basic Skill Check, you lose 50% less progress."
+  },
+  "deception": {
+    "ru": "Каждый раз, когда вы пытаетесь быстро войти в шкафчик:\nвы не входите в шкафчик;\nубийца получает оповещение;\nвы не оставляете лужи крови в течение 5 сек.;\nвы не оставляете следы-трещины в течение 5 сек.\nПерезарядка: 25/20/15 сек.",
+    "en": "Whenever you attempt to fast-enter a Locker:\nYou do not enter the Locker.\nThe Killer is alerted.\nYou leave no Pools of Blood for 5s.\nYou leave no Scratch Marks for 5s.\nCooldown: 25/20/15s."
+  },
+  "deja-vu": {
+    "ru": "Вы видите ауры генераторов (3), которые стоят ближе всего друг к другу, а починка этих генераторов ускоряется на 4/5/6%.",
+    "en": "You see the Auras of the 3 Generators closest to each other and repair them 4/5/6% faster."
+  },
+  "deliverance": {
+    "ru": "Один раз за матч, когда безопасно снимаете товарища с крюка, вы получаете возможность слезть с крюка самостоятельно. Использовав эту возможность, вы получаете эффект «Ослабление» на 160/140/120 сек.",
+    "en": "Once per trial, when you safely unhook another Survivor, you can unhook yourself. When you unhook yourself this way, you gain Broken for 160/140/120s."
+  },
+  "desperate-measures": {
+    "ru": "За каждого раненого, смертельно раненого или повешенного на крюк выжившего:\nвы исцеляетесь на 16/18/20% быстрее;\nслезаете с крюка на 16/18/20% быстрее.",
+    "en": "For each injured, downed, or hooked Survivor:\nYou heal 16/18/20% faster.\nYou unhook 16/18/20% faster."
+  },
+  "detective-s-hunch": {
+    "ru": "Когда завершается ремонт генератора, вы в течение 20 сек. на расстоянии в 32/48/64 м:\nвидите ауры сундуков;\nвидите ауры генераторов;\nвидите ауры тотемов.",
+    "en": "Whenever a Generator is completed, for 20s, within 32/48/64m of you:\nYou see the Auras of Chests.\nYou see the Auras of Generators.\nYou see the Auras of Totems."
+  },
+  "distortion": {
+    "ru": "В начале матча, когда погоня за вами длится не менее 15 сек., вы получаете жетоны (1). Максимальное количество — 2.\nЕсли вы не ранены смертельно, когда убийца должен увидеть вашу ауру, вы тратите жетоны (1) и в течение следующих 8/10/12 сек.:\nубийца не может видеть вашу ауру;\nвы не оставляете следы-трещины.",
+    "en": "When the trial starts, and after being chased for 15s, you earn 1 Token, up to 2.\nWhile not downed, whenever the Killer attempts to see your Aura, spend 1 Token. Then, for the next 8/10/12s:\nThe Killer cannot see your Aura.\nYou leave no Scratch Marks."
+  },
+  "diversion": {
+    "ru": "Когда вы в течение 30/25/20 сек., пригнувшись и бездействуя, прячетесь в радиусе террора убийцы, используйте кнопка активной способности 1, чтобы бросить камешек на 20 м, который:\nпривлечет внимание убийцы;\nоставит следы-трещины.",
+    "en": "After hiding for 30/25/20s within the Killer's Terror Radius, while crouched and idle, use Activatable Button 1 to throw a pebble 20m away:\nThe Killer is alerted.\nThe pebble leaves Scratch Marks."
+  },
+  "do-no-harm": {
+    "ru": "Пока вы лечите другого выжившего, за каждую стадию крюка у того:\nвы лечите на 30/35/40% быстрее;\nотличное прохождение базовой проверки реакции дает прибавку в 3% к прогрессу;\nшанс появления базовой проверки реакции повышается на 5%.",
+    "en": "While healing another Survivor, for each Hook State they have:\nYou heal 30/35/40% faster.\nGreat basic Skill Checks grant 3% more progress.\nBasic Skill Checks are 5% more likely to appear.",
+    "ruCore": "Лечение другого выжившего быстрее на 30/35/40 % за каждую его стадию повешения.\nОтличная базовая проверка реакции даёт на 3 % больше прогресса.\nШанс проверок реакции выше на 5 %."
+  },
+  "down-to-the-last": {
+    "ru": "Оказавшись на крюке или починив генератор, вы получаете 1 шт. жетонов (вплоть до 6).\nЗа каждый имеющийся у вас жетон остальные выжившие открывают ворота на 10% быстрее.\nКогда вы остаетесь последним выжившим, а у вас есть хотя бы 3 шт. жетонов:\nвы можете открыть люк;\nза каждый жетон убийца не может видеть вашу ауру в течение 6/8/10 сек.",
+    "en": "Whenever you are hooked or complete a Generator, you earn 1 Token, up to 6.\nFor each Token, other Survivors open Exit Gates 10% faster.\nWhen you are the last Survivor, if you have at least 3 Tokens:\nYou can unlock the Hatch.\nFor each Token, the Killer cannot see your Aura for 6/8/10s."
+  },
+  "dramaturgy": {
+    "ru": "Если вы здоровы и бежите, нажмите кнопка активной способности 1, чтобы:\nполучить 25% эффекта «Спешка» на 2 сек.;\nполучить эффект «Усталость» на 60/50/40 сек.\nЗатем происходит одно из случайных событий:\nвы получаете 25% эффекта «Спешка» на 2 сек.;\nвы получаете эффект «Уязвимость» на 12 сек.;\nвы получаете случайный редкий предмет со случайными улучшениями;\nвы кричите, но ничего не происходит.\nОдин и тот же эффект не может произойти два раза подряд.",
+    "en": "While healthy and running, use Activatable Button 1:\nYou gain 25% Haste for 2s.\nYou gain Exhausted for 60/50/40s.\nThen, one happens at random:\nYou gain 25% Haste for 2s.\nYou gain Exposed for 12s.\nYou gain a random rare item with random add-ons.\nYou scream, but nothing happens.\nThe same effect cannot happen twice in a row."
+  },
+  "duty-of-care": {
+    "ru": "Если вы здоровы и берете удар на себя, другие выжившие в радиусе 12 м получают 25% эффекта «Спешка» на 4/5/6 сек.",
+    "en": "While healthy, whenever you take a protection hit, other Survivors within 12m gain 25% Haste for 4/5/6s."
+  },
+  "empathic-connection": {
+    "ru": "Вы лечите товарищей на 30/35/40% быстрее.\nРаненые выжившие видят вашу ауру.",
+    "en": "You heal other Survivors 30/35/40% faster.\nInjured Survivors see your Aura.",
+    "ruCore": "Вы лечите союзников на 30/35/40 % быстрее.\nРаненые выжившие видят вашу ауру."
+  },
+  "empathy": {
+    "ru": "Вы видите ауры раненых выживших в радиусе 64/96/128 м.",
+    "en": "Within 64/96/128m, you see the Auras of injured Survivors.",
+    "ruCore": "Видите ауры раненых и умирающих выживших.\nРадиус действия: 64/96/128 метров."
+  },
+  "extrasensory-perception": {
+    "ru": "Проведя 4 сек. в приседе:\nвы можете видеть ауры в области, расширяющейся до 44 м;\nвы получаете эффект «Ускользание»;\nвы получаете эффект «Забывчивость».\nКогда вы перестаете сидеть или спустя 11 сек., начинается перезарядка: 60/50/40 сек.",
+    "en": "After crouching for 4s:\nYou see Auras in an expanding radius up to 44m.\nYou gain Elusive.\nYou gain Oblivious.\nWhen you stop crouching, or after 11s, cooldown: 60/50/40s."
+  },
+  "exultation": {
+    "ru": "Когда вы оглушаете убийцу доской, ваш предмет:\nповышает редкость на один уровень (если это возможно);\nесли произошло повышение редкости, получает 75% зарядов.\nПерезарядка: 30/25/20 сек.",
+    "en": "Whenever you Pallet-stun the Killer:\nYour item rarity is upgraded to the next tier, if possible.\nIf the item was upgraded, it recharges 75% Charges.\nCooldown: 30/25/20s."
+  },
+  "eyes-of-belmont": {
+    "ru": "По завершении ремонта генератора вы видите ауру убийцы в течение 1/2/3 сек.\nКаждый эффект, позволяющий видеть ауру убийцы, длится на 2 сек. дольше.",
+    "en": "Whenever a Generator is completed, you see the Killer's Aura for 1/2/3s.\nWhenever you see the Killer's Aura for a duration, it is 2s longer."
+  },
+  "fast-track": {
+    "ru": "Снимая другого выжившего с крюка, вы получаете жетоны (1 шт., максимум — 1/2/3).\nЕсли во время ремонта вы отлично проходите базовую проверку реакции, все жетоны расходуются. За каждый потраченный жетон генератор получает 5% постоянного прогресса.",
+    "en": "Whenever you unhook another Survivor, you earn 1 Token, up to 1/2/3.\nWhile repairing, whenever you hit a great basic Skill Check, spend all Tokens. For each Token spent, the Generator gains 5% permanent progress."
+  },
+  "finesse": {
+    "ru": "Если вы здоровы, быстрые прыжки ускоряются на 20%.\nПосле быстрого прыжка перезарядка: 40/35/30 сек.",
+    "en": "While healthy, you fast-vault 20% faster.\nWhenever you fast-vault, cooldown: 40/35/30s."
+  },
+  "five-moves-ahead": {
+    "ru": "Если вы находитесь в радиусе террора убийцы или он преследует вас:\nвы видите ауры ближайших досок (5);\nроняя доску, вы начинаете двигаться на 50% раньше;\nпосле опрокидывания доски начинается перезарядка: 40/35/30 сек.",
+    "en": "While you are in the Killer's Terror Radius or chased by the Killer:\nYou see the Auras of the 5 closest Pallets.\nAfter you drop a Pallet, you start moving 50% earlier.\nWhenever you drop a Pallet, cooldown: 40/35/30s."
+  },
+  "fixated": {
+    "ru": "Во время ходьбы вы получаете 10/15/20% эффекта «Спешка».\nВы видите собственные следы-трещины.",
+    "en": "While walking, you gain 10/15/20% Haste.\nYou see your own Scratch Marks."
+  },
+  "flashbang": {
+    "ru": "После починки 50/45/40% генераторов, когда вы прячетесь в шкафчике, нажмите кнопка активной способности 1, чтобы изготовить световую гранату.\nПри использовании она:\nослепляет всех, кто смотрит на взрыв;\nпривлекает внимание убийцы.",
+    "en": "After repairing 50/45/40% of Generators, while hiding in a Locker, use Activatable Button 1 to craft a Flashbang.\nWhen you use the Flashbang:\nEveryone nearby looking at the detonation is blinded.\nThe Killer is alerted."
+  },
+  "flip-flop": {
+    "ru": "Если вы смертельно ранены, а убийца поднимает вас, 50% вашего прогресса восстановления добавляется к попыткам освободиться (вплоть до 40/45/50%).",
+    "en": "While downed, whenever the Killer picks you up, 50% of your recovery progress is added to your wiggle progress, up to 40/45/50%."
+  },
+  "flow-state": {
+    "ru": "При завершении починки генератора вы получаете жетоны (1, максимум — 5).\nКаждый жетон ускоряет:\nблагословение и очистку тотемов на 13/14/15%;\nлечение на 13/14/15%;\nснятие выживших с крюка на 13/14/15%.",
+    "en": "Whenever a Generator is completed, earn 1 Token, up to 5.\nFor each Token:\nYou bless and cleanse Totems 13/14/15% faster.\nYou heal 13/14/15% faster.\nYou unhook Survivors 13/14/15% faster."
+  },
+  "fogwise": {
+    "ru": "Если во время ремонта вы отлично проходите проверку реакции, то видите ауру убийцы в течение 4/5/6 сек.",
+    "en": "While repairing, whenever you hit a great basic Skill Check, you see the Killer's Aura for 4/5/6s."
+  },
+  "for-the-people": {
+    "ru": "Если вы здоровы и лечите другого выжившего без аптечки: используйте кнопка активной способности 1, чтобы мгновенно вылечить его.\nЗатем вы получаете урон.\nВы получаете эффект «Ослабление» на 80/70/60 сек.\nВы становитесь объектом одержимости.\nВ начале матча шанс, что убийца будет одержим вами, уменьшается.",
+    "en": "While healthy and healing another Survivor without a Med-Kit, use Activatable Button 1 to heal them instantly:\nYou take damage.\nYou gain Broken for 80/70/60s.\nYou become the Obsession.\nWhen the trial starts, you are less likely to be the Obsession."
+  },
+  "friendly-competition": {
+    "ru": "Когда вы чините генератор совместно с выжившим, по завершении ремонта выжившие, участвовавшие в этом процессе, начинают чинить на 10% быстрее в течение 80/85/90 сек.",
+    "en": "Whenever you finish repairing a Generator with at least 1 other Survivor, Survivors who finished repairing it repair 10% faster for 80/85/90s."
+  },
+  "fruits-of-your-labor": {
+    "ru": "Всякий раз при полной починке генератора вы получаете 1 жетон.\nЗавершая ремонт генератора, вы за каждый жетон получаете:\n5% эффекта «Спешка» на 2 сек.\n10/15/20% к прогрессу лечения.",
+    "en": "Whenever a Generator is completed, you earn 1 Token.\nWhenever you finish repairing a Generator, for each Token:\nYou gain 5% Haste for 2s.\nYou gain 10/15/20% healing progress.",
+    "ruCore": "За каждый завершённый генератор — 1 жетон.\nКогда вы чините генератор, за каждый жетон: «Спешка» 5 % на 2 секунды и 10/15/20 % прогресса лечения."
+  },
+  "ghost-notes": {
+    "ru": "Пока на вас воздействует эффект «Усталость», ваши следы-трещины исчезают на 50% быстрее.\nЭффект «Усталость» спадает на 5/7,5/10% быстрее.",
+    "en": "While you have Exhausted, your Scratch Marks disappear 50% faster.\nYou lose Exhausted 5/7.5/10% faster."
+  },
+  "hardened": {
+    "ru": "Когда вы благословляете или очищаете тотем и открываете сундук, в момент, когда вы должны закричать, вы вместо этого видите ауру убийцы в течение 3/4/5 сек.",
+    "en": "When you have blessed or cleansed a Totem and unlocked a Chest, whenever you would scream, you see the Killer's Aura for 3/4/5s instead."
+  },
+  "head-on": {
+    "ru": "Если вы прячетесь в шкафчике не менее 3 сек., быстрый выход из него оглушит убийцу на 3 сек., если тот находится в радиусе 2,5 м. Затем вы получаете эффект «Усталость» на 60/50/40 сек.",
+    "en": "After hiding in a Locker for 3s, fast-exit to stun the Killer for 3s if they are within 2.5m, then gain Exhausted for 60/50/40s."
+  },
+  "hope": {
+    "ru": "По завершении ремонта всех генераторов вы получаете 3/4/5% эффекта «Спешка».",
+    "en": "When all Generators are completed, you gain 3/4/5% Haste."
+  },
+  "hyperfocus": {
+    "ru": "Если вы отлично проходите базовую проверку реакции, то получаете жетоны (1 шт., максимум — 6).\nЗа каждый жетон базовые проверки реакции:\nпроисходят на 4% чаще;\nпроходят на 4% быстрее;\nдают +10/20/30% к прогрессу за отличное прохождение.\nВы потеряете все жетоны, если провалите базовую проверку, пройдете ее хорошо или прекратите ремонт.",
+    "en": "Whenever you hit a great basic Skill Check, you earn 1 Token, up to 6.\nFor each Token, basic Skill Checks:\nAppear 4% more often.\nSpin 4% faster.\nWhenever you hit a great, give 10/20/30% more progress.\nWhenever you miss a basic Skill Check, hit a good Skill Check, or stop healing or repairing, lose all Tokens."
+  },
+  "inner-focus": {
+    "ru": "Когда другой выживший получает урон от убийцы, вы видите ауру убийцы в течение 6/8/10 сек.\nВы видите следы-трещины, оставленные другими выжившими.",
+    "en": "Whenever the Killer damages another Survivor, you see the Killer's Aura for 6/8/10s.\nYou see other Survivors' Scratch Marks."
+  },
+  "inner-strength": {
+    "ru": "Если вы очистили тотем, а позже просидели в шкафчике не менее 10/9/8 сек. с ранением и без эффекта «Ослабление», вы полностью исцеляетесь.",
+    "en": "Whenever you cleanse a Totem, while injured and not Broken, after hiding in a Locker for 10/9/8s, you become healthy instantly."
+  },
+  "invocation-treacherous-crows": {
+    "ru": "Если вы в подвале рядом с кругом, нажмите кнопка активной способности 2, чтобы наложить чары. При этом другие выжившие увидят вашу ауру и смогут присоединиться к ритуалу.\nКогда чары будут наложены:\nпока выживший в радиусе террора, а убийца спугнул ворону: все выжившие видят ауру убийцы в течение 1/1,5/2 сек.;\nвы получаете ранение;\nвы получаете эффект «Ослабление».\nКаждые чары можно наложить только один раз за матч.",
+    "en": "While in the Basement next to the circle, use Activatable Button 2 to invoke. While invoking, other Survivors see your Aura and can join your Invocation.\nWhen the Invocation is completed:\nWhenever the Killer scares a Crow while a Survivor is in their Terror Radius, all Survivors see the Killer's Aura for 1/1.5/2s.\nYou become injured.\nYou gain Broken.\nEach Invocation can only be completed once per trial."
+  },
+  "invocation-weaving-spiders": {
+    "ru": "Находясь в подвале рядом с кругом, нажмите кнопка активной способности 1, чтобы применить чары. При этом другие выжившие увидят вашу ауру и смогут присоединиться к ритуалу.\nКогда чары наложены:\nвсе генераторы получают постоянные заряды (8/9/10);\nвы получаете ранение;\nвы получаете эффект «Ослабление».\nВсе чары можно наложить только один раз за матч.",
+    "en": "While in the Basement next to the circle, use Activatable Button 1 to invoke. While invoking, other Survivors see your Aura and can join your Invocation.\nWhen the Invocation is completed:\nAll Generators gain 8/9/10 permanent charges.\nYou become injured.\nYou gain Broken.\nEach Invocation can only be completed once per trial."
+  },
+  "iron-will": {
+    "ru": "Когда вы ранены и не имеете эффекта «Усталость», ваши стоны от боли звучат тише на 80/90/100%.",
+    "en": "While injured and not Exhausted, your Grunts of Pain are 80/90/100% quieter."
+  },
+  "kindred": {
+    "ru": "Пока вы висите на крюке, все выжившие видят ауры друг друга. Пока убийца находится в пределах 14/15/16 м, они видят и его ауру.\nПока на крюк подвешен кто-то другой, вы видите ауры остальных выживших. Если убийца находится от него в пределах 14/15/16 м, вы видите и ауру убийцы.",
+    "en": "While you are hooked, all Survivors see each others' Auras. While the Killer is within 14/15/16m, all Survivors sees the Killer's Aura.\nWhile another Survivor is hooked, you see the Auras of other Survivors. While the Killer is within 14/15/16m of the hooked Survivor, you see the Killer's Aura."
+  },
+  "last-stand": {
+    "ru": "Если вы прячетесь в радиусе террора убийцы в течение 120/105/90 сек., то один раз за матч можете оглушить убийцу быстрым прыжком на 3 сек., если он окажется в радиусе 2,5 м.",
+    "en": "After hiding for 120/105/90s within the Killer's Terror Radius, when you fast-vault, once per trial, stun the Killer for 3s if they are within 2.5m."
+  },
+  "leader": {
+    "ru": "В радиусе 10 м от вас другие выжившие:\nочищают тотемы на 20/25/30% быстрее;\nлечат на 20/25/30% быстрее;\nоткрывают ворота на 20/25/30% быстрее;\nломают крючья на 20/25/30% быстрее;\nснимают товарищей с крюков на 20/25/30% быстрее;\nоткрывают сундуки на 20/25/30% быстрее.\nКогда они отходят от вас, эффект сохраняется еще 20 сек.",
+    "en": "Within 10m of you, other Survivors:\nCleanse Totems 20/25/30% faster.\nHeal 20/25/30% faster.\nOpen Exit Gates 20/25/30% faster.\nSabotage Hooks 20/25/30% faster.\nUnhook Survivors 20/25/30% faster.\nUnlock Chests 20/25/30% faster.\nAfter they leave your range, this ends after 20s.",
+    "ruCore": "В радиусе 10 м союзники на 20/25/30% быстрее лечат, очищают тотемы, открывают сундуки и ворота, ломают крюки и спасают с них.\nЗа пределами зоны бонус действует ещё 20 сек."
+  },
+  "left-behind": {
+    "ru": "Если все прочие выжившие мертвы, вы видите ауру люка на расстоянии 24/28/32 м от него.",
+    "en": "When all other Survivors are dead, while within 24/28/32m of the Hatch, you see its Aura.",
+    "ruCore": "Работает, только когда вы — последний живой выживший.\nОткрывает ауру люка в радиусе 24/28/32 метров."
+  },
+  "lend-a-hand": {
+    "ru": "Благословив или очистив 1 тотем, при исцелении другого выжившего (один раз за выжившего) вы используете кнопка активной способности 2, чтобы дать ему постоянные лечащие заряды (2/3/4).",
+    "en": "Whenever you bless or cleanse 1 Totem, while healing another Survivor and only once per Survivor, use Activatable Button 2 to give them 2/3/4 permanent healing charges."
+  },
+  "light-footed": {
+    "ru": "Если вы здоровы, то бегаете бесшумно.\nКогда вы выполняете быстрое действие, перезарядка: 14/12/10 сек.",
+    "en": "While healthy and running, your footsteps are silent to the Killer.\nWhenever you do a fast-action, cooldown: 14/12/10s."
+  },
+  "lightweight": {
+    "ru": "Ваши следы-трещины исчезают на 3/4/5 сек. быстрее и кажутся более рассеянными.",
+    "en": "Your Scratch Marks disappear 3/4/5s faster and appear more spread out."
+  },
+  "lithe": {
+    "ru": "После прыжков на средней или большой скорости вы получаете:\n50% эффекта «Спешка» на 3 сек.;\nэффект «Усталость» на 60/50/40 сек.",
+    "en": "Whenever you medium or fast-vault:\nYou gain 50% Haste for 3s.\nYou gain Exhausted for 60/50/40s."
+  },
+  "low-profile": {
+    "ru": "Если все остальные выжившие смертельно ранены или подвешены, в течение 70/80/90 сек. вы:\nне стонете от боли;\nне оставляете лужи крови;\nне оставляете следы-трещины.",
+    "en": "When all other Survivors are downed or hooked, for 70/80/90s:\nYou make no Grunts of Pain.\nYou leave no Pools of Blood.\nYou leave no Scratch Marks."
+  },
+  "lucky-break": {
+    "ru": "Если вы ранены, не более 40/50/60 сек. вы:\nне оставляете лужи крови;\nне оставляете следы-трещины.\nЗа каждую секунду, потраченную на лечение другого выжившего, восстанавливаете 1 сек. длительности.",
+    "en": "While injured, for up to 40/50/60s:\nYou leave no Pools of Blood.\nYou leave no Scratch Marks.\nFor each second spent healing another Survivor, recharge the duration by 1s."
+  },
+  "lucky-star": {
+    "ru": "Если вы прячетесь в шкафчике, то не стонете от боли.\nКогда вы выходите из шкафчика, то в течение 30 сек.:\nвидите ауру ближайшего генератора;\nвидите ауры других выживших;\nне стонете от боли;\nне оставляете лужи крови.\nПерезарядка: 35/30/25 сек.",
+    "en": "While hiding in a Locker, you make no Grunts of Pain.\nWhenever you exit a Locker, for 30s:\nYou see the Aura of the closest Generator.\nYou see the Auras of other Survivors.\nYou make no Grunts of Pain.\nYou leave no Pools of Blood.\nCooldown: 35/30/25s."
+  },
+  "made-for-this": {
+    "ru": "Если вы ранены и заканчиваете лечение другого выжившего, то получаете эффект «Стойкость» на 6/8/10 сек.\nЕсли вы бежите и у вас Глубокая рана, вы получаете 3% эффекта «Спешка».",
+    "en": "While injured, whenever you finish healing another Survivor, you gain Endurance for 6/8/10s.\nWhile you are running and have Deep Wound, you gain 3% Haste."
+  },
+  "mettle-of-man": {
+    "ru": "Приняв на себя удар 3 р., когда вы ранены и до того, как получите смертельное ранение, в следующий раз вы избежите смертельного ранения и вообще не получите урона.\nКогда вы полностью исцеляетесь и находитесь в 12/14/16 или более метрах от убийцы, тот видит вашу ауру.\nВ начале матча у вас больше шансов стать объектом одержимости.",
+    "en": "After taking 3 protection hits, while injured and until you go down, the next time you would be downed by the Killer, take no damage instead.\nWhen you become healthy, while you are at least 12/14/16m from the Killer, they see your Aura.\nWhen the trial starts, you are more likely to be the Obsession."
+  },
+  "mirrored-illusion": {
+    "ru": "После починки 20% генераторов, стоя у сундука, рубильника ворот, генератора или тотема, нажмите кнопка активной способности 2, чтобы создать статичную иллюзию на 40/50/60 сек.",
+    "en": "After repairing 20% of Generators, while next to a Chest, Exit Gate Switch, Generator, or Totem, use Activatable Button 2 to create a static illusion for 40/50/60s."
+  },
+  "moment-of-glory": {
+    "ru": "Обыскав или открыв сундуки (1), если вы получаете ранение и не имеете эффекта «Ослабление», то получаете эффект «Ослабление».\nЕсли вы не будете смертельно ранены в течение 80/70/60 сек., то мгновенно исцеляетесь.",
+    "en": "After you rummage or unlock 1 Chest, while not Broken, when you become injured, gain Broken.\nAfter 80/70/60s, if you are not downed, you are instantly healed."
+  },
+  "no-mither": {
+    "ru": "В начале матча вы получаете ранение, а затем:\nвы получаете эффект «Ослабление»;\nваши стоны от боли звучат на 100% тише;\nвы не оставляете лужи крови;\nвы восстанавливаетесь на 15/20/25% быстрее;\nвы можете полностью восстановиться.",
+    "en": "When the trial starts, you become injured, then:\nYou gain Broken.\nYour Grunts of Pain are 100% quieter.\nYou leave no Pools of Blood.\nYou recover 15/20/25% faster.\nYou can fully recover."
+  },
+  "no-one-left-behind": {
+    "ru": "По завершении ремонта всех генераторов:\nваша скорость лечения других выживших увеличивается на 80/90/100%;\nвы снимаете выживших с крюков на 80/90/100% быстрее;\nкогда вы снимаете выжившего с крюка, он получает на 10% больше эффекта «Спешка»;\nвы видите ауры остальных выживших.",
+    "en": "When all Generators are completed:\nYou heal other Survivors 80/90/100% faster.\nYou unhook other Survivors 80/90/100% faster.\nWhenever you unhook a Survivor, they gain 10% more Haste.\nYou see the Auras of other Survivors."
+  },
+  "off-the-record": {
+    "ru": "Пока не отремонтированы все генераторы, когда вы освобождаетесь от крюка, в течение 30/35/40 сек.:\nна вас действует эффект «Стойкость»;\nваши стоны от боли звучат на 100% тише;\nубийца не видит вашу ауру.",
+    "en": "Until all Generators are completed, whenever you are unhooked, for the next 30/35/40s:\nYou gain Endurance.\nYour Grunts of Pain are 100% quieter.\nThe Killer cannot see your Aura."
+  },
+  "one-two-three-four": {
+    "ru": "При бездействии нажмите кнопка активной способности 2, чтобы начать представление и приободрить всех выживших в радиусе 16 м на 15 сек. Пока вы выступаете, остальные выжившие видят вашу ауру. В это время вы проходите особые проверки реакции. При лечении или починке базовые проверки реакции появляются на 20% чаще.\nЕсли вы успешно завершите представление, его эффект сохранится на 90 сек. Перезарядка: 110/100/90 сек.",
+    "en": "While idle, use Activatable Button 2 to perform, empowering all Survivors within 16m for up to 15s. While you are performing, other Survivors will see your Aura. You get special Skill Checks during that time: while healing or repairing, basic Skill Checks are 20% more likely to appear.\nIf you complete the performance, the effect ends after 90s. Cooldown: 110/100/90s."
+  },
+  "open-handed": {
+    "ru": "Все выжившие видят ауры на 8/12/16 м дальше.",
+    "en": "All Survivors see Auras that have a range from 8/12/16m farther.",
+    "ruCore": "Увеличивает радиус всех способностей чтения ауры на 8/12/16 метров — своих и чужих.\nНа одного выжившего действует только один экземпляр перка одновременно."
+  },
+  "overcome": {
+    "ru": "Когда вы получаете урон:\nповышение скорости действует на 2 сек. дольше.\nВы получаете эффект «Усталость» на 60/50/40 сек.",
+    "en": "Whenever you take damage:\nYou retain your speed boost for 2s longer.\nYou gain Exhausted for 60/50/40s."
+  },
+  "overzealous": {
+    "ru": "Если вы очищаете или благословляете тотем, то до получения урона вы ремонтируете на 8/9/10% быстрее. Если тотем был проклятым, этот эффект удваивается.",
+    "en": "Whenever you bless or cleanse a Totem, until you take damage, you repair 8/9/10% faster. If that Totem was a Hex Totem, the effect is doubled."
+  },
+  "parental-guidance": {
+    "ru": "Когда вы оглушаете убийцу, в течение 5/6/7 сек.:\nВы не стонете от боли.\nВы не оставляете лужи крови.\nВы не оставляете следы-трещины.",
+    "en": "Whenever you stun the Killer, for 5/6/7s:\nYou make no Grunts of Pain.\nYou leave no Pools of Blood.\nYou leave no Scratch Marks."
+  },
+  "pharmacy": {
+    "ru": "Когда вы открываете сундук, в нем всегда есть редкая аптечка.\nВы открываете и обыскиваете сундуки на 75/100/125% быстрее.\nКаждый сундук можно обыскать 1 раз.\nДальность, на которой убийца слышит, как вы открываете сундук, сокращается на 12 м.",
+    "en": "Whenever you unlock a Chest, it will contain a rare Med-Kit.\nYou unlock and rummage Chests 75/100/125% faster.\nYou can rummage each Chest 1 time.\nThe range at which the Killer hears you unlocking Chests is 12m shorter."
+  },
+  "plot-twist": {
+    "ru": "Если вы ранены, пригнулись и бездействуете, нажмите кнопка активной способности 2, чтобы бесшумно получить смертельное ранение.\nПолучив смертельное ранение таким образом, вы один раз за матч:\nне стонете от боли;\nне оставляете лужи крови;\nвосстанавливаетесь на 25% быстрее;\nможете восстановиться полностью.\nВосстановившись таким образом, вы:\nполучаете 50% эффекта «Спешка» на 2/3/4 сек.;\nмгновенно восстанавливаете здоровье.\nСпособность снова становится доступна по завершении ремонта всех генераторов.",
+    "en": "While injured, crouched and idle, use Activatable Button 2 to be downed silently.\nWhile downed this way, once per trial:\nYou make no Grunts of Pain.\nYou leave no Pools of Blood.\nYou recover 25% faster.\nYou can fully recover.\nWhenever you recover this way:\nYou gain 50% Haste for 2/3/4s.\nYou are healed instantly.\nWhen all Generators are completed, you can use this ability once again.",
+    "ruCore": "Присядьте без движения, пока ранены, и активируйте навык, чтобы бесшумно упасть.\nВосстановление быстрее на 25%. Встаньте сами для полного лечения и 50% «Спешки» на 2/3/4 сек.\nПосле подъёма повторное применение возможно с подачей питания на ворота."
+  },
+  "plunderer-s-instinct": {
+    "ru": "Вы видите ауры сундуков и предметов.\nВы открываете сундуки на 150/175/200% быстрее.\nКогда вы открываете сундук, шанс найти предмет повышенной редкости возрастает на 50%.",
+    "en": "You see the Aura of Chests and items.\nYou unlock Chests 150/175/200% faster.\nWhenever you unlock a Chest you are 50% more likely to find an Item of higher rarity."
+  },
+  "poised": {
+    "ru": "Впервые начиная ремонтировать каждый генератор, вы видите ауру убийцы в течение 8 сек.\nПо завершении ремонта генератора вы не оставляете следы-трещины в течение 20/25/30 сек.",
+    "en": "The first time you start repairing each Generator, you see the Killer's Aura for 8s.\nWhenever a Generator is completed, you leave no Scratch Marks for 20/25/30s."
+  },
+  "potential-energy": {
+    "ru": "Во время починки нажмите кнопка активной способности 2, чтобы получить жетоны вместо прогресса (до 10/15/20 шт.).\nЕсли у вас есть хотя бы 1 шт. жетонов, нажмите кнопка активной способности 2, чтобы истратить их все и получить 1% прогресса за каждый.\nЕсли вы получаете урон, все жетоны теряются.",
+    "en": "While repairing, use Activatable Button 2 to earn Tokens instead of progress, up to 10/15/20 Tokens.\nWhile you have at least 1 Token, Activatable Button 2 to spend all Tokens and gain 1% progress for each Token spent.\nWhenever you take damage, lose all Tokens."
+  },
+  "power-struggle": {
+    "ru": "Если убийца несет вас, когда прогресс попыток вырваться достиг 25/20/15%, а рядом появляется стоящая доска, вы можете опрокинуть ее и оглушить убийцу.\nКогда вы смертельно ранены, вы видите ауры стоящих досок.",
+    "en": "While carried by the Killer, while you have at least 25/20/15% wiggle and next to an Upright Pallet, you can drop it to stun the Killer.\nWhile downed, you see the Auras of Upright Pallets."
+  },
+  "premonition": {
+    "ru": "Если за вами не гонится убийца, то когда вы смотрите в его направлении с расстояния в пределах 32 м:\nвы получаете оповещение;\nвы видите ауру убийцы в течение 3 сек.\nПерезарядка: 55/50/45 сек.",
+    "en": "While not chased by the Killer, whenever you look in the Killer’s direction within 32m:\nYou are notified.\nYou see the Killer's Aura for 3s.\nCooldown: 55/50/45s.",
+    "ruCore": "Вне погони взгляд в сторону убийцы в пределах 32 м даёт уведомление.\nВы видите ауру убийцы 3 сек.\nПерезарядка: 55/50/45 сек."
+  },
+  "prove-thyself": {
+    "ru": "Скорость ремонта всех выживших увеличивается на 6/8/10% за каждого выжившего в радиусе 4 м.",
+    "en": "For each other Survivor within 4m of you, all Survivors repair 6/8/10% faster."
+  },
+  "quick-and-quiet": {
+    "ru": "Вы бесшумно прячетесь в ящиках и прыгаете. Убийца не оповещается. Перезарядка: 25/20/15 сек.",
+    "en": "You hide in Lockers and vault silently. The Killer is not alerted. Cooldown: 25/20/15s."
+  },
+  "quick-gambit": {
+    "ru": "Когда убийца вас преследует:\nвы видите ауры остальных выживших;\nте ремонтируют генераторы на 3/4/5% быстрее.\nКогда вы получаете урон, эффект перезаряжается: 40 сек.",
+    "en": "While chased by the Killer:\nYou see the Auras of other Survivors.\nOther Survivors repair 3/4/5% faster.\nWhenever you take damage, cooldown: 40s."
+  },
+  "rapid-response": {
+    "ru": "За быстрый выход из шкафчика вы получаете эффект «Усталость» на 30/25/20 сек.\nПолучая эффект «Усталость», вы видите ауру убийцы в течение 2 сек.",
+    "en": "Whenever you fast-exit a Locker, you gain Exhausted for 30/25/20s.\nWhenever you gain Exhausted, you see the Killer's Aura for 2s."
+  },
+  "reactive-healing": {
+    "ru": "Когда вы ранены, если в радиусе 32 м от вас другой выживший получает урон, вы получаете 40/45/50% недостающего прогресса лечения.",
+    "en": "While injured, whenever another Survivor within 32m of you takes damage, you gain 40/45/50% missing healing progress."
+  },
+  "reassurance": {
+    "ru": "Стоя в 6 м от выжившего на крюке, нажмите кнопка активной способности 2, чтобы остановить прогресс жертвоприношения на 20/25/30 сек. Срабатывает только раз для каждого крюка.",
+    "en": "Once per Hook State, while within 6m of a hooked Survivor, use Activatable Button 2 to stop the sacrifice progress for 20/25/30s."
+  },
+  "red-herring": {
+    "ru": "Когда чините генератор не менее 1 сек., вы видите его ауру.\nКогда вы прячетесь в шкафчике, убийца получает оповещение о генераторе. Перезарядка: 25/20/15 сек.",
+    "en": "After you repair a Generator for at least 1s, you see its Aura.\nWhen you hide in a Locker, the Killer is alerted to the Generator. Cooldown: 25/20/15s."
+  },
+  "repressed-alliance": {
+    "ru": "Если вы в одиночку ремонтируете генераторы в течение 40/35/30 сек., нажмите кнопка активной способности 1, чтобы заблокировать генератор на 15 сек.",
+    "en": "After repairing Generators for 40/35/30s, while repairing a Generator alone, use Activatable Button 1 to block that generator for 15s."
+  },
+  "residual-manifest": {
+    "ru": "Когда вы ослепляете убийцу, он получает эффект «Слепота» на 20/25/30 сек.\nВы можете обыскать сундук 1 раз(а). При первом обыске в сундуке вы найдете необычный фонарик.",
+    "en": "Whenever you blind the Killer, they gain Blindness for 20/25/30s.\nYou can rummage Chests 1 time. The first time you rummage a Chest, it will contain an uncommon Flashlight."
+  },
+  "resilience": {
+    "ru": "Когда вы ранены:\nблагословление и очистка тотемов ускоряются на 7/8/9%;\nлечение ускоряется на 7/8/9%;\nскорость открытия ворот увеличивается на 7/8/9%;\nскорость починки увеличивается на 7/8/9%;\nвы ломаете крюки на 7/8/9% быстрее;\nвы снимаете выживших с крюка на 7/8/9% быстрее;\nвы открываете сундуки на 7/8/9% быстрее;\nвы прыгаете на 7/8/9% быстрее.",
+    "en": "While injured:\nYou bless and cleanse Totems 7/8/9% faster.\nYou heal 7/8/9% faster.\nYou open Exit Gates 7/8/9% faster.\nYou repair 7/8/9% faster.\nYou sabotage Hooks 7/8/9% faster.\nYou unhook Survivors 7/8/9% faster.\nYou unlock chests 7/8/9% faster.\nYou vault 7/8/9% faster.",
+    "ruCore": "Пока вы ранены, скорость ряда действий выше на 7/8/9%.\nБонус действует на ремонт, лечение, тотемы, ворота, сундуки, саботаж, спасение с крюка и прыжки через окна."
+  },
+  "resurgence": {
+    "ru": "Когда вас снимают с крюка, вы получаете 50/60/70% прогресса лечения.",
+    "en": "Whenever you are unhooked, you gain 50/60/70% healing progress."
+  },
+  "road-life": {
+    "ru": "Пока ранены и чините генератор:\nза отличную базовую проверку реакции вы получите 1 шт. жетонов;\nпровалив базовую проверку реакции, вы теряете 1 шт. жетонов.\nЕсли у вас есть 6/5/4 шт. жетонов, вы можете лечить себя. Потратьте их все, чтобы лечиться на 10% быстрее. Эффект сохраняется еще 4 сек. после прерывания лечения.",
+    "en": "While injured and repairing a Generator:\nWhenever you hit a great basic Skill Check, you earn 1 Token.\nWhenever you miss a basic Skill Check, you lose 1 token.\nWhen you have 6/5/4 Tokens, you can heal yourself. Spend all Tokens to heal yourself 10% faster. When you stop healing, this ends after 4s."
+  },
+  "rookie-spirit": {
+    "ru": "Пройдя базовые проверки реакции при починке 5/4/3 раз(а), вы начинаете видеть ауры генераторов, прогресс которых снижается.",
+    "en": "After you hit 5/4/3 basic repair Skill Checks, while a Generator is regressing, you see its Aura."
+  },
+  "saboteur": {
+    "ru": "В пределах 56 м от места, где убийца поднял и понес выжившего, вы видите ауры обычных и секущих крюков.\nВы можете ломать крюки. Перезарядка: 70/65/60 сек.",
+    "en": "Within 56m of where another Survivor was picked-up by the Killer and is being carried, you see the Auras of Hooks and Scourge Hooks.\nYou can sabotage Hooks. Cooldown: 70/65/60s."
+  },
+  "salvation-s-cry": {
+    "ru": "Всякий раз, когда убийца начинает гнаться за вами:\nвы видите ауры других выживших в течение 1/2/3 сек.;\nнепреследуемые выжившие видят вашу ауру в течение 5 сек.;\nнепреследуемые выжившие видят ауру убийцы в течение 5 сек.",
+    "en": "Whenever the Killer starts chasing you:\nYou see the Auras of other Survivors for 1/2/3s.\nSurvivors not being chased see your Aura for 5s.\nSurvivors not being chased see the Killer's Aura for 5s.",
+    "ruCore": "Когда убийца начинает погоню за вами, вы видите ауры других выживших 1/2/3 секунды.\nВыжившие вне погони видят вашу ауру и ауру убийцы 5 секунд."
+  },
+  "scavenger": {
+    "ru": "Если вы заняты починкой, а ваш ящик с инструментами пуст, за каждую отличную базовую проверку реакции вы получаете жетоны (1 шт.).\nЕсли накопить жетоны в количестве 5 и потратить их все:\nвы мгновенно перезаряжаете ящик с инструментами;\nпродолжать ремонт вы будете на 50% медленнее в течение 40/35/30 сек.\nВы можете обыскать сундук 1 раз(а). При первом обыске в сундуке будет необычный ящик с инструментами.",
+    "en": "While repairing and while your Toolbox is empty, whenever you hit a great basic Skill Check, you earn 1 Token.\nWhen you have 5 Tokens, spend them all:\nYour Toolbox is recharged instantly.\nYou repair 50% slower for 40/35/30s.\nYou can rummage Chests 1 time. The first time you rummage a Chest, it will contain an uncommon Toolbox."
+  },
+  "scene-partner": {
+    "ru": "Если вы в радиусе террора убийцы и смотрите на него, то:\nвы кричите, а затем видите ауру убийцы в течение 4/5/6 сек.;\nс вероятностью 50% вы закричите снова. Если это произойдет, вы сможете видеть ауру убийцы еще 2 сек.\nПерезарядка: 40 сек.",
+    "en": "While you are within the Killer's Terror Radius, whenever you look at them:\nScream, then see the Killer's Aura for 4/5/6s.\nThere is a 50% chance you will scream again. If you do, you see the Killer's Aura for 2s more.\nCooldown: 40s."
+  },
+  "second-wind": {
+    "ru": "Если вы исцелили выжившего в состоянии «1», не имея эффекта «Ослабление», то когда вас снимают с крюка, вы получаете эффект «Ослабление».\nЕсли вы не получите смертельного ранения в течение 28/24/20 сек., то мгновенно исцелитесь.",
+    "en": "After you heal 1 Survivor, while not Broken, when you are unhooked, you gain Broken.\nAfter 28/24/20s, if you are not downed, you are instantly healed."
+  },
+  "self-care": {
+    "ru": "Вы можете лечить себя, но на 75/70/65% медленнее.",
+    "en": "You can heal yourself, but 75/70/65% slower."
+  },
+  "self-preservation": {
+    "ru": "Когда другого выжившего вешают на крюк, вы получаете эффект «Ускользание» на 13/14/15 сек.",
+    "en": "Whenever another Survivor is hooked, you gain Elusive for 13/14/15s."
+  },
+  "shared-trauma": {
+    "ru": "Каждый раз, когда вы принимаете удар на себя, все выжившие в пределах 12 м оправляются от эффекта «Усталость», срываясь на бег в течение 30/35/40 сек.\nВ пределах 32 м вы видите ауры выживших (до Усталость).",
+    "en": "Whenever you take a protection hit, all Survivors within 12m recover from Exhausted while running for 30/35/40s.\nWithin 32m, you see the Auras of Exhausted Survivors."
+  },
+  "shoulder-the-burden": {
+    "ru": "Один раз за матч, если у вас менее 2 стадий крюка, то, когда вы рядом выжившим на крюке, нажмите кнопка активной способности 2, чтобы снять товарища:\nтот потеряет 1 стадию крюка;\nвы получите 1 стадию крюка;\nвы закричите;\nвы получите ранение;\nвы получите эффект «Ослабление» на 160/140/120 сек.",
+    "en": "Once per trial, if you have less than 2 Hook States while you are next to a hooked Survivor, use Activatable Button 2 to unhook them:\nThey lose 1 Hook State.\nYou gain 1 Hook State.\nYou scream.\nYou become Injured.\nYou gain Broken for 160/140/120s."
+  },
+  "slippery-meat": {
+    "ru": "Другие выжившие снимают вас с крюка на 65/70/75% быстрее.\nКаждый раз, когда вас снимают с крюка, вы получаете дополнительно 7% к «Спешке».",
+    "en": "Other Survivors unhook you 65/70/75% faster.\nWhenever you are unhooked, you gain 7% more Haste."
+  },
+  "small-game": {
+    "ru": "Вы видите ауру тотема, оказываясь в пределах 10/11/12 м от него.",
+    "en": "Within 10/11/12m of a Totem, you see its Aura."
+  },
+  "smash-hit": {
+    "ru": "Если вы оглушаете убийцу доской, то:\nполучаете 50% эффекта «Спешка» на 4 сек.;\nполучаете эффект «Усталость» на 30/25/20 сек.",
+    "en": "Whenever you Pallet-stun the Killer:\nYou gain 50% Haste for 4s.\nYou gain Exhausted for 30/25/20s."
+  },
+  "solidarity": {
+    "ru": "Когда вы ранены и лечите другого выжившего, вы также лечитесь со скоростью 65/70/75%.",
+    "en": "While injured and healing another Survivor, you also gain healing progress at 65/70/75% speed."
+  },
+  "soul-guard": {
+    "ru": "Вы можете восстановиться полностью, пока прокляты.\nЕсли вы полностью восстанавливаетесь, то получаете эффект «Стойкость» на 4/6/8 сек. Перезарядка 30 сек.",
+    "en": "While hexed, you can fully recover.\nWhenever you fully recover, you gain Endurance for 4/6/8s. Cooldown: 30s."
+  },
+  "specialist": {
+    "ru": "Обыскивая или открывая сундук, вы получаете жетоны (1, максимум — 6).\nЕсли во время ремонта вы отлично проходите базовую проверку реакции, все жетоны расходуются. За каждый потраченный жетон генератор получает +2/3/4% постоянного прогресса.",
+    "en": "Whenever you rummage or unlock a Chest, you earn 1 Token, up to 6.\nWhile repairing a Generator, whenever you hit a great basic Skill Check, spend all Tokens. For each Token spent, the Generator gains 2/3/4% permanent progress."
+  },
+  "spine-chill": {
+    "ru": "Когда убийца находится в пределах 40 м и смотрит на вас:\nвы получаете оповещение;\nвы не можете кричать в течение 12 сек.;\nвы совершаете прыжки на 10% быстрее в течение 12 сек.\nПерезарядка: 40/35/30 сек.",
+    "en": "Whenever the Killer looks at you within 40m:\nYou are notified.\nYou cannot scream for 12s.\nYou vault 10% faster for 12s.\nCooldown: 40/35/30s"
+  },
+  "sprint-burst": {
+    "ru": "Когда вы переходите на бег, то:\nполучаете 50% эффекта «Спешка» на 2 сек.\nПолучаете эффект «Усталость» на 60/50/40 сек.",
+    "en": "Whenever you start running:\nYou gain 50% Haste for 2s.\nYou gain Exhausted for 60/50/40s."
+  },
+  "stake-out": {
+    "ru": "Прячась в течение 15 сек. в пределах 24 м от убийцы и находясь в его радиусе террора, вы получаете 1 шт. жетонов (макс. 2/3/4).\nЕсли у вас есть хотя бы 1 шт. жетонов, базовые проверки реакции заменяются особыми проверками. При успешной особой проверке реакции вы получаете дополнительно 4% к прогрессу.\nНезависимо от результатов проверки вы теряете 1 шт. жетонов.",
+    "en": "After hiding for 15s within 24m of the Killer, while in their Terror Radius, you earn 1 Token, up to 2/3/4.\nWhile you have at least 1 Token, basic Skill Checks are replaced by special Skill Checks. Special Skill Checks grant +4% more progress.\nWhenever you hit or miss a special Skill Check, spend 1 Token.",
+    "ruCore": "В радиусе террора до 24 м от убийцы вне погони вы получаете 1 жетон каждые 15 сек. Максимум 2/3/4.\nОсобая проверка тратит жетон даже при ошибке. Успех даёт +4% прогресса."
+  },
+  "still-sight": {
+    "ru": "Если вы бездействовали в течение 4/3/2 сек., то пока вы не начали движение, в радиусе 24 м будет видно:\nауру убийцы;\nауры сундуков;\nауры генераторов.",
+    "en": "After being idle for 4/3/2s, within 24m, until you start moving:\nYou see the Killer's Aura.\nYou see the Auras of Chests.\nYou see the Auras of Generators."
+  },
+  "streetwise": {
+    "ru": "Когда вы впервые тратите все заряды предмета, аура убийцы проявляется на 8 сек.\nКогда вы забираете предмет из сундука, количество его зарядов увеличивается на 60/70/80%.",
+    "en": "The first time you deplete an item's Charges, you see the Killer's Aura for 8s.\nWhenever you loot an item from a Chest, it has 60/70/80% more Charges."
+  },
+  "strength-in-shadows": {
+    "ru": "Если вы находитесь в подвале, то:\nможете исцелить себя, но на 30% медленнее.\nЗавершая лечение, вы видите ауру убийцы в течение 6/8/10 сек.",
+    "en": "While in the Basement:\nYou can heal yourself, but 30% slower.\nWhenever you finish healing, you see the Killer's Aura for 6/8/10s."
+  },
+  "teamwork-collective-stealth": {
+    "ru": "Когда вас завершает лечить другой выживший, пока вы в пределах 8/12/16 м друг от друга, вы оба не оставляете следы-трещины. Когда вы расходитесь, эффект сохраняется еще 4 сек.",
+    "en": "Whenever another Survivor finishes healing you, while within 8/12/16m of each other, you both leave no Scratch Marks. When either of you leaves the range, this ends after 4s."
+  },
+  "teamwork-full-circuit": {
+    "ru": "За каждого выжившего, ремонтирующего генератор вместе с вами, размер зоны хорошей базовой проверки реакции увеличивается на 15/20/25%.\nЕсли вы чините генератор с выжившим, прогресс идет на 5% быстрее.",
+    "en": "For each other Survivor repairing a Generator with you, good basic Skill Check zones are 15/20/25% bigger.\nWhile repairing with at least 1 other Survivor, you repair 5% faster."
+  },
+  "teamwork-power-of-two": {
+    "ru": "Если вы лечите другого выжившего и остаетесь в пределах 8/12/16 м друг от друга, вы оба получаете 5% эффекта «Спешка». Когда вы расходитесь, эффект сохраняется еще 4 сек.",
+    "en": "Whenever you finish healing another Survivor, while you stay within 8/12/16m of each other, you both gain 5% Haste. When either of you leaves the range, this ends after 4s."
+  },
+  "teamwork-soft-spoken": {
+    "ru": "За каждого выжившего, ремонтирующего генератор вместе с вами, радиус слышимости шума от починки уменьшается на 15/20/25%.\nЕсли вы чините генератор с выжившим, прогресс идет на 5% быстрее.",
+    "en": "For each other Survivor repairing a Generator with you, the range of Generator repair noises is 15/20/25% smaller.\nWhile repairing with at least 1 other Survivor, you repair 5% faster."
+  },
+  "teamwork-throw-down": {
+    "ru": "Когда вы ослепляете убийцу или оглушаете его доской, то в течение 6/8/10 сек. остальные раненые выжившие в радиусе 24 м:\nполучают эффект «Стойкость»;\nвидят ауру убийцы.",
+    "en": "Whenever you blind or Pallet-stun the Killer, for 6/8/10s, other injured Survivors within 24m:\nGain Endurance.\nSee the Killer's Aura."
+  },
+  "teamwork-toughen-up": {
+    "ru": "Если другой выживший, пока вы ранены, ослепляет или оглушает доской убийцу в пределах 24 м от вас, в течение 20/25/30 сек. вы:\nне стонете от боли;\nне оставляете лужи крови;\nне оставляете следы-трещины.",
+    "en": "While injured, whenever another Survivor within 24m of you blinds or Pallet-stuns the Killer, for 20/25/30s:\nYou make no Grunts of Pain.\nYou leave no Pools of Blood.\nYou leave no Scratch Marks."
+  },
+  "technician": {
+    "ru": "Пока вы чините генератор:\nрадиус его шума уменьшается на 16 м.\nКогда вы проваливаете базовую проверку ремонта, генератор не взрывается, но теряет на 4/3/2% прогресса больше.",
+    "en": "While repairing a Generator:\nThe range of Generator repair noises is 16m shorter.\nWhenever you miss a basic Skill Check, the Generator does not explode, but loses 4/3/2% more progress."
+  },
+  "tenacity": {
+    "ru": "Когда смертельно ранены:\nвы получаете 30/40/50% эффекта «Спешка»;\nвы можете одновременно ползти и восстанавливаться;\nваши стоны от боли звучат на 75% тише.",
+    "en": "While downed:\nYou gain 30/40/50% Haste.\nYou can crawl and recover at the same time.\nYour Grunts of Pain are 75% quieter.\nThe Killer cannot see your Aura."
+  },
+  "this-is-not-happening": {
+    "ru": "Зоны хорошей базовой проверки реакции увеличиваются на 150/175/200%.",
+    "en": "Good basic Skill Check zones are 150/175/200% bigger."
+  },
+  "troubleshooter": {
+    "ru": "Когда убийца преследует вас:\nвы видите ауру генератора с наибольшим прогрессом;\nроняя доску, вы видите ауру убийцы в течение 4/5/6 сек.\nДействует еще 6/8/10 сек после того, как убийца перестает за вами гнаться.",
+    "en": "While chased by the Killer:\nYou see the Aura of the Generator with the most progress.\nWhenever you drop a Pallet, you see the Killer's Aura for 4/5/6s.\nWhen the Killer stops chasing you, this ends after 6/8/10s.",
+    "ruCore": "Во время погони: видите ауру генератора с наибольшим прогрессом.\nПосле сброса доски: аура убийцы на 4/5/6 сек.\nЭффекты держатся ещё 6/8/10 сек после конца погони."
+  },
+  "unbreakable": {
+    "ru": "Один раз за матч вы можете полностью исцелиться от смертельного ранения, нанесенного вам убийцей.\nСо смертельным ранением вы восстанавливаетесь на 25/30/35% быстрее.",
+    "en": "Once per trial, while downed by the Killer, you can fully recover.\nWhile downed, you recover 25/30/35% faster."
+  },
+  "up-the-ante": {
+    "ru": "За каждого вашего живого товарища все выжившие получают 1/2/3% удачи.\nВсе выжившие могут пытаться самостоятельно слезать с крюков.",
+    "en": "For each other Survivor alive, all Survivors are 1/2/3% luckier.\nAll Survivors can attempt to unhook themselves."
+  },
+  "urban-evasion": {
+    "ru": "Вы получаете 90/95/100% эффекта «Спешка», когда пригнулись.",
+    "en": "While crouched, you gain 90/95/100% Haste."
+  },
+  "valkyrie-s-rage": {
+    "ru": "Если вы уходили от погони 40/35/30 сек., то в следующий раз, когда обрушите доски на убийцу, тот будет оставаться оглушенным на 75% дольше.",
+    "en": "After being chased for 40/35/30s, the next time you Pallet-stun the Killer, they are stunned for 75% longer."
+  },
+  "vigil": {
+    "ru": "Все выжившие в пределах 16 м от вас теряют эффект «Усталость» на 20/25/30% быстрее.\nЕсли они отойдут дальше, этот навык будет действовать на них еще 15 сек.",
+    "en": "All Survivors within 16m of you lose Exhausted 20/25/30% faster.\nThis effect ends 15s after they leave your range.",
+    "ruCore": "Выжившие в радиусе 16 м теряют «Усталость» на 20/25/30 % быстрее.\nПосле выхода из радиуса эффект длится ещё 15 сек."
+  },
+  "visionary": {
+    "ru": "Вы видите ауры генераторов в радиусе 32 м.\nКогда ремонт генератора завершен, перезарядка: 20/18/16 сек.",
+    "en": "Within 32m of you, you see the Auras of Generators.\nWhenever a Generator is completed, cooldown: 20/18/16s."
+  },
+  "wake-up": {
+    "ru": "Когда завершается ремонт всех генераторов:\nвы видите ауры рубильников ворот;\nкогда вы открываете ворота, другие выжившие видят вашу ауру;\nвы открываете ворота на 8/9/10% быстрее и еще на 20% быстрее за каждого другого уцелевшего выжившего.",
+    "en": "When all Generators are completed:\nYou see the Auras of Exit Gate Switches.\nWhile opening an Exit Gate, other Survivors see your Aura.\nYou open Exit Gates 8/9/10% faster, and an additional 20% faster for each other Survivor alive."
+  },
+  "we-see-you": {
+    "ru": "Если убийца видит вашу ауру, вы получаете жетон (1). Перезарядка: 10 сек.\nКогда вы накопите жетоны (4 шт.), то сможете потратить их все, чтобы дать себе и другим выжившим возможность видеть ауру убийцы в течение 10/12,5/15 сек.",
+    "en": "Whenever the Killer sees your Aura, you earn 1 Token. Cooldown: 10s.\nWhen you have 4 Tokens, spend them all. Then, all Survivors see the Killer's Aura for 10/12.5/15s."
+  },
+  "we-ll-make-it": {
+    "ru": "После того, как вы снимаете выжившего с крюка, вы лечите остальных на 70/80/90% быстрее в течение 100 сек.",
+    "en": "Whenever you unhook a Survivor, for 70/80/90s, you heal other Survivors 100% faster."
+  },
+  "we-re-gonna-live-forever": {
+    "ru": "Вы лечите смертельно раненых выживших на 100% быстрее.\nКогда лечение смертельно раненого заканчивается, он получает эффект «Стойкость» на 6/8/10 сек. Перезарядка: 30 сек.",
+    "en": "You heal downed Survivors 100% faster.\nWhenever you finish healing a downed Survivor, they gain Endurance for 6/8/10s. Cooldown: 30s."
+  },
+  "wicked": {
+    "ru": "Находясь в подвале, вы можете самостоятельно слезть с крюка.\nКогда вас снимают или вы освобождаетесь сами, вы видите ауру убийцы в течение 16/18/20 сек.",
+    "en": "While in the Basement, you can unhook yourself.\nWhenever you are unhooked, you see the Killer's Aura for 16/18/20s."
+  },
+  "wide-open-throttle": {
+    "ru": "Когда быстро перепрыгиваете через доски:\nвы получаете 10/12,5/15% эффекта «Спешка» на 3 сек.;\nдоски обновляются и блокируются на 60 сек., а все выжившие в это время видят их ауру.\nПерезарядка: 60 сек.",
+    "en": "Whenever you fast-vault a Pallet:\nYou gain 10/12.5/15% Haste for 3s.\nThe Pallet is reset, blocked for 60s, and all Survivors see its Aura for that time.\nCooldown: 60s."
+  },
+  "will-to-live": {
+    "ru": "Когда вас снимают с крюка, но не все генераторы еще отремонтированы, то в течение следующих 40/50/60 сек.: когда убийца хватает вас, один раз за матч вы должны пройти особую проверку реакции, и в случае успеха вы:\nоглушите убийцу на 4 сек.;\nстанете объектом его одержимости.\nДействия, привлекающие внимание, отменяют этот эффект. В начале матча у вас больше шансов стать объектом одержимости.",
+    "en": "Until all Generators are completed, whenever you are unhooked, for the next 40/50/60s: when the Killer picks you up, once per trial, hit a Special Skill check:\nStun the Killer for 4s.\nBecome the Obsession.\nThis is disabled by conspicuous actions. At the start of the trial, you are more likely to be the Obsession."
+  },
+  "windows-of-opportunity": {
+    "ru": "Вы видите ауры окон, находящихся в пределах 24 м. Вы прыгаете в окна на 10% быстрее. После прыжка в окно начинается перезарядка на 40/35/30 сек.",
+    "en": "Unlocks potential in your Aura-reading ability. The Auras of Windows are revealed to you within 24 metres. You vault Windows +10 % faster. Windows of Opportunity goes on a 40/35/30 seconds cool-down when you vault a Window."
+  },
+  "wiretap": {
+    "ru": "После починки 40% генераторов нажмите кнопка активной способности 2 рядом с генератором, чтобы установить ловушку, которая сохраняется 100/110/120 сек. или до тех пор, пока убийца не повредит генератор. В течение этого времени все выжившие видят ауру этого генератора.\nВсе выжившие видят ауру убийцы, пока тот находится в радиусе 14 м от этого генератора.",
+    "en": "After repairing 40% of Generators, while next to a Generator, use Activatable Button 2 to trap it for 100/110/120s or until the Killer damages that Generator. All Survivors see that Generator's Aura for that time.\nWhile the Killer is within 14m of that Generator, all Survivors see the Killer's Aura."
+  },
+  "a-nurse-s-calling": {
+    "ru": "В радиусе 28/30/32 м вы видите ауры выживших, которые лечатся сами или получают лечение.",
+    "en": "Within 28/30/32m of Survivors who are healing or being healed, you see their Auras."
+  },
+  "agitation": {
+    "ru": "Когда несете выжившего:\nвы получаете 14/16/18% эффекта «Спешка»;\nваш радиус террора расширяется на 12 м.",
+    "en": "While carrying a Survivor:\nYou gain 14/16/18% Haste.\nYour Terror Radius is 12m larger."
+  },
+  "alien-instinct": {
+    "ru": "Когда вы вешаете выжившего на крюк, самый дальний от вас раненый выживший:\nПолучает эффект «Забывчивость» на 40/50/60 сек.\nВы видите его ауру в течение 8 сек.",
+    "en": "Whenever you hook a Survivor, the farthest injured Survivor:\nGains Oblivious for 40/50/60s.\nYou see their Aura for 8s."
+  },
+  "all-shaking-thunder": {
+    "ru": "Когда вы падаете с высоты не менее 1,25 м, ваши атаки с выпадом становятся длиннее на 75% в течение 15/20/25 сек. Перезарядка: 5 сек.",
+    "en": "Whenever you fall from at least 1.25m, your lunge-attacks are 75% longer for 15/20/25s. Cooldown: 5s."
+  },
+  "awakened-awareness": {
+    "ru": "Неся выжившего, вы видите ауры его товарищей в радиусе 16/18/20 м от вас.",
+    "en": "While carrying a Survivor, within 16/18/20m of you, you see the Auras of other Survivors."
+  },
+  "bamboozle": {
+    "ru": "Когда вы прыгаете в окно, оно блокируется для выживших на 8/12/16 сек.\nВы совершаете базовый прыжок в окно на 5/10/15% быстрее.\nОдновременно может быть заблокировано только 1 окно.",
+    "en": "Whenever you vault a Window, it is blocked for Survivors for 8/12/16s.\nYou basic-vault Windows 5/10/15% faster.\nOnly 1 Window can be blocked at a time."
+  },
+  "barbecue-and-chilli": {
+    "ru": "Вешая выжившего на крюк, вы в течение 5 сек. видите ауры всех выживших на расстоянии 60/50/40 и более метров от выжившего на крюке.",
+    "en": "Whenever you hook a Survivor, for 5s, you see the Auras of all Survivors who are at least 60/50/40m away from the hooked Survivor."
+  },
+  "beast-of-prey": {
+    "ru": "Когда вас охватывает кровожадность, вы получаете эффект «Незаметность» на 30/35/40 сек.",
+    "en": "Whenever you gain Bloodlust, gain Undetectable for 30/35/40s."
+  },
+  "bitter-murmur": {
+    "ru": "По окончании починки генератора вы в течение 10 сек. видите ауры выживших в радиусе 20 м от него.\nКогда все генераторы отремонтированы, ауры всех выживших становятся видны на 16/18/20 сек.",
+    "en": "Whenever a Generator is completed, you see the Auras of Survivors within 20m of it for 10s.\nWhen all Generators are completed, you see the Auras of all Survivors for 16/18/20s.",
+    "ruCore": "При починке генератора вы 10 сек. видите ауры выживших в 20 м от него.\nКогда починены все генераторы — ауры всех выживших на 16/18/20 сек."
+  },
+  "blood-echo": {
+    "ru": "Когда вы вешаете выжившего на крюк, на 20/25/30 сек. все раненые выжившие:\nполучают эффект «Усталость»;\nполучают эффект «Кровотечение».",
+    "en": "Whenever you hook a Survivor, for 20/25/30s, all injured Survivors:\nGain Exhausted.\nGain Hemorrhage."
+  },
+  "blood-warden": {
+    "ru": "Один раз за матч, когда открываются ворота, повесьте выжившего на крюк, чтобы перекрыть оба выхода на 40/50/60 сек.\nВы видите ауры выживших в областях выхода.",
+    "en": "When an Exit Gate is opened, once per trial, when you hook a Survivor, both Exits are blocked for 40/50/60s.\nYou see the Auras of Survivors within Exit Thresholds."
+  },
+  "bloodhound": {
+    "ru": "Лужи крови становятся ярче и остаются на 2/3/4 сек. дольше.",
+    "en": "Pools of Blood are brighter and last 2/3/4s longer."
+  },
+  "brutal-strength": {
+    "ru": "Базовая атака ломает доски, разрушаемые стены и повреждает генераторы на 10/15/20% быстрее.",
+    "en": "You basic-break Pallets and Breakable Walls, and damage Generators 10/15/20% faster."
+  },
+  "call-of-brine": {
+    "ru": "Когда вы повреждаете генератор, его прогресс снижается на 30/40/50% быстрее в течение 90 сек.\nЕсли за это время чинящий его выживший хорошо проходит базовую проверку реакции, вы получаете уведомление.",
+    "en": "Whenever you damage a Generator, it regresses 30/40/50% faster for 90s.\nFor that time, whenever a Survivor hits a good basic Skill Check while repairing that Generator, you are alerted."
+  },
+  "celestial-witness": {
+    "ru": "Раз в 30 сек., если объект одержимости хотя бы в 40 м от вас, вы видите его ауру в течение 2/2,5/3 сек. В противном случае объектом становится другой выживший, самый дальний от вас.",
+    "en": "Every 30s, if the Obsession is at least 40m away from you, you see their Aura for 2/2.5/3s. Otherwise, the farthest Survivor becomes the Obsession.",
+    "ruCore": "Раз в 30 секунд, если одержимость не ближе 40 метров, её аура открывается вам на 2/2.5/3 секунды.\nЕсли одержимость дальше 40 метров, новой одержимостью становится самый дальний выживший."
+  },
+  "corrupt-intervention": {
+    "ru": "В начале матча самые дальние от вас генераторы (3) блокируются на 80/100/120 сек. или до тех пор, когда вы смертельно раните выжившего.",
+    "en": "When the trial starts, the 3 farthest Generators from you are blocked for 80/100/120s, or until you down a Survivor."
+  },
+  "coulrophobia": {
+    "ru": "Выжившие в вашем радиусе террора:\nлечатся на 20/25/30% медленнее;\nво время лечения индикатор базовой проверки реакции вращается на 50% быстрее.",
+    "en": "Survivors within your Terror Radius:\nHeal 20/25/30% slower.\nWhile healing, basic Skill Checks spin 50% faster."
+  },
+  "coup-de-grace": {
+    "ru": "По завершении ремонта генератора вы получаете жетоны (2, максимум — 5).\nКогда вы атакуете с выпадом, потратьте жетоны (1), чтобы увеличить выпад на 70/75/80%.",
+    "en": "Whenever a Generator is completed, you earn 2 Tokens, up to 5.\nWhenever you lunge-attack, spend 1 Token to make it 70/75/80% longer."
+  },
+  "cruel-limits": {
+    "ru": "Когда ремонт генератора завершается:\nвы видите ауры всех окон в течение 20/25/30 сек.;\nвыжившие на 20/25/30 сек. теряют возможность прыгать в любые окна.",
+    "en": "Whenever a Generator is completed:\nYou see the Auras of all Windows for 20/25/30s.\nAll Windows are blocked for Survivors for 20/25/30s."
+  },
+  "cull-the-weak": {
+    "ru": "Когда вы вешаете на крюк выжившего, которым не одержимы, то получаете жетоны (1).\nПока объект одержимости жив, за каждый жетон остальные выжившие:\nлечатся на 2/2,5/3% медленнее;\nремонтируют на 2/2,5/3% медленнее;\nломают крюки на 2/2,5/3% медленнее.\nОбъект одержимости:\nлечит других выживших на 33% быстрее;\nснимает выживших с крюков на 33 быстрее.",
+    "en": "Whenever you hook a Survivor that is not the Obsession, earn 1 token.\nWhile the Obsession is alive, for each Token:\nOther Survivors heal 2/2.5/3% slower.\nOther Survivors repair 2/2.5/3% slower.\nOther Survivors sabotage Hooks 2/2.5/3% slower.\nThe Obsession:\nHeals other Survivors 33% faster.\nUnhooks other Survivors 33% faster."
+  },
+  "dark-arrogance": {
+    "ru": "Вы совершаете базовые прыжки в окна на 15% быстрее.\nПри успешном попадании ваша базовая атака восстанавливается на 13/14/15% быстрее.\nСлепота, оглушение доской и последствия промаха базовой атакой длятся на 15% дольше.",
+    "en": "You basic-vault Windows 15% faster.\nYour successful basic-attack cooldown is 13/14/15% shorter.\nWhenever you are blinded or Pallet-stunned the duration is 15% longer."
+  },
+  "dark-devotion": {
+    "ru": "Когда объект одержимости получает урон, на 35/40/45 сек.:\nваш радиус террора становится равным 40 м;\nобъект одержимости получает ваш радиус террора;\nвы получаете эффект «Незаметность».",
+    "en": "Whenever the Obsession takes damage, for 35/40/45s:\nYour Terror Radius is set to 40m.\nThe Obsession has your Terror Radius.\nYou gain Undetectable."
+  },
+  "darkness-revealed": {
+    "ru": "Всякий раз, обыскивая шкафчик, вы видите ауры выживших в радиусе 8 м от него в течение 6/7/8 сек. Перезарядка: 30 сек.",
+    "en": "Whenever you search a Locker, you see the Auras of Survivors within 8m of Lockers for 6/7/8s. Cooldown: 30s.",
+    "ruCore": "При обыске шкафчика открываются ауры всех выживших в радиусе 8 метров от любого шкафчика.\nАуры видны 6/7/8 секунд (в зависимости от уровня перка).\nВремя восстановления: 30 секунд."
+  },
+  "dead-man-s-switch": {
+    "ru": "Если вы вешаете выжившего на крюк, то когда любой выживший в следующий раз прекращает ремонт генератора более чем на 2 сек., тот блокируется на 30/35/40 сек. Перезарядка: 30/35/40 сек.",
+    "en": "Whenever you hook a Survivor, the next time any Survivor stops repairing a Generator for more than 2s, it is blocked for 30/35/40s. Cooldown: 30/35/40s."
+  },
+  "deathbound": {
+    "ru": "Выживший кричит, когда заканчивает лечить товарища. Впоследствии, пока целитель не получает урон и находится в пределах 12/8/4 м от того, кому помогал, он:\nполучает эффект «Забывчивость»;\nвидит ауру исцеленного.\nДействует только на одного выжившего за раз.",
+    "en": "Whenever a Survivor finishes healing another, the healer screams. Then, until the healer takes damage, while they are at least 12/8/4m away from the healed Survivor:\nThe healer gains Oblivious.\nThe healer sees the healed Survivor's Aura.\nThis can only apply to one Survivor at a time."
+  },
+  "deerstalker": {
+    "ru": "Каждые 40/35/30 сек. ваша аура становится видна выжившему с минимальным временем погони на 4 сек.\nКогда выживший видит вашу ауру, вы видите его ауру.",
+    "en": "Every 40/35/30s, the Survivor with the least time in chase sees your Aura for 4s.\nWhile a Survivor sees your Aura, you see their Aura."
+  },
+  "discordance": {
+    "ru": "Когда в пределах 64/96/128 м от вас генератор чинят не менее 2 выживших, вы получаете уведомление.\nПока ремонтом занято не менее 2 выживших, вы видите его ауру. Если 2 или более выживших перестанут чинить генератор, эффект сохранится еще на 4 сек.",
+    "en": "Within 64/96/128m of you, whenever a Generator is being repaired by at least 2 Survivors, you are alerted.\nWhile that Generator is being repaired by at least 2 Survivors, you see its Aura. When it is no longer being repaired by at least 2 Survivors, this ends after 4s."
+  },
+  "dissolution": {
+    "ru": "Через 3 сек. после того, как выживший получает урон от базовой атаки, в следующие 13/14/15 сек. когда выживший быстро перепрыгивает доску в пределах вашего радиуса террора, она уничтожается.",
+    "en": "3s after a Survivor takes damage from a basic-attack, for 13/14/15s, the next time a Survivor fast-vaults a Pallet while within your Terror Radius, it is destroyed."
+  },
+  "distressing": {
+    "ru": "Выжившие в пределах вашего радиуса террора чинят на 6/7/8% медленнее.\nВаш радиус террора увеличивается на 30%.",
+    "en": "Survivors within your Terror Radius repair 6/7/8% slower.\nYour Terror Radius is 30% larger."
+  },
+  "dominance": {
+    "ru": "После каждого первого благословения или очищения выжившим тотема:\nтот блокируется на 25 сек.;\nвыживший кричит;\nвы видите его ауру в течение 3/4/5 сек.",
+    "en": "The first time each Totem is being blessed or cleansed by a Survivor:\nIt is blocked for 25s.\nThey scream.\nYou see their Aura for 3/4/5s."
+  },
+  "dragon-s-grip": {
+    "ru": "В течение 30 сек. после того, как вы повреждаете генератор, первый выживший, который его чинит:\nкричит, и вы видите его местоположение в течение 4 сек.;\nОн получает эффект «Уязвимость» на 60 сек.\nПерезарядка: 60/45/30 сек.",
+    "en": "Whenever you damage a Generator, for the next 30s, the first Survivor that repairs that Generator:\nThey scream, then you are alerted to their position for 4s.\nThey gain Exposed for 60s.\nCooldown: 60/45/30s."
+  },
+  "enduring": {
+    "ru": "Если вы не несете выжившего, оглушения от досок проходят на 40/45/50% быстрее.",
+    "en": "While not carrying a Survivor, Pallet-stuns are 40/45/50% shorter."
+  },
+  "eruption": {
+    "ru": "Когда вы повреждаете генератор, если вы смертельно ранили выжившего, все генераторы, поврежденные таким образом:\nвзрываются и теряют 10% прогресса, начиная ломаться;\nвыжившие, которые их чинят, кричат, а вы видите их ауры 8/10/12 сек.\nПерезарядка: 30 сек.",
+    "en": "Whenever you damage a Generator, when you down a Survivor, all Generators damaged this way:\nExplode, lose 10% progress and start regressing.\nSurvivors repairing them scream, then you see their Auras for 8/10/12s.\nCooldown: 30s."
+  },
+  "fire-up": {
+    "ru": "По завершении ремонта генератора вы получаете жетоны (1, максимум — 5).\nЗа каждый жетон вы:\nломаете доски и стены базовым действием на 6/7/8% быстрее;\nповреждаете генераторы на 6/7/8% быстрее;\nподбираете и роняете выживших на 6/7/8% быстрее;\nсовершаете базовые прыжки в окна на 6/7/8% быстрее.",
+    "en": "Whenever a Generator is completed, earn 1 Token, up to 5.\nFor each Token:\nYou basic-break Pallets and Breakable Walls 6/7/8% faster.\nYou damage Generators 6/7/8% faster.\nYou pick-up and drop Survivors 6/7/8% faster.\nYou basic-vault Windows 6/7/8% faster."
+  },
+  "forced-hesitation": {
+    "ru": "Когда вы наносите выжившему смертельное ранение, остальные выжившие в радиусе 16 м от него получают 20% эффекта «Замедление» на 10 сек. Перезарядка: 40/35/30 сек.",
+    "en": "Whenever you down a Survivor, other Survivors within 16m of the downed Survivor gain 20% Hindered for 10s. Cooldown: 40/35/30s."
+  },
+  "forced-penance": {
+    "ru": "Когда выживший принимает удар на себя, он получает эффект «Ослабление» на 60/70/80 сек.",
+    "en": "Whenever a Survivor takes a protection hit, they gain Broken for 60/70/80s."
+  },
+  "forever-entwined": {
+    "ru": "Когда выживший получает урон, вы получаете жетоны (1 шт., максимум — 6/7/8).\nЗа каждый жетон вы:\nвешаете выживших на 4% быстрее;\nроняете и поднимаете выживших на 4% быстрее.",
+    "en": "Whenever a Survivor takes damage, you earn 1 Token, up to 6/7/8.\nFor each Token:\nYou hook Survivors 4% faster.\nYou pick-up and drop Survivors 4% faster."
+  },
+  "franklin-s-demise": {
+    "ru": "Когда вы наносите урон выжившему базовой атакой, тот роняет предмет.\nВы видите ауры упавших предметов в радиусе 32/48/64 м.",
+    "en": "Whenever you damage a Survivor with a basic-attack, they drop their item.\nWithin 32/48/64m, you see the Auras of dropped items."
+  },
+  "funny-business": {
+    "ru": "Повреждая генератор, вы всякий раз получаете 10% эффекта «Спешка» на 10 сек. Одновременно происходит следующее (выбирается случайно):\nвы сохраняете 10% эффекта «Спешка» еще 5 сек.;\nвас оглушает на 2 сек.;\nповреждаемый генератор блокируется на 30 сек.\n;\nлетят конфетти, но ничего не происходит.\nПерезарядка: 60/50/40 сек.\nОдин и тот же эффект не происходит два раза подряд.",
+    "en": "Whenever you damage a Generator, you gain 10% Haste for 10s and one of the following occurs at random:\nYou retain your 10% Haste for 5s longer.\nYou get stunned for 2s.\nThe affected Generator is blocked for 30s.\nConfetti! But nothing happens.\nCooldown: 60/50/40s.\nThe same effect cannot happen twice in a row."
+  },
+  "furtive-chase": {
+    "ru": "Вешая объект одержимости на крюк, вы получаете:\n10% эффекта «Спешка» на 14/16/18 сек.;\nэффект «Незаметность» на 14/16/18 сек.\nКогда выживший снимает объект одержимости с крюка, он становится новым объектом вашей одержимости.",
+    "en": "Whenever you hook the Obsession:\nYou gain 10% Haste for 14/16/18s.\nYou gain Undetectable for 14/16/18s.\nWhenever the Obsession is unhooked, the Survivor who unhooked them becomes the Obsession."
+  },
+  "gaining-steam": {
+    "ru": "Находясь в пределах 16 м от починенного генератора, вы получаете 5% эффекта «Спешка». Когда вы отходите, эффект сохраняется еще 1/3/5 сек.",
+    "en": "Within 16m of a completed Generator, you gain 5% Haste. When you leave the range, this ends after 1/3/5s.",
+    "ruCore": "Рядом с готовым генератором (до 16 м) вы получаете 5% «Спешки».\nПосле выхода из зоны эффект длится ещё 1/3/5 сек."
+  },
+  "game-afoot": {
+    "ru": "Если во время погони за объектом одержимости вы ломаете доску, разрушаемую стену или повреждаете генератор базовым действием, то получаете 10% эффекта «Спешка» на 8/9/10 сек.\nКогда вы раните базовой атакой выжившего с наибольшим временем преследования, тот становится объектом одержимости.",
+    "en": "While chasing the Obsession, whenever you basic-break Pallets or Breakable Walls, or damage Generators, you gain 10% Haste for 8/9/10s.\nWhenever you damage the Survivor with the most chase time with a basic-attack, they become the Obsession."
+  },
+  "gearhead": {
+    "ru": "Если в течение 30 сек. после получения урона выживший, ремонтирующий генератор, хорошо проходит проверку реакции, вы видите его ауру в течение 6/7/8 сек.",
+    "en": "Whenever a Survivor takes damage, for the next 30s, whenever a Survivor repairing a Generator hits a good basic Skill Check, you see their Aura for 6/7/8s."
+  },
+  "genetic-limits": {
+    "ru": "Когда выживший получает урон, он получает эффект «Усталость» на 6/7/8 сек.",
+    "en": "Whenever a Survivor takes damage, they gain Exhausted for 6/7/8s."
+  },
+  "grim-embrace": {
+    "ru": "Всякий раз, впервые вешая выжившего на крюк, вы получаете жетоны (1).\nКогда вы отходите на 16 м от подвешенного выжившего, все генераторы блокируются на 6/8/10 сек.\nКогда количество ваших жетонов достигает 4, и вы отходите на 16 м от подвешенного выжившего:\nвсе генераторы блокируются на 40 сек.;\nв течение 10 сек. вы видите ауру объекта одержимости.",
+    "en": "Whenever you Hook a Survivor for the first time, earn 1 Token.\nWhen you move 16m away from the hooked Survivor, all Generators are blocked for 6/8/10s.\nWhen you have 4 Tokens, when you move 16m away from the hooked Survivor:\nAll Generators are blocked for 40s.\nYou see the Obsession's Aura for 10s."
+  },
+  "haywire": {
+    "ru": "Рубильники ворот с прогрессом не менее 80% теряют его со скоростью 80/90/100%.\nВо время потери их прогресса выжившие видят, как лампочки ворот хаотично моргают.",
+    "en": "Exit Gate Switches with at least 80% progress regress at 80/90/100% speed.\nWhile they are regressing, Survivors see the Exit Gate Lights flicker randomly."
+  },
+  "help-wanted": {
+    "ru": "Когда вы повреждаете генератор, тот становится дефектным.\nКогда выжившие завершают ремонт этого генератора:\nваши базовые успешные атаки перезаряжаются на 25% быстрее в течение 70/80/90 сек.;\nгенераторы, которые не чинят, портятся со скоростью 150% в течение 70/80/90 сек.;\nостальные генераторы перестают быть дефектными.\nОдновременно в матче может существовать до 3 дефектных генераторов.",
+    "en": "Whenever you damage a Generator, it is compromised.\nWhen any compromised Generator is completed by Survivors:\nYour successful basic-attack cooldowns are 25% shorter for 70/80/90s.\nGenerators not being repaired regress at 150% speed for 70/80/90s.\nOther Generators lose compromised.\nUp to 3 Generators can be compromised at a time.",
+    "ruCore": "Повреждённый генератор становится дефектным; одновременно их может быть 3.\nКогда дефектный генератор дочинят, на 70/80/90 сек. восстановление после успешных базовых атак быстрее на 25 %.\nВ это же время генераторы, которые никто не чинит, откатываются на 150 % обычной скорости."
+  },
+  "hex-blood-favour": {
+    "ru": "В начале матча загорается тусклый тотем.\nКогда вы наносите урон базовой атакой здоровому выжившему, стоящие доски в радиусе 32 м от него блокируются на 13/14/15 сек.",
+    "en": "When the trial starts, a Dull Totem ignites.\nWhenever a healthy Survivor becomes injured by your basic-attack, Upright Pallets within 32m of them are blocked for 13/14/15s."
+  },
+  "hex-crowd-control": {
+    "ru": "Когда выживший впервые совершает средний или быстрый прыжок в окно, зажигается тусклый тотем.\nПоследние окна (4/5/6), через которые выжившие совершали средний или быстрый прыжок, блокируются.\nВы совершаете базовые прыжки в окна на 15% быстрее.\nВы видите ауры заблокированных окон на расстоянии в 24 м.",
+    "en": "The first time a Survivor medium or fast-vaults a Window, a Dull Totem ignites.\nThe last 4/5/6 Windows Survivors medium or fast-vault are blocked.\nYou basic-vault blocked Windows 15% faster.\nYou see the Auras of blocked Windows within 24m."
+  },
+  "hex-devour-hope": {
+    "ru": "В начале матча зажигается тусклый тотем.\nКогда выжившего снимают с крюка не менее чем в 24 м от вас, вы получаете жетоны (1 шт., максимум — 5).\n2 жетона | Через 10 сек. после повешения выжившего на крюк вы получаете 3/4/5% эффекта «Спешка» на 10 сек.\n3 жетона | Выжившие получают эффект «Уязвимость».\n5 жетонов | Вы можете убивать смертельно раненых выживших.",
+    "en": "When the trial starts, a Dull Totem ignites.\nWhenever a Survivor is unhooked while you are at least 24m away, earn 1 Token, up to 5:\n2 Tokens | 10s after hooking a Survivor, gain 3/4/5% Haste for 10s.\n3 Tokens | Survivors gain Exposed.\n5 Tokens | You can Kill downed Survivors."
+  },
+  "hex-eye-for-an-eye": {
+    "ru": "Если этот тотем тусклый, то он загорается, когда выживший ослепляет или оглушает вас 4/3/2 р.\nКогда вас ослепляет или оглушает выживший, которого вы не переносите, он слепнет на 1,5 сек.",
+    "en": "While this Hex is dull, each time you are blinded or stunned by a Survivor 4/3/2 times, a Dull Totem ignites.\nWhenever you are blinded or stunned by a Survivor you are not carrying, they are blinded for 1.5s.",
+    "ruCore": "После 4/3/2 оглушений или ослеплений загорается тусклый тотем.\nПока порча активна, оглушивший или ослепивший вас выживший слепнет на 1,5 сек.\nНа выжившего у вас на плече эффект не действует."
+  },
+  "hex-face-the-darkness": {
+    "ru": "Когда вы наносите урон выжившему, на него падает порча, а тусклый тотем загорается.\nОстальные выжившие вне радиуса вашего террора кричат каждые 35/30/25 сек.; затем вы видите их ауры в течение 2 сек.\nКогда проклятый выживший получает смертельное ранение или полностью исцеляется, проклятый тотем гаснет.",
+    "en": "Whenever you damage a Survivor, they are hexed and a Dull Totem ignites.\nEvery 35/30/25s, other Survivors not within your Terror Radius scream, then you see their Auras for 2s.\nWhen the hexed Survivor is downed or becomes healthy, the Hex Totem is extinguished."
+  },
+  "hex-fortune-s-fool": {
+    "ru": "Когда вы впервые вешаете каждого выжившего на крюк, на него ложится порча, а тусклый тотем загорается.\nВ течение 90 сек. проклятый тотем блокируется для других выживших.\nПроклятые выжившие:\nполучают эффект «Забывчивость»;\nв радиусе 24/20/16 м от проклятого тотема видят его ауру.",
+    "en": "The first time you hook each Survivor, they are hexed and a Dull Totem ignites.\nFor 90s, the Hex Totem is blocked to other Survivors.\nThe hexed Survivors:\nGain Oblivious.\nWithin 24/20/16m of the Hex Totem, they see its Aura."
+  },
+  "hex-haunted-ground": {
+    "ru": "В начале матча загораются 2 тусклых тотема.\nКогда любой из этих проклятых тотемов благословляют или очищают:\nвсе выжившие получают эффект «Уязвимость» на 40/50/60 сек.;\nвторой тотем гаснет.",
+    "en": "When the trial starts, 2 Dull Totems ignite.\nWhen either of those Hex Totems is blessed or cleansed:\nAll Survivors gain Exposed for 40/50/60s.\nThe other Totem is extinguished."
+  },
+  "hex-hive-mind": {
+    "ru": "Когда вы впервые вешаете выжившего на крюк, зажигается тусклый тотем.\nАуры генераторов показывают прогресс их починки.\nКогда остается 1 шт. генераторов:\nвсе генераторы взрываются, теряя 6/8/10% прогресса починки и начиная ломаться;\nпроклятый тотем гаснет.",
+    "en": "The first time you hook a Survivor, a Dull Totem ignites.\nThe Auras of Generators show their progress.\nWhen 1 Generator remains:\nAll Generators explode, lose 6/8/10% progress and start regressing.\nThe Hex Totem is extinguished."
+  },
+  "hex-huntress-lullaby": {
+    "ru": "В начале матча загорается тусклый тотем.\nВсякий раз, вешая выжившего на крюк, вы получаете жетоны (1 шт.). С каждым жетоном предупреждения о базовых проверках реакции появляются позже, а зоны успешных проверок становятся меньше.\nЕсли у вас есть 5 жетонов, то предупреждений о базовых проверках реакции нет.\nКогда выживший проваливает базовую проверку реакции, он теряет на 2/4/6% прогресса больше.",
+    "en": "When the trial starts, a Dull Totem ignites.\nWhenever you hook a Survivor, earn 1 Token. For each Token, Basic Skill Check warnings appear later and good success zones are smaller.\nWhile you have 5 Tokens, Basic Skill Check warnings don't appear.\nWhenever a Survivor misses a basic Skill Check, they lose 2/4/6% more progress."
+  },
+  "hex-no-one-escapes-death": {
+    "ru": "По завершении ремонта всех генераторов загорается тусклый тотем:\nвыжившие получают эффект «Уязвимость»;\nвы получаете 2/3/4% эффекта «Спешка».\nВыжившие видят ауру проклятого тотема с расстояния 4 м. Через 30 сек. дистанция увеличивается до 24 м.",
+    "en": "When all Generators are completed, a Dull Totem ignites:\nSurvivors gain Exposed.\nYou gain 2/3/4% Haste.\nWithin 4m, Survivors see the Hex Totem's Aura, expanding to 24m over 30s."
+  },
+  "hex-nothing-but-misery": {
+    "ru": "Когда вы наносите выжившему урон базовой атакой 4 раз(а), загорается тусклый тотем.\nКогда вы наносите выжившему урон базовой атакой:\nтот получает 5% эффекта «Замедление» на 10/12,5/15 сек.;\nсовершает прыжки на 10% медленнее в течение 10/12,5/15 сек.",
+    "en": "After you damage Survivors with a basic-attack 4 times, a Dull Totem ignites.\nWhenever you damage a Survivor with a basic-attack:\nThey gain 5% Hindered for 10/12.5/15s.\nThey vault 10% slower for 10/12.5/15s."
+  },
+  "hex-overture-of-doom": {
+    "ru": "В начале матча тусклый тотем зажигается и накладывает порчу на самый дальний от себя генератор.\nЕсли выживший чинит оскверненный генератор в течение 5 сек.:\nвы получаете эффект «Незаметность» на 20/25/30 сек.;\nв течение этого времени ваш радиус террора накладывается на этот генератор.\nКогда проклятый генератор полностью восстанавливают, порча переносится на следующий самый дальний от него генератор.",
+    "en": "When the trial starts, a Dull Totem ignites and hexes the farthest Generator from it.\nAfter a Survivor repairs the hexed Generator for 5 seconds:\nYou gain Undetectable for 20/25/30s.\nFor that time, your Terror Radius is set to that Generator.\nWhen the hexed Generator is repaired, the next farthest Generator is hexed."
+  },
+  "hex-pentimento": {
+    "ru": "Вы видите ауры очищенных тотемов и можете однократно восстановить каждый из них.\nВыжившие видят ауры всех восстановленных тотемов на расстоянии 16 м.\nЕсли тотем восстановлен, выжившие лечатся и ремонтируют на 20% медленнее (и еще на 1/2/3% за каждый дополнительный тотем).\nЕсли восстановлены все 5 тотемов одновременно, они блокируются.",
+    "en": "You see the Auras of cleansed Totems, and can rekindle each once.\nWithin 16m, Survivors see the Auras of Rekindled Totems.\nWhile a Totem is rekindled, Survivors heal and repair 20% slower, plus 1/2/3% for each additional Rekindled Totem.\nWhen all 5 Totems are rekindled at once, they are blocked."
+  },
+  "hex-retribution": {
+    "ru": "В начале матча загорается тусклый тотем.\nКогда выживший приступает к благословению или очищению тотема, он получает эффект «Забывчивость» на 40/50/60 сек.\nПосле благословения или очищения проклятого тотема вы видите ауры всех выживших в течение 20 сек.",
+    "en": "When the trial starts, a Dull Totem ignites.\nWhenever a Survivor starts blessing or cleansing a Totem, they gain Oblivious for 40/50/60s.\nWhenever a Hex Totem is blessed or cleansed, you see the Auras of all Survivors for 20s."
+  },
+  "hex-ruin": {
+    "ru": "В начале матча загорается тусклый тотем.\nПрогресс ремонта каждого генератора, который никто не чинит, снижается со скоростью 100/125/150%.",
+    "en": "When the trial starts, a Dull Totem ignites.\nWhile a Generator is not being repaired, it regresses at 100/125/150% speed."
+  },
+  "hex-scared-to-death": {
+    "ru": "Когда вы 3 раз(а) подвесите на крюк различных выживших, зажжется тусклый тотем.\nВо время погони за выжившим, если вы базовым способом ломаете доски, остальные выжившие в пределах 13 м:\nкричат;\nполучают 11/12/13% эффекта «Замедление» на 3 сек.",
+    "en": "After you hook 3 different Survivors, a Dull Totem ignites.\nWhile chasing a Survivor, whenever you basic-break a Pallet, Survivors within 13m:\nScream.\nGain 11/12/13% Hindered for 3s."
+  },
+  "hex-the-third-seal": {
+    "ru": "В начале матча загорается тусклый тотем.\nКогда вы раните выжившего, он получает эффект «Слепота».\nЭффект может поразить нескольких выживших (до 2/3/4).",
+    "en": "When the trial starts, a Dull Totem ignites.\nWhenever you damage a Survivor with a basic or special-attack, they gain Blindness.\nThis applies for up to 2/3/4 Survivors."
+  },
+  "hex-thrill-of-the-hunt": {
+    "ru": "Если вы подвешиваете выжившего на крюк впервые, загорается тусклый тотем.\nКогда вы подвешиваете выжившего на крюк, все проклятые тотемы блокируются на 4/5/6 сек. за каждый зажженный проклятый тотем.",
+    "en": "The first time you hook a Survivor, a Dull Totem ignites.\nWhen you hook a Survivor, block all Hex Totems for 4/5/6s for each lit Hex Totem.",
+    "ruCore": "При первом повешении на крюк загорается тотем Порчи.\nКаждое повешение блокирует все тотемы Порчи на 4/5/6 сек. за каждый горящий тотем Порчи."
+  },
+  "hex-under-your-thumb": {
+    "ru": "В первый раз, когда выживший оказывается на крюке, зажигается тусклый тотем.\nВы получаете оповещение всякий раз, когда бегущий выживший получает «Спешку» в пределах 32 м от вас.\nБегущие выжившие не могут получить более 25/20/15% эффекта «Спешка» за раз.",
+    "en": "The first time a Survivor gains a Hook State, a Dull Totem ignites.\nWhenever a running Survivor gains Haste within 32m of you, you are alerted.\nRunning Survivors cannot gain more than 25/20/15% Haste at a time.",
+    "ruCore": "Когда выживший впервые попадает на крюк, загорается тусклый тотем.\nОповещение каждый раз, когда выживший получает «Спешку» в 32 метрах от вас.\nЭффективность «Спешки» выживших не выше 25/20/15 %."
+  },
+  "hex-undying": {
+    "ru": "В начале матча загорается тусклый тотем.\nКогда другой проклятый тотем благословляют или очищают, он заменяет этот и сохраняет все его жетоны.\nВы видите ауры выживших в радиусе 2/3/4 м от тусклых тотемов.",
+    "en": "When the trial starts, a Dull Totem ignites.\nWhen another Hex Totem is blessed or cleansed, it replaces this one and keeps any Tokens it had.\nYou see the Auras of Survivors within 2/3/4m of Dull Totems."
+  },
+  "hex-wretched-fate": {
+    "ru": "Когда впервые завершается ремонт генератора, загорается тусклый тотем.\nОбъект одержимости:\nремонтирует на 27/30/33% медленнее;\nвидит ауру проклятого тотема в радиусе 12 м.",
+    "en": "The first time a Generator is completed, a Dull Totem ignites.\nThe Obsession:\nRepairs 27/30/33% slower.\nSees the Hex Totem's Aura within 12m."
+  },
+  "hoarder": {
+    "ru": "В начале матча появится до 2 дополнительных сундуков.\nКогда выживший в радиусе 32/48/64 м от вас подбирает предмет или начинает открывать сундук, вы об этом узнаете.",
+    "en": "When the trial starts, 2 more Chests appear.\nWhenever a Survivor picks-up an Item or starts unlocking a Chest within 32/48/64m of you, you are alerted."
+  },
+  "hubris": {
+    "ru": "Когда выживший оглушает вас, он получает эффект «Уязвимость» на 20/25/30 сек. Перезарядка: 20 сек.",
+    "en": "Whenever you are stunned by a Survivor, they gain Exposed for 20/25/30s. Cooldown: 20s."
+  },
+  "human-greed": {
+    "ru": "Когда выживший оказывается в радиусе 8 м от запертого сундука, вы видите его ауру в течение 3/4/5 сек.\nВы можете запереть открытый сундук. Перезарядка:10 сек.\nВы видите ауры запертых сундуков.",
+    "en": "Whenever a Survivor gets within 8m of a locked Chest, you see their Aura for 3/4/5s.\nYou can lock unlocked Chests. Cooldown: 10s.\nYou see the Auras of locked Chests."
+  },
+  "hysteria": {
+    "ru": "Когда здоровый выживший получает ранение, все раненые выжившие получают эффект «Забывчивость» на 30/35/40 сек. Перезарядка: 20 сек.",
+    "en": "Whenever a healthy Survivor becomes injured, all injured Survivors gain Oblivious for 30/35/40s. Cooldown: 20s."
+  },
+  "i-m-all-ears": {
+    "ru": "Когда выживший быстро выскакивает или залезает в шкафчик или совершает средний/быстрый прыжок в радиусе 48 м от вас, вы видите его ауру 8 сек. Перезарядка: 60/45/30 сек.",
+    "en": "Whenever a Survivor fast-enters or fast-exits a Locker, or medium or fast-vaults within 48m of you, you see their Aura for 8s. Cooldown: 60/45/30s."
+  },
+  "infectious-fright": {
+    "ru": "Когда выживший получает смертельное ранение, выжившие в вашем радиусе террора кричат, а вы получаете уведомление на 4/5/6 сек.",
+    "en": "Whenever a Survivor is downed, Survivors within your Terror Radius scream and you are alerted for 4/5/6s."
+  },
+  "insidious": {
+    "ru": "Бездействуя на протяжении 2 сек. вы получаете эффект «Незаметность». Как только вы начинаете действовать, он пропадает через 6/7/8 сек.",
+    "en": "After being idle for 2s, gain Undetectable. Whenever you act, this ends after 6/7/8s."
+  },
+  "iron-grasp": {
+    "ru": "Когда вы несете выжившего:\nон вырывается на 10/11/12% медленнее;\nон вырывается на 75% слабее.",
+    "en": "While carrying a Survivor:\nThey wiggle 10/11/12% slower.\nTheir wiggle is 75% weaker."
+  },
+  "iron-maiden": {
+    "ru": "Когда выживший вылезает из шкафчика:\nон получает эффект «Уязвимость» на 30 сек.;\nон кричит, и вы узнаете о его местоположении на 4 сек.\nВы открываете шкафчики на 30/40/50% быстрее.",
+    "en": "Whenever a Survivor exits a Locker:\nThey gain Exposed for 30s.\nThey scream, then you are alerted to their location for 4s.\nYou open Lockers 30/40/50% faster."
+  },
+  "keep-them-waiting": {
+    "ru": "Когда ваша базовая атака наносит урон выжившему, которым вы не одержимы, вы получаете жетоны (1 шт., максимум — 6/7/8).\nЗа каждый жетон ваша успешная базовая атака перезаряжается на 5% быстрее.\nКогда объект одержимости получает урон, вы теряете жетоны (2 шт.).\nЕсли объект одержимости мертв, вы не получаете жетоны.",
+    "en": "Whenever you damage a Survivor who is not the Obsession with a basic-attack, you earn 1 Token, up to 6/7/8.\nFor each Token, your successful basic-attack cooldown is 5% shorter.\nWhenever the Obsession takes damage, lose 2 Tokens.\nWhile the Obsession is dead, you cannot earn Tokens."
+  },
+  "kill-spree": {
+    "ru": "Вы можете убивать выживших, если у всех оставшихся есть 2 стадии крюка, а все генераторы починены.\nКогда вы убиваете выжившего, оба рубильника ворот блокируются. Эффект сохраняется еще 12/16/20 сек. после завершения убийства выжившего.",
+    "en": "When all remaining Survivors have 2 Hook States and all Generators are completed, you can kill Survivors.\nWhile killing a Survivor, both Exit Gate Switches are blocked. Whenever you finish killing a Survivor, this ends after 12/16/20s."
+  },
+  "knock-out": {
+    "ru": "Когда выживший роняет доску, в следующие 6 сек., если он отойдет от нее на 10 м, то получит 20% эффекта «Замедление» на 2/3/4 сек.\nЭффект спадает преждевременно, если доска будет сломана.",
+    "en": "Whenever a Survivor drops a Pallet, for the next 6s, if they move 10m away from it, they gain 20% Hindered for 2/3/4s.\nThis ends early if the Pallet is broken.",
+    "ruCore": "Отошёл от сброшенной доски на 10 м за 6 сек. — Замедление 20 % на 2/3/4 сек.\nЗаканчивается раньше, если доску сломают."
+  },
+  "languid-touch": {
+    "ru": "Когда выживший спугивает ворону в пределах 36 м от вас, он получает эффект «Усталость» на 6/8/10 сек. Перезарядка: 5 сек.",
+    "en": "Whenever a Survivor within 36m of you scares a Crow, they gain Exhausted for 6/8/10s. Cooldown: 5s."
+  },
+  "laughingstock": {
+    "ru": "Выжившие в пределах 12 м от починенного генератора:\nполучают эффект «Усталость»;\nполучают эффект «Забывчивость».\nЭффекты сохраняются еще 3/4/5 сек. после выхода из этой области.\nВы видите ауры починенных генераторов.",
+    "en": "Survivors within 12m of a completed Generator:\nGain Exhausted.\nGain Oblivious.\nWhen they leave this range, the effect ends after 3/4/5s.\nYou see the Auras of completed Generators."
+  },
+  "lay-waste": {
+    "ru": "Всякий раз, когда вы повреждаете генератор, за каждый имеющийся на нем заряд тот деградирует на 2% быстрее. Время перезарядки: 55/50/45 сек.",
+    "en": "Whenever you damage a Generator, for each Charge it has, it regresses 2% faster. Cooldown: 55/50/45s.",
+    "ruCore": "При повреждении генератора он регрессирует на 2 % быстрее за каждый заряд в нём.\nВремя перезарядки: 55/50/45 секунд."
+  },
+  "lethal-pursuer": {
+    "ru": "В начале матча вы видите ауры всех выживших в течение 7/8/9 сек.\nЛюбые события, позволяющие вам видеть ауру, длятся на 2 сек. дольше.",
+    "en": "When the trial starts, you see the Auras of all Survivors for 7/8/9s.\nWhenever you see a Survivor's Aura for a duration, it is 2s longer."
+  },
+  "leverage": {
+    "ru": "Когда выживший освобождается с крюка или снимает товарища, его скорость лечения снижается на 20/25/30% на 60 сек.",
+    "en": "Whenever a Survivor unhooks another or themselves, they heal 20/25/30% slower for 60s."
+  },
+  "lightborn": {
+    "ru": "Когда выживший пытается вас ослепить, вы видите его ауру 6/8/10 сек.\nВас невозможно ослепить.",
+    "en": "Whenever a Survivor attempts to blind you, you see their Aura for 6/8/10s.\nYou cannot be blinded."
+  },
+  "machine-learning": {
+    "ru": "Когда вы повреждаете генератор, он становится дефектным.\nКогда выжившие завершают ремонт этого генератора:\nвы получаете 8% эффекта «Спешка» на 40/50/60 сек.;\nвы получаете эффект «Незаметность» на 40/50/60 сек.;\nостальные генераторы перестают быть дефектными.\nОдновременно в матче может существовать до 3 дефектных генераторов.",
+    "en": "Whenever you damage a Generator, it becomes compromised.\nWhen any compromised Generator is completed by Survivors:\nYou gain 8% Haste for 40/50/60s.\nYou gain Undetectable for 40/50/60s.\nOther Generators lose compromised.\nUp to 3 Generators can be compromised at a time."
+  },
+  "mad-grit": {
+    "ru": "Когда вы несете выжившего:\nесли промахиваетесь базовой атакой, она перезаряжается на 100% быстрее;\nесли попадаете по выжившему базовой атакой, попытки выжившего у вас в руках освободиться не дают прогресс в течение 2/3/4 сек.",
+    "en": "While carrying a Survivor:\nWhenever you miss a basic-attack, your cooldown is 100% shorter.\nWhenever you damage a Survivor with a basic attack, the carried Survivor gains no wiggle progress for 2/3/4s."
+  },
+  "make-your-choice": {
+    "ru": "Когда выживший снимает себя или товарища с крюка, пока вы минимум в 32 м от них:\nони кричат;\nони получают эффект «Уязвимость» на 40/50/60 сек.\nПерезарядка: 40/50/60 сек.",
+    "en": "Whenever a Survivor unhooks another or themselves while you are at least 32m away:\nThey scream.\nThey gain Exposed for 40/50/60s.\nCooldown: 40/50/60s."
+  },
+  "merciless-storm": {
+    "ru": "Когда генератор впервые достигает 90% прогресса: выжившие, которые его чинят, проходят особую проверку реакции. Если одна из них провалена или ремонт остановлен, генератор блокируется на 16/18/20 сек.",
+    "en": "The first time each Generator has 90% progress: Survivors repairing it get special Skill Checks. If they miss one of these or stop repairing, that Generator is blocked for 16/18/20s."
+  },
+  "mindbreaker": {
+    "ru": "Пока выжившие чинят генератор:\nони получают эффект «Слепота»;\nони получают эффект «Усталость».\nПри прекращении ремонта генератора эффект сохраняется еще на 3/4/5 сек.",
+    "en": "While Survivors are repairing a Generator:\nThey gain Blindness.\nThey gain Exhausted.\nWhen they stop repairing a Generator, this ends after 3/4/5s."
+  },
+  "monitor-and-abuse": {
+    "ru": "Во время преследования выжившего ваш радиус террора увеличивается на 5/10/15%.\nПока вы не преследуете выжившего, ваш радиус террора уменьшается на 15/20/25%.",
+    "en": "While chasing a Survivor, your Terror Radius is 5/10/15% bigger.\nWhile not chasing a Survivor, your Terror Radius is 15/20/25% smaller."
+  },
+  "nemesis": {
+    "ru": "Когда выживший ослепляет вас, оглушает шкафчиком или доской, вы становитесь им одержимы.\nКогда выживший становится объектом одержимости:\nон получает эффект «Забывчивость» на 40/50/60 сек.;\nвы видите его ауру в течение 8 сек.",
+    "en": "Whenever a Survivor blinds you, Locker-stuns or Pallet-stuns you, they become the Obsession.\nWhenever a Survivor becomes the Obsession:\nThey gain Oblivious for 40/50/60s.\nYou see their Aura for 8s."
+  },
+  "no-holds-barred": {
+    "ru": "По завершении ремонта генератора, генератор с наибольшим прогрессом блокируется на 15/20/25 сек.",
+    "en": "Whenever a Generator is completed, the Generator with the most progress is blocked for 15/20/25s."
+  },
+  "no-quarter": {
+    "ru": "Если выживший лечит себя, по достижении 75% он должен пройти особую проверку реакции. Если она провалена или лечение остановлено, выживший получает эффект «Ослабление» на 20/25/30 сек.",
+    "en": "While self-healing, whenever a Survivor has 75% progress, they get special Skill Checks. If they miss one of these or stop healing, they gain Broken for 20/25/30s."
+  },
+  "no-way-out": {
+    "ru": "Впервые вешая выжившего на крюк, вы получаете жетоны (1).\nКогда завершен ремонт всех генераторов и выживший начинает открывать ворота:\nворота блокируются на 12 сек. + 6/9/12 сек. за каждый жетон;\nвы получаете уведомление.",
+    "en": "The first time you Hook each Survivor, you earn 1 Token.\nWhen all Generators are completed, when a Survivor starts opening an Exit Gate:\nIt is blocked 12s, plus 6/9/12s for each Token.\nYou are alerted."
+  },
+  "none-are-free": {
+    "ru": "Впервые вешая выжившего на крюк, вы получаете жетоны (1).\nПо окончании ремонта всех генераторов, за каждый жетон:\nстоящие доски блокируются на 12/14/16 сек.;\nпрыжки в окна блокируются на 12/14/16 сек.",
+    "en": "The first time you hook each Survivor, earn 1 Token.\nWhen all Generators are completed, for each Token:\nUpright Pallets are blocked for 12/14/16s.\nWindows are blocked for 12/14/16s."
+  },
+  "nowhere-to-hide": {
+    "ru": "В течение 3/4/5 сек. после того, как вы повреждаете генератор, вы видите ауры всех выживших в радиусе 24 м от него.",
+    "en": "Whenever you damage a Generator, for 3/4/5s, you see the Auras of Survivors within 24m of it."
+  },
+  "one-track-mind": {
+    "ru": "Когда вы вешаете на крюк выжившего, которым не одержимы:\nобъект одержимости получает эффект «Уязвимость» на 20 сек.;\nвы видите его ауру в течение 6/8/10 сек.\nКогда вы вешаете объект одержимости на крюк, другой выживший:\nкричит, оповещая вас;\nстановится объектом одержимости.",
+    "en": "Whenever you Hook a Survivor that is not the Obsession:\nThe Obsession gains Exposed for 20s.\nYou see the Obsession's Aura for 6/8/10s.\nWhenever you Hook the Obsession, another Survivor:\nScreams, then you are alerted.\nBecomes the Obsession.",
+    "ruCore": "Если на крюке не объект одержимости, вы видите ауру объекта 6/8/10 сек. Он получает «Уязвимость» на 20 сек.\nЕсли повесить сам объект одержимости, случайный выживший закричит и станет новым объектом одержимости."
+  },
+  "oppression": {
+    "ru": "Когда вы повреждаете генератор, начинает снижаться прогресс ремонта других генераторов (до 4 штук). Выжившие, которые их ремонтируют, вынуждены пройти особую проверку реакции. Перезарядка: 45/40/35 сек.",
+    "en": "Whenever you damage a Generator, up to 4 other Generators start regressing. Survivors repairing them get a special Skill Check. Cooldown: 45/40/35s."
+  },
+  "overcharge": {
+    "ru": "Когда вы повреждаете генератор:\nскорость снижения прогресса генератора меняется с 85% до 130% в течение 30 сек.;\nследующему выжившему, который начнет ремонт, придется пройти особую проверку реакции. За провал генератор потеряет еще 2/3/4% прогресса.",
+    "en": "Whenever you damage a Generator:\nIts regression speed will go from 85% to 130% over the next 30s.\nThe next Survivor who starts repairing it gets a special Skill Check. If they miss it, they lose 2/3/4% more progress."
+  },
+  "overwhelming-presence": {
+    "ru": "Когда выживший в радиусе 32 м от вас использует предмет, он получает эффект «Усталость» на 15 сек.\nКогда выживший в радиусе 32 м от вас получает эффект «Усталость», вы видите ауру ближайшего выжившего с эффектом «Усталость» в течение 2/3/4 сек. Перезарядка: 25 сек.",
+    "en": "Whenever a Survivor uses an item within 32m of you, they gain Exhausted for 15s.\nWhenever a Survivor within 32m of you gains Exhausted, you see the closest Exhausted Survivor's Aura for 2/3/4s. Cooldown: 25s."
+  },
+  "phantom-fear": {
+    "ru": "Когда выживший в радиусе вашего террора смотрит на вас: он кричит, а вы видите его ауру в течение 2 сек. Перезарядка: 80/70/60 сек.",
+    "en": "Whenever a Survivor within your Terror Radius looks at you, they scream, then you see their Aura for 2s. Cooldown: 80/70/60s."
+  },
+  "pop-goes-the-weasel": {
+    "ru": "Если вы повреждаете генератор в следующие 35/40/45 сек. после повешения на крюк, этот генератор взрывается и теряет 15% прогресса.",
+    "en": "Whenever you hook a Survivor, for the next 35/40/45s, when you damage a Generator, it explodes and loses 15% more progress."
+  },
+  "predator": {
+    "ru": "Прекращая погоню за выжившим, вы видите его ауру в течение 4 сек. Перезарядка: 60/50/40 сек.",
+    "en": "When you stop chasing a Survivor, you see their Aura for 4s. Cooldown: 60/50/40s."
+  },
+  "rampage": {
+    "ru": "Ломая базовым способом доски или разрушаемую стену, вы получаете жетоны (1 шт., можно накопить до 13).\nКогда вас ослепляют или оглушают доской, на следующие 13 сек. вы получаете 1% эффекта «Спешка» за каждый имеющийся жетон. Перезарядка: 30/25/20.",
+    "en": "Whenever you basic-break a Pallet or Breakable Wall, you earn 1 Token, up to 13.\nWhenever you are blinded or Pallet-stunned, for the next 13s you gain 1% Haste for each Token. Cooldown: 30/25/20."
+  },
+  "rancor": {
+    "ru": "Когда завершается ремонт генератора:\nвы видите ауры всех выживших в течение 3 сек.;\nобъект одержимости видит вашу ауру 5/4/3 сек.\nКогда починены все генераторы:\nобъект одержимости получает статус «Уязвимость»;\nвы можете убить объект одержимости.",
+    "en": "Whenever a Generator is completed:\nYou are alerted to the position of all Survivors for 3s.\nThe Obsession sees your Aura for 5/4/3s.\nWhen all Generators are completed:\nThe Obsession gains Exposed.\nYou can Kill the Obsession."
+  },
+  "rapid-brutality": {
+    "ru": "Попадая по выжившему базовой атакой, вы получаете 5% эффекта «Спешка» на 8/9/10 сек.\nВ погоне за выжившим вы не накапливаете кровожадность.",
+    "en": "Whenever you damage a Survivor with a basic-attack, you gain 5% Haste for 8/9/10s.\nWhile chasing a Survivor, you cannot gain Bloodlust."
+  },
+  "ravenous": {
+    "ru": "Вешая на крюк каждого выжившего в первый раз, вы получаете 1 шт. жетонов. За каждый из них:\nвы получаете 4% эффекта «Спешка» пока несете выжившего;\nподвешиваете выживших на 4% быстрее.\nЕсли вы накопите 4 шт. жетонов, все выжившие:\nкричат:\nполучают эффект «Уязвимость» на 60/65/70 сек.",
+    "en": "The first time you hook each Survivor, you earn 1 Token. For each Token:\nGain 4% Haste while carrying a Survivor.\nHook Survivors 4% faster.\nWhen you have 4 Tokens, all Survivors:\nScream.\nGain Exposed for 60/65/70s."
+  },
+  "remember-me": {
+    "ru": "Когда объект одержимости получает урон, вы получаете жетоны (1, максимум — 3/4/5).\nС каждым жетоном другие выжившие открывают ворота на 30% медленнее.",
+    "en": "Whenever the Obsession takes damage, you earn 1 Token, up to 3/4/5.\nFor each Token, Survivors who are not the Obsession open Exit Gates 30% slower."
+  },
+  "scourge-hook-floods-of-rage": {
+    "ru": "В начале матча 4 случайных крюка становятся секущими.\nКогда выжившего снимают с секущего крюка, вы видите ауры остальных выживших в течение 5/6/7 сек.",
+    "en": "When the trial starts, 4 random Hooks become Scourge Hooks.\nWhenever a Survivor is unhooked from a Scourge Hook, you see the Auras of other Survivors for 5/6/7s."
+  },
+  "scourge-hook-hangman-s-trick": {
+    "ru": "В начале матча 4 случайных крюка становятся секущими.\nКогда несете выжившего, вы видите ауры всех выживших в радиусе 12/14/16 м от секущего крюка.\nКогда выживший начинает ломать крюк, вы об этом узнаете.",
+    "en": "When the trial starts, 4 random Hooks become Scourge Hooks.\nWhile carrying a Survivor, you see the Auras of Survivors within 12/14/16m of Scourge Hooks.\nWhenever a Survivor starts sabotaging a Hook, you are alerted."
+  },
+  "scourge-hook-jagged-compass": {
+    "ru": "В начале матча 4 случайных крюка становятся секущими.\nКогда выжившего снимают с крюка, этот крюк становится секущим.\nКогда вы вешаете выжившего на секущий крюк, вы видите ауру генератора с наибольшим прогрессом в течение 6/8/10 сек.",
+    "en": "When the trial starts, 4 random Hooks become Scourge Hooks.\nWhenever a Survivor is unhooked, the Hook becomes a Scourge Hook.\nWhenever you hook a Survivor on a Scourge Hook, for 6/8/10s, you see the Aura of the Generator with the most progress."
+  },
+  "scourge-hook-monstrous-shrine": {
+    "ru": "В начале матча:\n4 случайных крюка становятся секущими;\nкрюки в подвале становятся секущими.\nПока вы в радиусе не менее 24 м от выжившего на секущем крюке, все генераторы, которые не чинят, портятся со скоростью 200%.\nКогда выживший покидает крюк, эффект сохраняется еще 20/25/30 сек.",
+    "en": "When the Trial starts:\n4 random Hooks become Scourge Hooks.\nThe Basement Hooks become Scourge Hooks.\nWhile you are at least 24m away from a Survivor on a Scourge Hook, any Generator that isn't being repaired regresses at 200% speed.\nWhen the Survivor is no longer hooked this effect ends in 20/25/30s."
+  },
+  "scourge-hook-pain-resonance": {
+    "ru": "В начале матча:\n4 случайных крюка становятся секущими;\nвы получаете жетоны (4 шт.).\nКогда вы впервые вешаете выжившего на секущий крюк, жетоны (1) тратятся, и генератор с самым большим прогрессом:\nвзрывается, теряя 10/15/20% прогресса, а прогресс его ремонта начинает снижаться;\nвыжившие, которые его ремонтируют, кричат.",
+    "en": "When the trial starts:\n4 random Hooks become Scourge Hooks.\nYou earn 4 Tokens.\nThe first time each Survivor is hooked on a Scourge Hook, spend 1 Token, then the Generator with the most progress:\nExplodes, loses 10/15/20% progress and starts regressing.\nSurvivors repairing it scream."
+  },
+  "scourge-hook-weeping-wounds": {
+    "ru": "В начале матча 4 случайных крюка становятся секущими.\nКогда выжившего снимают с секущего крюка:\nон получает эффект «Кровотечение» на 90 сек.;\nон получает эффект «Травма» на 90 сек.;\nкогда этого выжившего лечат, до следующего получения урона лечение и ремонт замедляются на 10/13/16%.",
+    "en": "When the trial starts, 4 random Hooks become Scourge Hooks.\nWhenever a Survivor is unhooked from a Scourge Hook:\nThey gain Hemorrhage for 90s.\nThey gain Mangled for 90s.\nWhen they are healed, until they take damage, they heal and repair 10/13/16% slower."
+  },
+  "secret-project": {
+    "ru": "При благословении или очистке тотема один случайный незаблокированный генератор блокируется на 20/25/30 сек.\nКаждый раз, когда блокируется 1 или более генераторов, вы получаете эффект «Незаметность» на 30 сек.",
+    "en": "Whenever a Totem is blessed or cleansed, a random unblocked Generator is blocked for 20/25/30s.\nWhenever 1 or more Generators are blocked, you gain Undetectable for 30s."
+  },
+  "see-how-they-run": {
+    "ru": "Прекращая преследование объекта одержимости, вы получаете жетоны (1 шт., максимум — 3). Перезарядка: 10 сек.\nЗа каждый жетон вы получаете 3/4/5% эффекта «Спешка».\nНа каждую атаку вы тратите жетоны (1 шт.).",
+    "en": "Whenever you stop chasing the Obsession, you earn 1 Token, up to 3. Cooldown: 10s.\nFor each Token, gain 3/4/5% Haste.\nWhenever you attack, lose 1 Token."
+  },
+  "septic-touch": {
+    "ru": "Пока выживший в вашем радиусе террора лечится:\nон получает эффект «Слепота»;\nон получает эффект «Усталость».\nПри прекращении лечения эффект сохраняется на 20/25/30 сек.",
+    "en": "While a Survivor within your Terror Radius is healing:\nThey gain Blindness.\nThey gain Exhausted.\nWhen they stop healing, this ends after 20/25/30s."
+  },
+  "shadowborn": {
+    "ru": "Когда вас ослепляют, вы получаете 6/8/10% эффекта «Спешка» на 10 сек.",
+    "en": "Whenever you are blinded, gain 6/8/10% Haste for 10s."
+  },
+  "shattered-hope": {
+    "ru": "Когда вы тушите дарующий тотем, тот разрушается.\nКаждый раз, когда тотем благословляют, очищают или разрушают:\nтусклые тотемы блокируются на 16/18/20 сек.;\nпроклятые тотемы блокируются на 16/18/20 сек.;\nвы видите ауры дарующих тотемов в течение 16/18/20 сек.",
+    "en": "Whenever you snuff a Boon Totem, it is destroyed.\nWhenever a Totem is blessed, cleansed or destroyed:\nDull Totems are blocked for 16/18/20s.\nHex Totems are blocked for 16/18/20s.\nSee Boon Totems' Auras for 16/18/20s."
+  },
+  "silent-shadow": {
+    "ru": "Подвешивая выжившего на крюк, вы получаете эффект «Незаметность» на 11/12/13 сек.\nКогда завершается починка всех генераторов, вы получаете эффект «Незаметность».",
+    "en": "Whenever you hook a Survivor, you gain Undetectable for 11/12/13s.\nWhen all Generators are completed, you gain Undetectable."
+  },
+  "sloppy-butcher": {
+    "ru": "Когда вы попадаете по выжившему базовой атакой, тот: получает эффект \"Кровотечение\" на 90 сек.; получает эффект \"Травма\" на 90 сек. У выживших с эффектом \"Кровотечение\" прогресс лечения снижается на 15/20/25% быстрее. Травмированные выжившие лечатся медленнее. Кровоточащие выжившие: теряют прогресс лечения, если их не лечат; оставляют больше луж крови.",
+    "en": "Whenever you damage a Survivor with a basic attack:\nThey gain Hemorrhage for 90s.\nThey gain Mangled for 90s.\nSurvivors with Hemorrhage lose healing progress 15/20/25% faster."
+  },
+  "spies-from-the-shadows": {
+    "ru": "Когда выживший спугивает ворону в пределах 36/38/40 м от вас, вы получаете уведомление. Перезарядка: 3 сек.",
+    "en": "Whenever a Survivor scares a Crow within 36/38/40m of you, you are alerted. Cooldown: 3s."
+  },
+  "spirit-fury": {
+    "ru": "Когда вы сломаете определенное количество досок (4/3/2), они начнут уничтожаться, если оглушают вас.",
+    "en": "After you break 4/3/2 Pallets, when you are Pallet-stunned, the Pallet is destroyed."
+  },
+  "starstruck": {
+    "ru": "Когда вы несете выжившего, остальные выжившие в вашем радиусе террора получают эффект «Уязвимость». Он сохраняется на 26/28/30 сек. после:\nвыхода выживших из вашего радиуса террора;\nбросания выжившего или его подвешивания на крюк.\nПерезарядка: 60 сек.",
+    "en": "While carrying a Survivor, Survivors within your Terror Radius gain Exposed. This ends 26/28/30s after:\nThey leave your Terror Radius.\nYou drop or Hook the carried Survivor.\nCooldown: 60s."
+  },
+  "stridor": {
+    "ru": "Шум дыхания выживших становятся на 15/20/25% громче, а стоны от боли на 30/40/50%.",
+    "en": "Survivors' breathing noises are 15/20/25% louder and their Grunts of Pain are 30/40/50% louder.",
+    "ruCore": "Стоны от боли раненых выживших: громче на 30/40/50%.\nОбычное дыхание выживших: громче на 15/20/25%."
+  },
+  "superior-anatomy": {
+    "ru": "Когда в пределах 12 м от вас выживший совершает средний или быстрый прыжок, в течение следующих 10 сек. ваш следующий базовый прыжок в окно ускоряется на 30/35/40%. Перезарядка: 20 сек.",
+    "en": "Whenever a Survivor medium or fast-vaults within 12m of you, the next time you basic-vault a Window, you basic-vault Windows 30/35/40% faster for 10s. Cooldown: 20s."
+  },
+  "surge": {
+    "ru": "Когда вы смертельно раните выжившего базовой атакой, генераторы в радиусе 32 м:\nвзрываются, теряют 6/7/8% прогресса и начинают ломаться.\nВыжившие, чинившие их, кричат.",
+    "en": "Whenever you down a Survivor with a basic-attack, Generators within 32m:\nExplode, lose 6/7/8% progress and start regressing.\nSurvivor repairing them scream."
+  },
+  "surveillance": {
+    "ru": "Вы видите ауры ветшающих генераторов.\nКогда прогресс генератора перестает снижаться, вы видите его ауру еще 8/12/16 сек.\nШум от ремонта генераторов разносится на 8 м дальше.",
+    "en": "You see the Auras of regressing Generators.\nWhenever a Generator stops regressing, you see its Aura for 8/12/16s.\nGenerator repair noises can be heard from 8m farther away."
+  },
+  "thwack": {
+    "ru": "В начале матча вы получаете жетоны (3 шт., вплоть до 3).\nВешая выжившего на крюк, вы получаете жетоны (1 шт.).\nКогда вы ломаете доску или разрушаемую стену, жетоны (1 шт.) тратятся, и все выжившие в радиусе 36 м кричат. Вы видите их ауры в течение 4/5/6 сек.",
+    "en": "When the trial starts, you earn 3 Tokens, up to 3.\nWhenever you hook a Survivor, you earn 1 Token.\nWhenever you break a Pallet or Breakable Wall, spend 1 Token. Then, all Survivors within 36m scream and you see their Auras for 4/5/6s."
+  },
+  "terminus": {
+    "ru": "Когда все генераторы отремонтированы: все раненые, смертельно раненые и повешенные на крюки выжившие получат эффект «Ослабление».\nКогда открываются ворота, эффект сохраняется 35/40/45 сек.",
+    "en": "When all Generators are completed: all injured, downed, and hooked Survivors gain Broken.\nWhen an Exit Gate is opened, this ends after 35/40/45s."
+  },
+  "territorial-imperative": {
+    "ru": "Когда выживший входит в подвал, пока вы в пределах 24 м от него, вы видите его ауру в течение 4/5/6 сек. Перезарядка: 45 сек.",
+    "en": "Whenever a Survivor enters the Basement while you are 24m away from it, you see their Aura for 4/5/6s. Cooldown: 45s."
+  },
+  "thanatophobia": {
+    "ru": "За каждого раненого, смертельно раненого и повешенного на крюк выжившего для всех выживших:\nочистка тотемов замедляется на 1/1,5/2%;\nремонт замедляется на 1/1,5/2%;\nполомка крюков замедляется на 1/1,5/2%.\nЕсли в матче присутствует 4 раненых, смертельно раненых или повешенных на крюки выживших, выжившие получают дополнительный штраф 12% к вышеуказанным действиям.",
+    "en": "For each injured, downed, or hooked Survivor, all Survivors:\nCleanse Totems 1/1.5/2% slower.\nRepair 1/1.5/2% slower.\nSabotage Hooks 1/1.5/2% slower.\nWhile 4 Survivors are either injured, downed or hooked, all above actions are additionally 12% slower."
+  },
+  "thrilling-tremors": {
+    "ru": "Когда вы подбираете выжившего, все генераторы, ремонт которых не ведется, блокируются на 16 сек. Перезарядка: 40/35/30 сек.",
+    "en": "Whenever you pick-up a Survivor, all Generators not being repaired are blocked for 16s. Cooldown: 40/35/30s."
+  },
+  "tinkerer": {
+    "ru": "Когда прогресс починки любого генератора впервые достигает 70%:\nвы получаете эффект «Незаметность» на 12/14/16 сек.;\nвы получаете уведомление.",
+    "en": "The first time each Generator has 70% progress:\nYou gain Undetectable for 12/14/16s.\nYou are alerted."
+  },
+  "trail-of-torment": {
+    "ru": "Когда вы наносите урон генератору, пока снижение прогресса не прекратится:\nвы получаете эффект «Незаметность»;\nвыжившие видят ауру генератора.\nПерезарядка: 60/45/30 сек.",
+    "en": "Whenever you damage a Generator, until it stops regressing:\nYou gain Undetectable.\nSurvivors see that Generator's Aura.\nCooldown: 60/45/30s."
+  },
+  "turn-back-the-clock": {
+    "ru": "Когда вы подвешиваете выжившего на крюк, нажмите кнопка активной способности 1 в течение 40/50/60 сек., чтобы взорвать видимый вами генератор в радиусе 20 м. Он потеряет 10% прогресса и начнет разрушаться.",
+    "en": "After hooking a Survivor, for the next 40/50/60s, use Activatable Button 1 to make target Generator you can see within 20m explode, lose 10% progress and start regressing."
+  },
+  "ultimate-weapon": {
+    "ru": "Когда вы обыскиваете шкафчик, выжившие в радиусе 40 м:\nполучают эффект «Слепота» на 30 сек.;\nкричат.\nПерезарядка: 55/50/45 сек.",
+    "en": "Whenever you search a Locker, Survivors within 40m:\nGain Blindness for 30s.\nScream.\nCooldown: 55/50/45s."
+  },
+  "unbound": {
+    "ru": "Когда здоровый выживший получает ранение, если в течение 26/28/30 сек. вы совершите базовый прыжок в окно, то получите 5% эффекта «Спешка» на 25 сек.",
+    "en": "Whenever a healthy Survivor becomes injured, for the next 26/28/30s, whenever you basic-vault a window, gain 5% Haste for 25s."
+  },
+  "undone": {
+    "ru": "Подвешивая выжившего на крюк, вы получаете 1 шт. жетонов (макс. 3).\nПовреждая генератор, вы тратите все жетоны и за каждый из них:\nгенератор теряет 8/9/10% прогресса;\nэтот генератор блокируется на 8/9/10 сек.",
+    "en": "Whenever you hook a Survivor, earn 1 Token, up to 3.\nWhenever you damage a Generator, spend all Tokens. For each Token spent:\nThe Generator loses 8/9/10% more progress.\nThe Generator is blocked for 8/9/10s.",
+    "ruCore": "За каждое повешение на крюк — 1 жетон, максимум 3.\nПовреждение генератора тратит все жетоны: за каждый он теряет 8/9/10 % прогресса и блокируется на 8/9/10 сек."
+  },
+  "unforeseen": {
+    "ru": "Когда вы повреждаете генератор:\nваш радиус террора переходит на генератор на 22/26/30 сек. и получает радиус 32 м;\nвы получаете эффект «Незаметность» на то же время.\nПерезарядка: 30 сек.",
+    "en": "Whenever you damage a Generator:\nYour Terror Radius is set to that Generator for 22/26/30s and its radius is 32m.\nYou gain Undetectable for that time.\nCooldown: 30s."
+  },
+  "unnerving-presence": {
+    "ru": "Выжившие в вашем радиусе террора получают на 10% больше базовых проверок реакции.\nХорошая зона базовой проверки уменьшается на 40/50/60%.",
+    "en": "Survivors within your Terror Radius get 10% more basic Skill Checks.\nThe good zone of basic Skill Checks is 40/50/60% smaller."
+  },
+  "unrelenting": {
+    "ru": "Ваша неудачная базовая атака перезаряжается на 30/35/40% быстрее.\nУспешная базовая атака перезаряжается на 10% быстрее.",
+    "en": "Your missed basic-attack cooldown is 30/35/40% shorter.\nYour successful basic-attack cooldown is 10% shorter."
+  },
+  "wandering-eye": {
+    "ru": "Каждый раз устремляясь в погоню за выжившим, вы видите ауры всех раненых выживших в пределах 20 м в течение 5 сек. Перезарядка: 40/35/30 сек.",
+    "en": "Whenever you start chasing a Survivor, for the next 5s, you see the Auras of all other injured Survivors within 20m. Cooldown: 40/35/30s."
+  },
+  "weave-attunement": {
+    "ru": "Когда каждый предмет впервые тратится полностью, владелец роняет его.\nПока выживший находится в радиусе 12 м от брошенного предмета:\nвы видите его ауру;\nон видит ауру предмета.\nКогда выживший подбирает предмет, он получает эффект «Забывчивость» на 20/25/30 сек.",
+    "en": "The first time each item is depleted, it is dropped.\nWhile a Survivor is within 12m of a dropped item:\nYou see their Aura.\nThey see the item's Aura.\nWhenever a Survivor picks-up an item, they gain Oblivious for 20/25/30s."
+  },
+  "whispers": {
+    "ru": "Находясь в пределах 28/26/24 м от выжившего, вы случайным образом слышите шепот.\nНаходясь от выжившего дальше, чем за 28/26/24 м, вы получаете 7% эффекта «Спешка».",
+    "en": "While within 28/26/24m of a Survivor, you randomly hear whispers.\nWhile more than 28/26/24m away from a Survivor, gain 7% Haste."
+  },
+  "zanshin-tactics": {
+    "ru": "Вы видите ауры досок и окон в радиусе 32 м.\nКогда выживший роняет доску, вы видите его ауру в течение 3/4/5 сек.",
+    "en": "Within 32m, you see the Auras of Pallets and windows.\nWhenever a Survivor drops a Pallet, you see their Aura for 3/4/5s."
+  }
+}

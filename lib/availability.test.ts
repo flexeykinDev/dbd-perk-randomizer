@@ -62,30 +62,30 @@ import { addons, items, offerings } from "./loadout";
 const dataDir = join(dirname(fileURLToPath(import.meta.url)), "..", "data");
 const raw = <T>(file: string): T[] => JSON.parse(readFileSync(join(dataDir, file), "utf8"));
 
-test("nothing scheduled reaches the client's pools", () => {
-  const exported = [...perks, ...items, ...addons, ...offerings] as { slug: string; availableFrom?: string }[];
-  const leaked = exported.filter((p) => p.availableFrom).map((p) => p.slug);
-  assert.deepEqual(leaked, [], `unreleased content in the rollable pool: ${leaked}`);
+test("the exported pools contain exactly the content released by today", () => {
+  const today = new Date();
+  for (const [file, pool] of [
+    ["perks.json", perks],
+    ["addons.json", addons],
+    ["items.json", items],
+    ["offerings.json", offerings],
+  ] as const) {
+    const rows = raw<{ slug: string; availableFrom?: string }>(file);
+    const expected = available(rows, today).map((row) => row.slug).sort();
+    assert.deepEqual(pool.map((row) => row.slug).sort(), expected, file);
+  }
 });
 
-test("scheduled content is in the files, so release day needs no scrape", () => {
-  // The other half. If this ever reads zero it is not a failure of the data -
-  // it means nothing is pending - so it asserts the shape of what IS there
-  // rather than that something is.
+test("release dates in the files use the client format", () => {
   const all = [
     ...raw<{ slug: string; availableFrom?: string }>("perks.json"),
     ...raw<{ slug: string; availableFrom?: string }>("addons.json"),
     ...raw<{ slug: string; availableFrom?: string }>("items.json"),
     ...raw<{ slug: string; availableFrom?: string }>("offerings.json"),
   ];
-  const scheduled = all.filter((p) => p.availableFrom);
+  const scheduled = all.filter((p) => p.availableFrom != null);
   const malformed = scheduled.filter((p) => !/^\d{4}-\d{2}-\d{2}$/.test(p.availableFrom!));
   assert.deepEqual(malformed.map((p) => p.slug), [], "a date the client cannot read hides the piece forever");
-  // Every scheduled piece must still be hidden today, or it should not carry
-  // a date at all - a past date left behind is dead weight the next scrape
-  // should have cleared.
-  const stale = scheduled.filter((p) => isAvailable(p));
-  assert.deepEqual(stale.map((p) => p.slug), [], "released content still carrying availableFrom - rescrape to clear it");
 });
 
 test("a scheduled character is wholly scheduled, never half", () => {

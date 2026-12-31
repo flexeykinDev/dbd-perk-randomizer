@@ -11,11 +11,10 @@ import { ROLE_COLOR } from "@/lib/role-color";
 import { cn } from "@/lib/cn";
 import { useT } from "@/lib/i18n";
 import { getCharacterName } from "@/lib/character-name";
-import { getPerkDescription } from "@/lib/perk-description";
 import { useDescription } from "@/lib/descriptions";
 import { useModal } from "@/lib/use-modal";
 import { wrongDataUrl } from "@/lib/repo";
-import { Highlighted } from "./highlighted-text";
+import { EffectPanel } from "./effect-panel";
 import { entranceFor, type CardEntrance } from "./card-entrance";
 import {
   CORNER_BUTTON,
@@ -543,8 +542,6 @@ export function PerkDetailModal({
   );
 }
 
-type DescriptionTab = "core" | "full";
-
 /** Holds the modal's height steady for the moment before the description
  *  bundle lands, so the card doesn't jump once text arrives. Shared by the
  *  perk and loadout panels via their own copies — they render different
@@ -569,65 +566,8 @@ function PerkDescriptionPanel({
   perk: Perk;
   language: "en" | "ru";
 }) {
-  const t = useT();
-  const [tab, setTab] = useState<DescriptionTab>("core");
-  // Description text isn't part of the shipped perk list — it loads on
-  // demand (see lib/descriptions.ts). Asking for it here is what starts
-  // the load; in practice the bundle has usually been warmed on idle
-  // before anyone opens a card, so this placeholder is a frame rather
-  // than a wait.
   const entry = useDescription("perks", perk.slug);
 
   if (!entry) return <DescriptionSkeleton />;
-  // `entry` is description TEXT only — the override lookup is keyed on
-  // identity, so the perk has to come with it. See DescribableEntity.
-  const description = getPerkDescription({ ...perk, ...entry }, language);
-
-  return (
-    <div className="mt-4">
-      <div className="inline-flex rounded-full border border-border bg-surface/60 p-0.5 text-control font-medium">
-        {(["core", "full"] as const).map((option) => (
-          <button
-            key={option}
-            type="button"
-            onClick={() => setTab(option)}
-            className={cn(
-              "rounded-full px-3 py-1 transition-colors",
-              tab === option
-                ? "bg-accent text-accent-foreground"
-                : "text-muted hover:text-foreground",
-            )}
-          >
-            {option === "core"
-              ? t({ ru: "Кратко", en: "Core Effect" })
-              : t({ ru: "Подробно", en: "Full Text" })}
-          </button>
-        ))}
-      </div>
-
-      {tab === "core" ? (
-        <ul className="mt-3 space-y-1.5 text-control leading-relaxed text-muted">
-          {description.core.map((bullet, i) => (
-            <li key={i} className="flex gap-2">
-              <span className="mt-1.5 size-1.5 shrink-0 rounded-full bg-accent" aria-hidden />
-              <span>
-                <Highlighted text={bullet} role={perk.role} />
-              </span>
-            </li>
-          ))}
-        </ul>
-      ) : (
-        <div className="mt-3 space-y-3">
-          <p className="text-hint leading-relaxed text-muted">
-            <Highlighted text={description.full} role={perk.role} />
-          </p>
-          {description.quote && (
-            <p className="border-l-2 border-accent/40 pl-3 text-hint italic leading-relaxed text-muted">
-              {description.quote}
-            </p>
-          )}
-        </div>
-      )}
-    </div>
-  );
+  return <EffectPanel text={entry[language]} role={perk.role} language={language} core={language === "ru" ? entry.ruCore : entry.enCore} />;
 }

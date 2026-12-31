@@ -21,6 +21,7 @@
 //
 // Run by `npm test`, which CI runs on every push.
 import { test } from "node:test";
+import { effectLines, readableText } from "./description/display";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -774,4 +775,21 @@ test("a Core Effect override actually reaches the card", () => {
     [],
     `${inert.length} overrides never reach the card`,
   );
+});
+
+test("modal summaries keep the last duration and all manual effects", () => {
+  const shoes = effectLines(describeEntry(bySlug("caged-heart-shoes"), "ru"), "ru").join(" ");
+  assert.match(shoes, /5%.*10 сек/);
+  const leader = effectLines(describeEntry(bySlug("leader"), "ru"), "ru").join(" ");
+  assert.match(leader, /10 м.*20\/25\/30%.*20 сек/);
+  assert.equal(readableText("16м, 1.5 сек..[2]", "ru"), "16 м, 1,5 сек.");
+  for (const entity of everything) {
+    for (const lang of ["ru", "en"] as const) {
+      const view = describeEntry(entity, lang);
+      const lines = effectLines(view, lang);
+      assert.ok(lines.length && lines.every((line) => line.trim()), entity.slug);
+      if (lang === "ru") assert.match(lines.join(" "), /[а-яё]/i, entity.slug);
+      if (view.curated) assert.ok(lines.join(" ").includes(readableText(view.core.at(-1)!, lang)), entity.slug);
+    }
+  }
 });

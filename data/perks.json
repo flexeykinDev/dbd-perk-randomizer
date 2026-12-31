@@ -199,6 +199,24 @@
     "addedAt": "2020-01-01T00:00:00.000Z"
   },
   {
+    "slug": "best-gift-ever",
+    "role": "survivor",
+    "name": {
+      "en": "Best Gift Ever",
+      "ru": "Лучший подарок на свете"
+    },
+    "character": "Sienna",
+    "icon": "/perks/survivor/best-gift-ever.webp",
+    "tags": [
+      "generator",
+      "healing",
+      "aura",
+      "stealth",
+      "items"
+    ],
+    "addedAt": "2026-11-01T12:30:34.926Z"
+  },
+  {
     "slug": "better-together",
     "role": "survivor",
     "name": {
@@ -1553,7 +1571,6 @@
     "icon": "/perks/survivor/off-the-record.webp",
     "tags": [
       "aura",
-      "stealth",
       "unhooking"
     ],
     "addedAt": "2020-01-01T00:00:00.000Z"
@@ -2018,6 +2035,21 @@
     "addedAt": "2020-01-01T00:00:00.000Z"
   },
   {
+    "slug": "shared-trauma",
+    "role": "survivor",
+    "name": {
+      "en": "Shared Trauma",
+      "ru": "Общая травма"
+    },
+    "character": "Sienna",
+    "icon": "/perks/survivor/shared-trauma.webp",
+    "tags": [
+      "aura",
+      "exhaustion"
+    ],
+    "addedAt": "2026-11-01T12:30:34.926Z"
+  },
+  {
     "slug": "shoulder-the-burden",
     "role": "survivor",
     "name": {
@@ -2382,6 +2414,18 @@
     "addedAt": "2020-01-01T00:00:00.000Z"
   },
   {
+    "slug": "valkyrie-s-rage",
+    "role": "survivor",
+    "name": {
+      "en": "Valkyrie's Rage",
+      "ru": "Ярость валькирии"
+    },
+    "character": "Sienna",
+    "icon": "/perks/survivor/valkyrie-s-rage.webp",
+    "tags": [],
+    "addedAt": "2026-11-01T12:30:34.926Z"
+  },
+  {
     "slug": "vigil",
     "role": "survivor",
     "name": {
@@ -2539,54 +2583,6 @@
     "addedAt": "2020-01-01T00:00:00.000Z"
   },
   {
-    "slug": "best-gift-ever",
-    "role": "survivor",
-    "name": {
-      "en": "Best Gift Ever",
-      "ru": "Best Gift Ever"
-    },
-    "character": "Sienna",
-    "icon": "/perks/survivor/best-gift-ever.webp",
-    "tags": [
-      "generator",
-      "healing",
-      "aura",
-      "stealth",
-      "items"
-    ],
-    "addedAt": "2026-11-01T12:30:34.926Z",
-    "availableFrom": "2026-11-24"
-  },
-  {
-    "slug": "shared-trauma",
-    "role": "survivor",
-    "name": {
-      "en": "Shared Trauma",
-      "ru": "Shared Trauma"
-    },
-    "character": "Sienna",
-    "icon": "/perks/survivor/shared-trauma.webp",
-    "tags": [
-      "aura",
-      "exhaustion"
-    ],
-    "addedAt": "2026-11-01T12:30:34.926Z",
-    "availableFrom": "2026-11-24"
-  },
-  {
-    "slug": "valkyrie-s-rage",
-    "role": "survivor",
-    "name": {
-      "en": "Valkyrie's Rage",
-      "ru": "Valkyrie's Rage"
-    },
-    "character": "Sienna",
-    "icon": "/perks/survivor/valkyrie-s-rage.webp",
-    "tags": [],
-    "addedAt": "2026-11-01T12:30:34.926Z",
-    "availableFrom": "2026-11-24"
-  },
-  {
     "slug": "a-nurse-s-calling",
     "role": "killer",
     "name": {
@@ -2679,20 +2675,6 @@
     "icon": "/perks/killer/barbecue-and-chilli.webp",
     "tags": [
       "aura-info"
-    ],
-    "addedAt": "2020-01-01T00:00:00.000Z"
-  },
-  {
-    "slug": "batteries-included",
-    "role": "killer",
-    "name": {
-      "en": "Batteries Included",
-      "ru": "Батарейки в комплекте"
-    },
-    "character": "Good Guy",
-    "icon": "/perks/killer/batteries-included.webp",
-    "tags": [
-      "chase"
     ],
     "addedAt": "2020-01-01T00:00:00.000Z"
   },
@@ -3119,19 +3101,19 @@
     "addedAt": "2020-01-01T00:00:00.000Z"
   },
   {
-    "slug": "friends-til-the-end",
+    "slug": "funny-business",
     "role": "killer",
     "name": {
-      "en": "Friends 'til the End",
-      "ru": "Друзья до гроба"
+      "en": "Funny Business",
+      "ru": "Смешные дела"
     },
-    "character": "Good Guy",
-    "icon": "/perks/killer/friends-til-the-end.webp",
+    "character": "Terrifier",
+    "icon": "/perks/killer/funny-business.webp",
     "tags": [
-      "aura-info",
-      "exposure"
+      "gen-regression",
+      "chase"
     ],
-    "addedAt": "2020-01-01T00:00:00.000Z"
+    "addedAt": "2026-11-01T12:30:34.926Z"
   },
   {
     "slug": "furtive-chase",
@@ -3146,6 +3128,20 @@
       "chase"
     ],
     "addedAt": "2020-01-01T00:00:00.000Z"
+  },
+  {
+    "slug": "gaining-steam",
+    "role": "killer",
+    "name": {
+      "en": "Gaining Steam",
+      "ru": "Набирая обороты"
+    },
+    "character": "All",
+    "icon": "/perks/killer/gaining-steam.webp",
+    "tags": [
+      "chase"
+    ],
+    "addedAt": "2026-12-31T06:20:57.590Z"
   },
   {
     "slug": "game-afoot",
@@ -3273,6 +3269,20 @@
       "exposure"
     ],
     "addedAt": "2020-01-01T00:00:00.000Z"
+  },
+  {
+    "slug": "hex-eye-for-an-eye",
+    "role": "killer",
+    "name": {
+      "en": "Hex: Eye for an Eye",
+      "ru": "Порча: око за око"
+    },
+    "character": "All",
+    "icon": "/perks/killer/hex-eye-for-an-eye.webp",
+    "tags": [
+      "hex"
+    ],
+    "addedAt": "2026-12-31T06:20:57.590Z"
   },
   {
     "slug": "hex-face-the-darkness",
@@ -3486,20 +3496,6 @@
     "addedAt": "2020-01-01T00:00:00.000Z"
   },
   {
-    "slug": "hex-two-can-play",
-    "role": "killer",
-    "name": {
-      "en": "Hex: Two Can Play",
-      "ru": "Порча: игра для двоих"
-    },
-    "character": "Good Guy",
-    "icon": "/perks/killer/hex-two-can-play.webp",
-    "tags": [
-      "hex"
-    ],
-    "addedAt": "2020-01-01T00:00:00.000Z"
-  },
-  {
     "slug": "hex-under-your-thumb",
     "role": "killer",
     "name": {
@@ -3678,6 +3674,18 @@
     "addedAt": "2026-08-26T03:38:19.039Z"
   },
   {
+    "slug": "kill-spree",
+    "role": "killer",
+    "name": {
+      "en": "Kill Spree",
+      "ru": "Череда убийств"
+    },
+    "character": "Terrifier",
+    "icon": "/perks/killer/kill-spree.webp",
+    "tags": [],
+    "addedAt": "2026-11-01T12:30:34.926Z"
+  },
+  {
     "slug": "knock-out",
     "role": "killer",
     "name": {
@@ -3704,6 +3712,20 @@
       "aura-info"
     ],
     "addedAt": "2020-01-01T00:00:00.000Z"
+  },
+  {
+    "slug": "laughingstock",
+    "role": "killer",
+    "name": {
+      "en": "Laughingstock",
+      "ru": "Смешливый шут"
+    },
+    "character": "Terrifier",
+    "icon": "/perks/killer/laughingstock.webp",
+    "tags": [
+      "aura-info"
+    ],
+    "addedAt": "2026-11-01T12:30:34.926Z"
   },
   {
     "slug": "lay-waste",
@@ -3922,6 +3944,21 @@
       "aura-info"
     ],
     "addedAt": "2020-01-01T00:00:00.000Z"
+  },
+  {
+    "slug": "one-track-mind",
+    "role": "killer",
+    "name": {
+      "en": "One-Track Mind",
+      "ru": "Узость мышления"
+    },
+    "character": "All",
+    "icon": "/perks/killer/one-track-mind.webp",
+    "tags": [
+      "aura-info",
+      "exposure"
+    ],
+    "addedAt": "2026-12-31T06:20:57.590Z"
   },
   {
     "slug": "oppression",
@@ -4604,49 +4641,5 @@
       "chase"
     ],
     "addedAt": "2020-01-01T00:00:00.000Z"
-  },
-  {
-    "slug": "funny-business",
-    "role": "killer",
-    "name": {
-      "en": "Funny Business",
-      "ru": "Funny Business"
-    },
-    "character": "Terrifier",
-    "icon": "/perks/killer/funny-business.webp",
-    "tags": [
-      "gen-regression",
-      "chase"
-    ],
-    "addedAt": "2026-11-01T12:30:34.926Z",
-    "availableFrom": "2026-11-24"
-  },
-  {
-    "slug": "kill-spree",
-    "role": "killer",
-    "name": {
-      "en": "Kill Spree",
-      "ru": "Kill Spree"
-    },
-    "character": "Terrifier",
-    "icon": "/perks/killer/kill-spree.webp",
-    "tags": [],
-    "addedAt": "2026-11-01T12:30:34.926Z",
-    "availableFrom": "2026-11-24"
-  },
-  {
-    "slug": "laughingstock",
-    "role": "killer",
-    "name": {
-      "en": "Laughingstock",
-      "ru": "Laughingstock"
-    },
-    "character": "Terrifier",
-    "icon": "/perks/killer/laughingstock.webp",
-    "tags": [
-      "aura-info"
-    ],
-    "addedAt": "2026-11-01T12:30:34.926Z",
-    "availableFrom": "2026-11-24"
   }
 ]

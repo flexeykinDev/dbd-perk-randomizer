@@ -9,7 +9,6 @@ import { isKeyboardFocused } from "@/lib/focus";
 import { getKillerPowerIcon, isNewLoadoutPiece, ITEM_TYPE_LABEL } from "@/lib/loadout";
 import { getCharacterPortrait } from "@/lib/perks";
 import { getCharacterName } from "@/lib/character-name";
-import { coreSummary, getLoadoutPieceDescription } from "@/lib/perk-description";
 import { useDescription } from "@/lib/descriptions";
 import { DescriptionSkeleton } from "./perk-grid";
 import { useModal } from "@/lib/use-modal";
@@ -18,7 +17,7 @@ import { CORNER_BUTTON } from "./card-affordance";
 import { cn } from "@/lib/cn";
 import { GENERAL_CHARACTER } from "@/lib/types";
 import { useT } from "@/lib/i18n";
-import { Highlighted } from "./highlighted-text";
+import { EffectPanel } from "./effect-panel";
 
 const KIND_LABEL: Record<LoadoutPiece["kind"], { ru: string; en: string }> = {
   item: { ru: "Предмет", en: "Item" },
@@ -580,14 +579,6 @@ function LoadoutDetailModal({
   );
 }
 
-type DescriptionTab = "core" | "full";
-
-/** Same "core effect vs full text" toggle as PerkDescriptionPanel
- *  (components/dbd/perk-grid.tsx) — kept as its own component (not a
- *  shared import) since the two pull from different data shapes (Perk vs
- *  LoadoutPiece) even though getLoadoutPieceDescription/getPerkDescription
- *  share their derivation logic. Keyed by the caller so switching pieces
- *  resets the tab. */
 function LoadoutDescriptionPanel({
   piece,
   role,
@@ -598,90 +589,8 @@ function LoadoutDescriptionPanel({
   role: PerkRole;
   language: "en" | "ru";
 }) {
-  const t = useT();
-  const [tab, setTab] = useState<DescriptionTab>("core");
-  // Keyed `kind:slug`: an item, an add-on and an offering can all slugify
-  // to the same string. See lib/descriptions.ts for why this loads here
-  // rather than shipping with the piece.
   const entry = useDescription("loadout", `${piece.kind}:${piece.slug}`);
 
   if (!entry) return <DescriptionSkeleton />;
-  /* The piece has to go in alongside the prose, not just the prose.
-   *
-   * A hand-written Core Effect in data/overrides/loadout.json is looked up
-   * by `kind:slug`, and the description bundle carries only `description`
-   * and `descriptionRuRaw` — no identity at all. Passing `entry` on its own
-   * meant the lookup silently found nothing and every one of those overrides
-   * was inert in the UI while looking correct in every test, because the
-   * tests were passing the piece and the entry together the way this now
-   * does. The two objects share no field names, so the spread is a merge
-   * rather than an override. */
-  const description = getLoadoutPieceDescription({ ...piece, ...entry }, language);
-  // Moved in here from the modal body: it's a statement about the
-  // description, and the description is what this component has.
-  const untranslated =
-    language === "ru" &&
-    (piece.name.ru === piece.name.en || (!entry.descriptionRu && !entry.descriptionRuRaw));
-
-  return (
-    <div className="mt-4">
-      <div className="inline-flex rounded-full border border-border bg-surface/60 p-0.5 text-control font-medium">
-        {(["core", "full"] as const).map((option) => (
-          <button
-            key={option}
-            type="button"
-            onClick={() => setTab(option)}
-            className={cn(
-              "rounded-full px-3 py-1 transition-colors",
-              tab === option
-                ? "bg-accent text-accent-foreground"
-                : "text-muted hover:text-foreground",
-            )}
-          >
-            {option === "core"
-              ? t({ ru: "Кратко", en: "Core Effect" })
-              : t({ ru: "Подробно", en: "Full Text" })}
-          </button>
-        ))}
-      </div>
-
-      {tab === "core" ? (
-        /* One clause, not the whole description. Add-on text from the RU wiki
-           runs several effects together without punctuation, so this tab was
-           printing the same wall of words as Full Text and the toggle above it
-           did nothing — see coreSummary in lib/perk-description.ts. The role
-           tint on the values is what makes the number findable at a glance,
-           which is the entire point of the short view. */
-        <p className="mt-3 flex gap-2 text-meta leading-relaxed text-foreground">
-          <span
-            className="mt-1.5 size-1.5 shrink-0 rounded-full bg-accent"
-            aria-hidden
-          />
-          <span className="min-w-0">
-            <Highlighted text={coreSummary(description) ?? description.full} role={role} />
-          </span>
-        </p>
-      ) : (
-        <div className="mt-3 space-y-3">
-          <p className="text-hint leading-relaxed text-muted">
-            <Highlighted text={description.full} role={role} />
-          </p>
-          {description.quote && (
-            <p className="border-l-2 border-accent/40 pl-3 text-hint italic leading-relaxed text-muted">
-              {description.quote}
-            </p>
-          )}
-        </div>
-      )}
-
-      {untranslated && (
-        <p className="mt-2 text-hint text-muted">
-          {t({
-            ru: "Перевод для этого предмета пока не добавлен — название и/или описание показаны на английском.",
-            en: "No RU translation yet for this piece — the name and/or description are shown in English.",
-          })}
-        </p>
-      )}
-    </div>
-  );
+  return <EffectPanel text={entry[language]} role={role} language={language} core={language === "ru" ? entry.ruCore : entry.enCore} />;
 }

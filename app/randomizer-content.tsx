@@ -5,6 +5,7 @@ import { MotionConfig } from "framer-motion";
 import { VideoEmbed } from "@/components/video-embed";
 import { RandomizerBoard } from "@/components/dbd/randomizer-board";
 import { ObsOverlay } from "@/components/dbd/obs-overlay";
+import version from "@/data/game-version.json";
 import { perksMeta } from "@/lib/perks";
 import { useLanguage, useT } from "@/lib/i18n";
 import { useIsObsMode } from "@/lib/use-obs-mode";
@@ -55,34 +56,19 @@ export function RandomizerContent() {
        a useReducedMotion call in each of a dozen components, which is a rule
        somebody forgets on the thirteenth. */
     <MotionConfig reducedMotion="user">
-    <div className="flex flex-col items-center gap-2 text-center sm:gap-3">
-      <div>
-        {/* The clamp's floor was 1.25rem, which wrapped this to two lines on a
-            390px phone and cost 71px of the first screen — on the device where
-            the first screen is scarcest. 1.05rem fits it to one line there and
-            changes nothing from `sm` up, where 3vw has already overtaken it. */}
-        <h1 className="text-[clamp(1.05rem,3vw+0.75rem,2.25rem)] font-semibold tracking-tight text-balance">
-          {t({
-            ru: "Dead by Daylight — Рандомайзер Перков",
-            en: "Dead by Daylight — Perk Randomizer",
-          })}
-        </h1>
-        <p className="mt-1.5 text-hint text-muted">
-          {t({
-            ru: `${perksMeta.survivorCount} перков выживших · ${perksMeta.killerCount} перков убийц · обновлено ${updatedAt} с`,
-            en: `${perksMeta.survivorCount} survivor perks · ${perksMeta.killerCount} killer perks · updated ${updatedAt} from the`,
-          })}{" "}
-          <a
-            href={perksMeta.sourceUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="underline decoration-dotted underline-offset-4 hover:text-accent"
-          >
-            {t({ ru: "официальной wiki", en: "official wiki" })}
-          </a>
-        </p>
+    <div className="dbd-home mx-auto flex max-w-4xl flex-col items-center text-center">
+      <div className="mb-5 mt-3 flex w-full items-end justify-between text-left sm:mt-8 sm:mb-8">
+        <div>
+          <div className="text-[11px] font-semibold tracking-[.22em] text-muted uppercase">Dead by Daylight</div>
+          <h1 className="mt-1 text-[clamp(1.7rem,5vw,2.7rem)] leading-tight font-bold tracking-tight">
+            {t({ ru: "Случайный билд", en: "Random build" })}
+          </h1>
+        </div>
+        <a href="https://dbd.tricky.lol/api/versions" target="_blank" rel="noreferrer"
+          className="mb-1 text-xs text-muted hover:underline" title={updatedAt}>
+          {t({ ru: "Патч", en: "Patch" })} {version}
+        </a>
       </div>
-
       <RandomizerBoard />
 
       {/* Below the board, not above it.
@@ -95,10 +81,12 @@ export function RandomizerContent() {
        *
        * It is still here, still collapsible, still remembers being hidden —
        * it just comes after the thing the page is for. */}
-      <div className="mt-6 w-full">
+      <details className="mt-8 w-full border-t border-border pt-4">
+        <summary className="cursor-pointer text-control text-muted">{t({ru:"Трейлер и данные",en:"Trailer and sources"})}</summary>
+        <a href={perksMeta.sourceUrl} className="my-4 block text-meta text-muted underline">DBD Wiki · {updatedAt}</a>
         {/* Picked by date, so release morning swaps it with no deploy. */}
         <VideoEmbed src={trailer.embedUrl} title={trailer.title} />
-      </div>
+      </details>
     </div>
     </MotionConfig>
   );

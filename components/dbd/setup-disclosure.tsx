@@ -39,10 +39,11 @@ export function SetupDisclosure({
   const t = useT();
 
   return (
-    <div className="flex w-full flex-col items-center gap-2">
+    <div className="contents">
       <button
         type="button"
         onClick={onToggle}
+        aria-label={t({ ru: "Сколько перков, персонаж, пулы, оверлей", en: "Perk count, character, pools, overlay" })}
         aria-expanded={open}
         aria-controls="setup-panel"
         className="tap flex items-center gap-1.5 rounded-full border border-transparent px-3 py-1.5 text-control font-medium text-muted transition-colors hover:border-border hover:bg-surface-hover hover:text-foreground"
@@ -52,8 +53,8 @@ export function SetupDisclosure({
           className={cn("size-3.5 transition-transform", open && "rotate-180")}
         />
         {t({
-          ru: "Сколько перков, персонаж, пулы, оверлей",
-          en: "Perk count, character, pools, overlay",
+          ru: "Настройки",
+          en: "Settings",
         })}
       </button>
 

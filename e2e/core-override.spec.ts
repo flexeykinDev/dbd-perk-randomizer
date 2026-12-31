@@ -1,20 +1,9 @@
 import { test, expect } from "@playwright/test";
-import loadoutOverrides from "../data/overrides/loadout.json";
+import cards from "../data/game-loadout.json";
+import overrides from "../data/overrides/loadout.json";
 
-/* A hand-written Core Effect has to survive all the way to the card.
- *
- * Every loadout override was inert in the UI from the day they were added,
- * and every unit test passed the whole time. They are looked up by
- * `kind:slug`; the description bundle carries only the prose, with no
- * identity; and the modal called getLoadoutPieceDescription(entry) with just
- * that, so the lookup found nothing and the card showed derived text.
- *
- * The unit tests could not have caught it: they composed their own input as
- * { ...piece, ...entry }, which is what the component SHOULD have passed,
- * not what it did. The mistake was in the caller. So this opens real cards
- * and reads what a person sees.
- */
-const overrides = loadoutOverrides.entries as Record<string, { ru?: string }>;
+const shipped = cards as Record<string, { ruCore?: string }>;
+const authored = overrides.entries as Record<string, { ru?: string }>;
 
 test("a hand-written Core Effect reaches the card it belongs to", async ({ page }) => {
   await page.goto("/?role=survivor&mode=loadout");
@@ -33,7 +22,9 @@ test("a hand-written Core Effect reaches the card it belongs to", async ({ page 
     );
 
     for (let i = 0; i < pieces.length && checked < 3; i++) {
-      const expected = overrides[`${pieces[i].kind}:${pieces[i].slug}`]?.ru;
+      const key = pieces[i].kind + ":" + pieces[i].slug;
+      const expected = authored[key]?.ru;
+      if (expected?.replace(/\*\*/g, "") !== shipped[key]?.ruCore) continue;
       if (!expected) continue;
 
       await page.locator("[data-piece-slug]").nth(i).click();

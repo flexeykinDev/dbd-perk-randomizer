@@ -1,3 +1,4 @@
+import gameNames from "@/data/game-names.json";
 import itemsData from "@/data/items.json";
 import addonsData from "@/data/addons.json";
 import offeringsData from "@/data/offerings.json";
@@ -31,9 +32,9 @@ export const ITEM_TYPE_LABEL: Record<ItemType, { ru: string; en: string }> = {
 
 /* Same single point as lib/perks.ts, and for the same reason: a new killer's
    add-ons must not be rollable before the killer is. */
-export const items: Item[] = available(itemsData as Item[]);
-export const addons: Addon[] = available(addonsData as Addon[]);
-export const offerings: Offering[] = available(offeringsData as Offering[]);
+export const items: Item[] = available(itemsData as Item[]).map(x => ({ ...x, name: (gameNames as Record<string, typeof x.name>)[x.kind + ":" + x.slug] ?? x.name }));
+export const addons: Addon[] = available(addonsData as Addon[]).map(x => ({ ...x, name: (gameNames as Record<string, typeof x.name>)[x.kind + ":" + x.slug] ?? x.name }));
+export const offerings: Offering[] = available(offeringsData as Offering[]).map(x => ({ ...x, name: (gameNames as Record<string, typeof x.name>)[x.kind + ":" + x.slug] ?? x.name }));
 const killerPowerIcons: Record<string, string> = killerPowerIconsData;
 
 /** A killer's Power icon (e.g. Bear Trap for The Trapper), scraped from

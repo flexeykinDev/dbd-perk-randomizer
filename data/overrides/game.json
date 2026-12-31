@@ -1,0 +1,122 @@
+{
+  "addon:chains-of-the-heretic": {
+    "ru": "«Из самых шумных вероотступников следует сделать пример для остальных, заковав в цепи и протащив по улицам». (Свидетель Конрада, гл. 41)\nПока на вас воздействует «Рвение»:минимальная задержка до того, как Священный свет станет летальным, устанавливается на 0,5 секунд;максимальная скорость контролируемого Священного света повышается на 100%;максимальная скорость активированного Священного света повышается на 50%;активированный Священный свет всегда направляется к вам.",
+    "en": "“Examples shall be made of the loudest apostates. They shall be dragged through the streets in chains.” (Witness to Koenrad, ch. 41)\nWhile Zealous,The minimum delay before Divine Light is lethal is set to 0.35 seconds. Increases the max speed of Controlled Divine Light by 100%. Increases the max speed of Cast Divine Light by 50%. Cast Divine Light will always be directed towards you.",
+    "ruFixed": "«Из самых шумных вероотступников следует сделать пример для остальных, заковав в цепи и протащив по улицам». (Свидетель Конрада, гл. 41)\nПока на вас воздействует «Рвение»:минимальная задержка до того, как Священный свет станет летальным, устанавливается на 0,35 сек.;максимальная скорость контролируемого Священного света повышается на 100%;максимальная скорость активированного Священного света повышается на 50%;активированный Священный свет всегда направляется к вам."
+  },
+  "addon:crown-of-the-destroyer": {
+    "ru": "«Творцы узрели это и одарили Его короной, указав использовать ее, чтобы привнести свет во тьму». (1 — Варварам, гл. 6)\nВсякий раз, когда один выживший возвращает другого из изгнания, в течение 20 сек.:ваш радиус террора уменьшается на 75%;ваш радиус террора копируется каждым святилищем Правосудия;вы получаете «Незаметность».",
+    "en": "“The Creators saw this and bestowed upon It a crown and said, use this to bring light to the darkness.” (I Barbarians, ch. 6)\nWhenever a Survivor Liberates another Survivor from Exile, for 20 seconds,Your Terror Radius is reduced by 70%. Your Terror Radius is copied to every Shrine of Judgment. You gain Undetectable.\nUndetectable hides the Killer's aura, Terror Radius, and Red Stain.",
+    "ruFixed": "«Творцы узрели это и одарили Его короной, указав использовать ее, чтобы привнести свет во тьму». (1 — Варварам, гл. 6)\nВсякий раз, когда один выживший возвращает другого из изгнания, в течение 20 сек.:ваш радиус террора уменьшается на 70%;ваш радиус террора копируется каждым святилищем Правосудия;вы получаете «Незаметность»."
+  },
+  "addon:holy-winged-icon": {
+    "ru": "«Прижми к сердцу своему и вознеси молитву, дабы не показалось оно Ему лживым». (2 — О ереси, гл. 14)\nКонтролируя Священный свет, вы получаете возможность нажать кнопку способности убийцы, чтобы призвать столп света обратно к себе.\nКогда вы призываете его в этом направлении,минимальная задержка перед тем, как Священный свет станет летальным, устанавливается на 0,5 сек. Его максимальная скорость повышается на 10%. Он наносит урон только еретикам.",
+    "en": "“Clutch it to your chest and pray, lest your heart appear untrue to It.” (II On Heresy, ch. 14)\nWhile controlling Divine Light, gain the ability to press the Killer Ability button to Cast it back towards yourself.\nWhen Cast in this way,The minimum delay before it is lethal is set to 0.4 seconds. Increase its max speed by 10%. It only damages Heretics.",
+    "ruFixed": "«Прижми к сердцу своему и вознеси молитву, дабы не показалось оно Ему лживым». (2 — О ереси, гл. 14)\nКонтролируя Священный свет, вы получаете возможность нажать кнопку способности убийцы, чтобы призвать столп света обратно к себе.\nКогда вы призываете его в этом направлении,минимальная задержка перед тем, как Священный свет станет летальным, устанавливается на 0,4 сек. Его максимальная скорость повышается на 10%. Он наносит урон только еретикам."
+  },
+  "addon:mirror-of-the-creators": {
+    "ru": "«И сказали они Ему: возьми зерцало это и яви им неправоту путей их». (1 — Варварам, гл. 6)\nСвященный свет при активации теперь отражается от 2 первых препятствий, через которые он должен был бы пройти.\nПри таком отражении столп света получает задержку в 0,5 сек., прежде чем его можно будет активировать снова.",
+    "en": "“And They said unto It, take this mirror, and show them the error of their ways.” (I Barbarians, ch. 6)\nA Cast Divine Light now Reflects off the first 2 tall obstructions it would otherwise pass through.\nWhen Reflecting, it pauses for 0.4 seconds before being Cast again.",
+    "ruFixed": "«И сказали они Ему: возьми зерцало это и яви им неправоту путей их». (1 — Варварам, гл. 6)\nСвященный свет при активации теперь отражается от 2 первых препятствий, через которые он должен был бы пройти.\nПри таком отражении столп света получает задержку в 0,4 сек., прежде чем его можно будет активировать снова."
+  },
+  "addon:mirror-shards-slasher": {
+    "ru": "Оружие, сулящее нечто больше, чем просто неудачу.\nПронзенные выжившие получают эффект «Ослабление» на 30 сек. после извлечения из них железки.\n«Ослабление» не дает выжившим лечиться.",
+    "en": "A weapon that dealt more than bad luck.\nImpaled Survivors become Broken for 40 seconds after extracting the Spike.\nBroken prevents Survivors from being healed.",
+    "ruFixed": "Оружие, сулящее нечто больше, чем просто неудачу.\nПронзенные выжившие получают эффект «Ослабление» на 40 сек. после извлечения из них железки.\n«Ослабление» не дает выжившим лечиться."
+  },
+  "addon:deputy-s-badge": {
+    "ru": "Значок полицейского, осознавшего, что некоторым делам лучше оставаться не раскрытыми.\nПока вы находитесь в режиме «Вездесущее зло», вам достаточно приблизиться к генератору на 4 м, чтобы тот взорвался, потерял 5% прогресса и начал разрушаться. Если в этот момент генератор чинят выжившие, тот не взорвется, но им придется пройти особую проверку реакции.",
+    "en": "The badge of an officer who discovered that some things aren't worth investigating.\nWhile in Omnipresent Evil, passing within 2 meters of a generator will cause it to explode, losing 5% progress and begin regressing. If any survivors are repairing the generator, it doesn't explode, but they get a special Skill Check.",
+    "ruFixed": "Значок полицейского, осознавшего, что некоторым делам лучше оставаться не раскрытыми.\nПока вы находитесь в режиме «Вездесущее зло», вам достаточно приблизиться к генератору на 2 м, чтобы тот взорвался, потерял 5% прогресса и начал разрушаться. Если в этот момент генератор чинят выжившие, тот не взорвется, но им придется пройти особую проверку реакции."
+  },
+  "addon:duct-tape": {
+    "ru": "Изготовлено, чтобы обездвиживать жертв, но можно использовать и для закрепления предметов на месте.\nВзятие игрушки в пределах 0,5 сек. после открытия мешка с игрушками ускоряет его перезарядку на 5 сек.",
+    "en": "Made for restraining victims but could probably be used to keep things in place.\nEquipping a Toy within 0.5 seconds of opening the Bag of Toys reduces its cooldown by 4 seconds.",
+    "ruFixed": "Изготовлено, чтобы обездвиживать жертв, но можно использовать и для закрепления предметов на месте.\nВзятие игрушки в пределах 0,5 сек. после открытия мешка с игрушками ускоряет его перезарядку на 4 сек."
+  },
+  "addon:explosive-gift": {
+    "ru": "Обезоруживающе радостный подарок, который точно прогремит на всю округу.\nЗа каждую игрушку с максимальной смертоносностью ваш радиус террора сокращается на 20%.",
+    "en": "A disarmingly joyful gift that's sure to be a blast.\nFor each Toy with maximum Deadliness, reduce your Terror Radius by 12%.",
+    "ruFixed": "Обезоруживающе радостный подарок, который точно прогремит на всю округу.\nЗа каждую игрушку с максимальной смертоносностью ваш радиус террора сокращается на 12%."
+  },
+  "addon:party-noisemaker": {
+    "ru": "Игрушка для вечеринки, пробившая одной женщине глаз и вошедшая в ее мозг.\nЛомая доски или разрушаемые стены с помощью пугалки, вы начинаете видеть ауры выживших дальше 32 м от вас в течение 6 сек.",
+    "en": "A party instument that tore through a woman's eyeball and gouged her brain.\nBreaking a Pallet or Breakable Wall with Jump Scare reveals the Auras of Survivors further than 28 meters for 6 seconds.",
+    "ruFixed": "Игрушка для вечеринки, пробившая одной женщине глаз и вошедшая в ее мозг.\nЛомая доски или разрушаемые стены с помощью пугалки, вы начинаете видеть ауры выживших дальше 28 м от вас в течение 6 сек."
+  },
+  "addon:sauna-rock": {
+    "ru": "В самый раз по весу, чтобы проломить грудную клетку.\nПосле использования пугалки вы накладываете эффект «Усталость» на всех выживших в зоне обнаружения инстинкта убийцы на 13 сек.\n«Усталость» не дает выжившим активировать утомляющие навыки.",
+    "en": "Nicely weighted, could be used to crush a rib cage.\nAfter a Jump Scare, inflict all Survivors within Killer Instinct's detection range with Exhausted for 3 seconds.\nExhausted prevents Survivors from activating exhausting perks.",
+    "ruFixed": "В самый раз по весу, чтобы проломить грудную клетку.\nПосле использования пугалки вы накладываете эффект «Усталость» на всех выживших в зоне обнаружения инстинкта убийцы на 3 сек.\n«Усталость» не дает выжившим активировать утомляющие навыки."
+  },
+  "addon:sleeping-bag": {
+    "ru": "Абсолютно не подходящее место для того, чтобы спрятаться от убийцы.\nВзяв шип с крюка в режиме «Вездесущее зло», вы увидите местоположение выживших в пределах 8 м от крюков.",
+    "en": "An absolutely awful place to hide from a killer.\nAfter grabbing a Hook Spike while in Omnipresent Evil mode, see the locations of Survivors within 10 meters of hooks.",
+    "ruFixed": "Абсолютно не подходящее место для того, чтобы спрятаться от убийцы.\nВзяв шип с крюка в режиме «Вездесущее зло», вы увидите местоположение выживших в пределах 10 м от крюков."
+  },
+  "addon:toxic-waste": {
+    "ru": "Никто не выживет, если окунуть его в эту отраву.\nПосле применения пугалки на всех выживших в пределах 8 м от крюка или груды хлама накладывается эффект «Забывчивость» на 13 сек.\n«Забывчивость» мешает выжившим слышать или подвергаться действию радиуса террора убийцы.",
+    "en": "No one could survive being submerged in this poison.\nAfter a Jump Scare, Survivors within 10 meters of a hook or Scrap Pile gain Oblivious for 13 seconds.\nOblivious prevents Survivors from hearing and being affected by the Killer's Terror Radius.",
+    "ruFixed": "Никто не выживет, если окунуть его в эту отраву.\nПосле применения пугалки на всех выживших в пределах 10 м от крюка или груды хлама накладывается эффект «Забывчивость» на 13 сек.\n«Забывчивость» мешает выжившим слышать или подвергаться действию радиуса террора убийцы."
+  },
+  "addon:two-nails": {
+    "ru": "Надежный способ зафиксировать запястье трупа.\nШипы, пролетающие в пределах 1 м от выживших, раскрывают их ауры на 6 сек.",
+    "en": "A reliable way to hold a corpse's wrist in place.\nSpikes that come within 1 meter of a Survivor reveal their Aura for 5 seconds.",
+    "ruFixed": "Надежный способ зафиксировать запястье трупа.\nШипы, пролетающие в пределах 1 м от выживших, раскрывают их ауры на 5 сек."
+  },
+  "addon:undying-flame": {
+    "ru": "«Пускай деревня Денд и раскаялась в свои последние мгновения, но останки ее горят и по сей день как предостережение». (2 — Варварам, гл. 4)\nПока действует «Рвение»:повышает максимальный период действия активированного Священного света на 200%;уменьшает радиус Священного света на 50%;дистанция, на которой выжившие могут видеть ауру Священного света, увеличивается на 200%.",
+    "en": "“The village of Dend was repentant in its last moments, but its remnants still burn to this day as a warning.” (II Barbarians, ch. 4)\nWhile Zealous,Increases the maximum lifetime of the Cast Divine Light by 200%. Decreases the radius of Divine Light by 20%. The range that Survivors can observe Divine Light's Aura is extended by 200%.",
+    "ruFixed": "«Пускай деревня Денд и раскаялась в свои последние мгновения, но останки ее горят и по сей день как предостережение». (2 — Варварам, гл. 4)\nПока действует «Рвение»:повышает максимальный период действия активированного Священного света на 200%;уменьшает радиус Священного света на 20%;дистанция, на которой выжившие могут видеть ауру Священного света, увеличивается на 200%."
+  },
+  "addon:jonathan-s-skull": {
+    "ru": "Безглазая черепушка братца Сиенны. Умора, да и только!\nПричиняя урон выжившему или подвергая его пытке с помощью игрушки, вы получаете жетон (макс. 10 штук).\nКогда вы насмехаетесь, все жетоны расходуются. Если был потрачен хотя бы 1, вам в течение 6 сек. становятся видны ауры всех выживших в пределах 8 м плюс 2 м за каждый жетон.",
+    "en": "The bespectacled skull of Sienna's brother. Hilarious!\nDamaging or Torturing a Survivor with a Toy grants a Token, up to 5.\nTaunting spends all Tokens then, if at least 1 Token was spent, reveals the Auras of all Survivors within 10 meters plus 5 meters per Token for 6 seconds.",
+    "ruFixed": "Безглазая черепушка братца Сиенны. Умора, да и только!\nПричиняя урон выжившему или подвергая его пытке с помощью игрушки, вы получаете жетон (макс. 5 штук).\nКогда вы насмехаетесь, все жетоны расходуются. Если был потрачен хотя бы 1, вам в течение 6 сек. становятся видны ауры всех выживших в пределах 10 м плюс 5 м за каждый жетон."
+  },
+  "addon:superheated-glass": {
+    "ru": "«Планета Алейд отказалась каяться, и тогда их владыка был изгнан, а Священный свет Его обратил поверхность мира в стекло». (2 — Варварам, гл. 12)\nВоздействующий на вас эффект «Рвения» длится на 50% меньше.\nПока на вас воздействует «Рвение», Священный свет при активации разрушает все ломаемые стены и упавшие доски, через которые проходит.",
+    "en": "“The planet of Aleide was unrepentant; after their leader was Exiled, Its Divine Light turned the surface to glass.” (II Barbarians, ch. 12)\nYou are Zealous for 20% shorter.\nWhile you are Zealous, a Cast Divine Light breaks all Breakable Walls and Dropped Pallets it passes through.\nWhenever you break an object this way, survivors within 12 meters of it gain Heresy and scream.",
+    "ruFixed": "«Планета Алейд отказалась каяться, и тогда их владыка был изгнан, а Священный свет Его обратил поверхность мира в стекло». (2 — Варварам, гл. 12)\nВоздействующий на вас эффект «Рвения» длится на 20% меньше.\nПока на вас воздействует «Рвение», Священный свет при активации разрушает все ломаемые стены и упавшие доски, через которые проходит.\nКогда вы так разрушаете объект, выжившие в радиусе 12 м от него получают эффект «Ересь» и кричат."
+  },
+  "addon:aurora-s-telereceptor": {
+    "ru": "«Никто не должен вглядываться в бездну, используя богомерзкие устройства, созданные еретиками». (3 — О ереси, гл. 12)\nКогда на выживших накладывается эффект «Ересь», их аура становится видна в течение 4 сек. Кроме того, они видят вашу ауру в течение 4 сек.",
+    "en": "“None should stare into the abyss with the wretched devices made by the heretics.” (III On Heresy, ch. 12)\nWhenever a Survivor gains Heresy, for 4 seconds,Their Aura is revealed to you. Your Aura is revealed to them.\nWhenever a Heretic sees your aura for a duration, they see it for 2 seconds longer.",
+    "ruFixed": "«Никто не должен вглядываться в бездну, используя богомерзкие устройства, созданные еретиками». (3 — О ереси, гл. 12)\nКогда на выживших накладывается эффект «Ересь», их аура становится видна в течение 4 сек. Кроме того, они видят вашу ауру в течение 4 сек.\nЕсли еретик видит вашу ауру в течение ограниченного времени, этот период увеличивается на 2 сек."
+  },
+  "scourge-hook-monstrous-shrine": {
+    "ru": "В начале матча:\n4 случайных крюка становятся секущими;\nкрюки в подвале становятся секущими.\nПока вы в радиусе не менее 24 м от выжившего на секущем крюке, все генераторы, которые не чинят, портятся со скоростью 200%.",
+    "en": "When the Trial starts:\n4 random Hooks become Scourge Hooks.\nThe Basement Hooks become Scourge Hooks.\nWhile you are at least 24m away from a Survivor on a Scourge Hook, any Generator that isn't being repaired regresses at 200% speed.\nWhen the Survivor is no longer hooked this effect ends in 20/25/30s.",
+    "ruFixed": "В начале матча:\n4 случайных крюка становятся секущими;\nкрюки в подвале становятся секущими.\nПока вы в радиусе не менее 24 м от выжившего на секущем крюке, все генераторы, которые не чинят, портятся со скоростью 200%.\nКогда выживший покидает крюк, эффект сохраняется еще 20/25/30 сек."
+  },
+  "addon:brooke-s-pustule": {
+    "ru": "Сочащийся кровью волдырь, вздувшийся, пока кислота разъедала лицо Брук.\nПри нахождении в кислоте и еще 5 сек. после этого базовое ломание досок и разрушаемых стен происходит на 25% быстрее.\nКогда вы подвергнете выжившего пытке, в мешке с игрушками при следующем использовании с гарантией будет бутылка с кислотой.",
+    "en": "A weeping blister that bubbled as acid ate through Brooke's face.\nIncreases the size of the Acid Puddle by up to 100% based on the distance the Acid falls, reaching its maximum after falling 6 meters.\nWhen you Torture a Survivor, the Bag of Toys is guaranteed to contain the Acid Bottle on the next search.",
+    "ruFixed": "Сочащийся кровью волдырь, вздувшийся, пока кислота разъедала лицо Брук.\nЧем выше падает кислота, тем больше лужа. При падении с высоты 6 м размер лужи увеличивается на 100% (максимум).\nКогда вы подвергнете выжившего пытке, в мешке с игрушками при следующем использовании с гарантией будет бутылка с кислотой."
+  },
+  "addon:order-of-inquisition": {
+    "ru": "«Всякий, кто верует в величие Его, вправе изыскивать еретиков. Не доверяй даже соседу своему». (Свидетель Конрада, гл. 16)\nПри каждой активации Священного света его радиус изначально меньше на 50%, но увеличивается до 100% за 1 секунду.",
+    "en": "“All those who believe in Its glory are deputized to search for heretics. Trust not even your own neighbor.” (Witness to Koenrad, ch. 16)\nWhenever Divine Light is Cast, its radius starts 25% smaller, but grows until it is 50% larger over 1 second.",
+    "ruFixed": "«Всякий, кто верует в величие Его, вправе изыскивать еретиков. Не доверяй даже соседу своему». (Свидетель Конрада, гл. 16)\nПри активации Священного света его радиус сначала на 25% меньше обычного. За 1 сек. он увеличивается до 150% от обычного радиуса."
+  },
+  "addon:prayer-kneeler": {
+    "ru": "«Принимайте боль молящихся, ибо страдания неверных куда страшнее». (2 — О ереси, гл. 8)\nПри контроле Священного света, замедленного препятствием:еще сильнее снижает его максимальную скорость на 99%;при активации тот достигает своей предельной скорости на 25% быстрее, а сама она увеличивается на 10%.",
+    "en": "“Suffer the pain of prayer, for the suffering of unbelievers is far worse.” (II On Heresy, ch. 8)\nWhile controlling Divine Light that is slowed down by a tall obstruction, further decreases its max speed by 99%.",
+    "ruFixed": "«Принимайте боль молящихся, ибо страдания неверных куда страшнее». (2 — О ереси, гл. 8)\nКогда вы управляете Священным светом, замедленным высоким препятствием, его максимальная скорость дополнительно снижается на 99%."
+  },
+  "addon:searcher-s-skull": {
+    "ru": "«Черепа еретиков следует очистить и выставить на всеобщее обозрение в качестве предупреждения для тех, кто пытается избегать Света». (Свидетель Конрада, гл. 33)\nВсякий раз, когда выживший ослепляет вас,он слепнет сам, если считается еретиком. Затем он получает эффект «Ересь».",
+    "en": "“The skulls of the heretics shall be cleaned and displayed as a warning to others who might stray from the light.” (Witness to Koenrad, ch. 33)\nWhen a Survivor blinds you, they gain Heresy. Additionally, If they were already a Heretic, they become blinded themselves for 2.5 seconds.",
+    "ruFixed": "«Черепа еретиков следует очистить и выставить на всеобщее обозрение в качестве предупреждения для тех, кто пытается избегать Света». (Свидетель Конрада, гл. 33)\nКогда выживший ослепляет вас, он получает эффект «Ересь». Если он уже был еретиком, он сам слепнет на 2,5 сек."
+  },
+  "boil-over": {
+    "ru": "Пока убийца вас несёт: когда убийца падает с высоты не менее 1.2 м, попытки вырваться приносят на 33% больше прогресса; вы вырываетесь на 60/70/80% сильнее; убийца не видит ауры крюков в радиусе 16 м.",
+    "en": "You are a battler and do everything to escape a foe's grasp. While being carried by the Killer, the following effects apply: Increases the strength of the Struggle Effects on the Killer from your Wiggling by 60/70/80 %. Suppresses the ability of the Killer to read the Auras of all Hooks within 16 metres. Grants +33 % of your current Wiggle progression upon landing, if the Killer drops from height. \"Buck and Wild,Swing to be free,Your hands just can't keep ahold of me.\" — Kate Denson's \"Boil Over\"",
+    "enFixed": "While carried by the Killer:\nWhenever the Killer falls from at least 1.2m, you gain 33% of your current wiggle progress.\nYour wiggle is 60/70/80% stronger.\nWithin 16m, the Killer cannot see Hook Auras."
+  },
+  "sloppy-butcher": {
+    "ru": "Когда вы попадаете по выжившему базовой атакой, тот: получает эффект \"Кровотечение\" на 90 сек.; получает эффект \"Травма\" на 90 сек. У выживших с эффектом \"Кровотечение\" прогресс лечения снижается на 15/20/25% быстрее. Травмированные выжившие лечатся медленнее. Кровоточащие выжившие: теряют прогресс лечения, если их не лечат; оставляют больше луж крови.",
+    "en": "\"You know where to hit to make them bleed.\" Survivors hit with your vicious Basic Attack suffer from the following effects for 70/80/90 seconds: Inflicts the Haemorrhage and Mangled Status Effects. Modifies the potency of Haemorrhage: Increases the Spawn frequency of Pools of Blood by 50/75/100 %. Increases the Regression rate of partial Healing progression by +25 %. \"It is in its sadistic nature. There is no swift kill as it delights in the obscene spectacle of our agonising suffering.\"",
+    "enFixed": "Whenever you damage a Survivor with a basic attack:\nThey gain Hemorrhage for 90s.\nThey gain Mangled for 90s.\nSurvivors with Hemorrhage lose healing progress 15/20/25% faster."
+  }
+}

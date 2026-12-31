@@ -1194,7 +1194,7 @@ export function RandomizerBoard() {
        a 1568px parent at 1920, and 746 inside 1764 at 2560 — the interface was
        not small on a large monitor because it lacked a scale step, it was
        small because it had never claimed the width it already had. */
-    <div className="flex w-full flex-col items-center gap-4 sm:gap-6">
+    <div data-side={role} className="build-board flex w-full flex-col items-center gap-4 sm:gap-6">
       <title>{pageTitle}</title>
       {/* Polite, so it waits for the reader to finish rather than cutting in;
           the build is not urgent enough for assertive. Empty until the first
@@ -1209,13 +1209,14 @@ export function RandomizerBoard() {
           disclosure below. Which side you are playing is the one thing the
           defaults genuinely cannot guess, so it is the one thing asked out
           loud. */}
-      <div className="flex flex-wrap items-center justify-center gap-2">
+      <div className="board-tools flex w-full flex-wrap items-center gap-2">
           {(Object.keys(ROLE_LABEL) as PerkRole[]).map((r) => {
             const c = ROLE_COLOR[r];
             return (
               <button
                 key={r}
                 type="button"
+                aria-pressed={role === r}
                 onClick={() => selectRole(r)}
                 className={cn(
                   "tap rounded-full border px-5 py-1.5 text-control font-medium capitalize",
@@ -1247,7 +1248,6 @@ export function RandomizerBoard() {
             why this one control came back out of the disclosure when
             everything else stayed in. */}
         <ModeSelect value={mode} onChange={selectMode} />
-      </div>
 
       <SetupDisclosure open={setup.open} onToggle={setup.toggle}>
         <SetupPanel
@@ -1290,6 +1290,7 @@ export function RandomizerBoard() {
           onOpenVault={() => setVaultModalOpen(true)}
         />
       </SetupDisclosure>
+      </div>
 
       {mode === "loadout" ? (
         <p className="text-hint text-muted">
@@ -1312,14 +1313,9 @@ export function RandomizerBoard() {
             en: `A no-perk challenge for ${ROLE_LABEL[role].en} — good luck!`,
           })}
         </p>
-      ) : (
-        <p className="text-hint text-muted">
-          {t({
-            ru: `${battleRoyale ? brRu : "Случайный билд"} для ${ROLE_LABEL[role].ru} — нажмите на перк, чтобы скопировать название`,
-            en: `${battleRoyale ? brEn : "Random build"} for ${ROLE_LABEL[role].en} — click a perk to copy its name`,
-          })}
-        </p>
-      )}
+      ) : battleRoyale ? (
+        <p className="text-hint text-muted">{t({ ru: brRu, en: brEn })}</p>
+      ) : null}
 
       {/* "all" mode stacks both grids instead of picking one — each block
           below independently no-ops (renders nothing) for the mode it
@@ -1581,10 +1577,11 @@ export function RandomizerBoard() {
            than a springy 0.95. Tighter tracking on the label does the rest.
            Transforms and shadows do not participate in layout, so none of this
            spends the 24px. */
-        className="sticky bottom-3 z-30 flex items-center gap-2.5 rounded-full bg-accent px-8 py-3.5 text-base font-bold tracking-tight text-accent-foreground shadow-lg shadow-accent/25 transition-[transform,box-shadow,filter] duration-150 ease-out hover:shadow-xl hover:shadow-accent/40 hover:brightness-110 active:scale-[0.97] active:shadow-md disabled:pointer-events-none disabled:opacity-40 disabled:shadow-none sm:static sm:bottom-auto sm:mt-2"
+        className="board-roll sticky bottom-3 z-30 flex items-center gap-2.5 rounded-full bg-accent px-8 py-3.5 text-base font-bold tracking-tight text-accent-foreground shadow-lg shadow-accent/25 transition-[transform,box-shadow,filter] duration-150 ease-out hover:shadow-xl hover:shadow-accent/40 hover:brightness-110 active:scale-[0.97] active:shadow-md disabled:pointer-events-none disabled:opacity-40 disabled:shadow-none sm:static sm:bottom-auto sm:mt-2"
       >
         <Dices className="size-5" />
         {t({ ru: "Сгенерировать новый билд", en: "Generate a new build" })}
+        <kbd aria-hidden className="ml-3 hidden rounded border border-current/30 px-2 text-xs font-normal sm:inline">Space</kbd>
       </button>
 
       {/* Shortcuts are only useful if they're discoverable — a streamer
@@ -1598,7 +1595,7 @@ export function RandomizerBoard() {
           grows with every shortcut added while a label on the control does
           not — and this row reading as the complete set while omitting
           them was the actual problem. */}
-      <p className="-mt-1 flex flex-wrap items-center justify-center gap-x-1 gap-y-1 text-hint text-muted pointer-coarse:hidden">
+      <p className="sr-only -mt-1 flex flex-wrap items-center justify-center gap-x-1 gap-y-1 text-hint text-muted pointer-coarse:hidden">
         <kbd className="rounded border border-border bg-surface px-1 py-0.5 font-sans">
           Space
         </kbd>

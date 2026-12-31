@@ -423,7 +423,7 @@ interface ScrapedPiece {
 // the 4th "character" column, since loadout pieces get their
 // character/role/category from which heading section their table sits
 // under (see findHeadingTables) rather than from a table column.
-function parsePieceTable($: cheerio.CheerioAPI, table: Cheerio<AnyNode>): ScrapedPiece[] {
+function parsePieceTable($: cheerio.CheerioAPI, table: Cheerio<AnyNode>, shippedItems?: ReadonlySet<string>): ScrapedPiece[] {
   const rows: ScrapedPiece[] = [];
   table.find("tr").each((i, tr) => {
     if (i === 0) return; // header row
@@ -444,7 +444,9 @@ function parsePieceTable($: cheerio.CheerioAPI, table: Cheerio<AnyNode>): Scrape
       ICON_SOURCE_OVERRIDES[slug] ??
       resolveImageUrl(icon.attr("data-src") ?? icon.attr("src"), SOURCE.origin);
     if (!name || !iconSourceUrl || !description) return;
-    if (UNAVAILABLE_MARKERS.test(description)) return;
+    // Stockpiled event items can still be equipped after leaving the Bloodweb.
+    const usableStock = shippedItems?.has(slug) && /stockpiles may still be used in Trials/i.test(description);
+    if (UNAVAILABLE_MARKERS.test(description) && !usableStock) return;
 
     rows.push({
       name,
@@ -1002,6 +1004,37 @@ function loadLoadoutOverrides(): Record<string, LoadoutOverride> {
   return raw.entries ?? {};
 }
 
+// The index now links to individual powers instead of embedding every table.
+// Only read relative wiki page names through the existing MediaWiki API.
+async function expandAddonLinks($: cheerio.CheerioAPI) {
+  const owners: Record<string, string> = {};
+  const headings = $("h3").toArray();
+  for (const el of headings) {
+    const section = $(el).prevAll("h2").first().text();
+    const killer = section.startsWith("Killer Power Add-ons");
+    if (!killer && !section.startsWith("Survivor Item Add-ons")) continue;
+    const block = $(el).nextUntil("h2,h3");
+    const href = block.find('dl a[href^="/wiki/"]').first().attr("href");
+    if (!href || block.filter("table.wikitable").length) continue;
+    const title = cleanText($(el).text().replace(/\[edit\]$/, ""));
+    if (killer && !href.startsWith("/wiki/Add-ons/")) continue;
+    if (!killer && !["Med-Kits", "Flashlights", "Toolboxes", "Fog Vials"].includes(title)) continue;
+    const page = decodeURIComponent(href.slice(6).split("#")[0]);
+    const sub = cheerio.load(await fetchWikiPageHtml(page));
+    let tables = sub("table.wikitable").filter((_, table) =>
+      cleanText(sub(table).find("tr").first().text()) === "Icon Name Description",
+    );
+    if (!killer && tables.length > 1) {
+      tables = tables.filter((_, table) => sub(table).prevAll("h2,h3").first().text().startsWith("Add-ons"));
+    }
+    if (tables.length !== 1) throw new Error("Expected one add-on table on " + page);
+    const owner = title.match(/\(([^()]+)\)$/)?.[1];
+    if (killer && owner) owners[title] = owner;
+    $(el).after(sub.html(tables.first()));
+  }
+  return owners;
+}
+
 async function main() {
   const translations = loadTranslations();
   const overrides = loadLoadoutOverrides();
@@ -1049,10 +1082,11 @@ async function main() {
 
   // Parsed once, then identified by content — see ITEM_TABLE_SIGNATURES.
   const typedItemTables: { type: ItemType; pieces: ScrapedPiece[] }[] = [];
+  const shippedItems = new Set(previousItems.map((item) => item.slug));
   itemTables.each((_, t) => {
     const table = $items(t) as Cheerio<AnyNode>;
     const type = itemTypeForTable(tableItemNames($items, table));
-    if (type) typedItemTables.push({ type, pieces: parsePieceTable($items, table) });
+    if (type) typedItemTables.push({ type, pieces: parsePieceTable($items, table, shippedItems) });
   });
 
   // The guard the old index-based version was supposed to be. A table
@@ -1072,6 +1106,9 @@ async function main() {
 
   const items: (Item & DescriptionEntry)[] = [];
   for (const { type, pieces } of typedItemTables) {
+    // The generator requires an add-on pool for every rollable item type.
+    // Event firecrackers have no compatible add-ons.
+    if (type === "firecracker") continue;
     // Items belong to nobody, so there is no character release date to
     // gate them on — only the "brand new and documented against a patch
     // that hasn't shipped" rule applies.
@@ -1086,6 +1123,7 @@ async function main() {
   console.log(`Fetching ${ADDONS_PAGE} via MediaWiki API ...`);
   const addonsHtml = await fetchWikiPageHtml(ADDONS_PAGE);
   const $addons = cheerio.load(addonsHtml);
+  const linkedOwners = await expandAddonLinks($addons);
 
   interface AddonRow {
     role: "survivor" | "killer";
@@ -1115,7 +1153,8 @@ async function main() {
   }
 
   const killerAddonSections = findHeadingTables($addons, "Killer Power Add-ons");
-  const powerToCharacter = await resolvePowerToCharacter(killerAddonSections.map((s) => s.heading));
+  const legacy = killerAddonSections.map((s) => s.heading).filter((h) => !linkedOwners[h]);
+  const powerToCharacter = { ...(await resolvePowerToCharacter(legacy)), ...linkedOwners };
   const scrapedKillerRows: AddonRow[] = [];
   for (const { heading, table } of killerAddonSections) {
     const character = powerToCharacter[heading];
@@ -1313,9 +1352,6 @@ async function main() {
     .filter((c) => c !== GENERAL_CHARACTER)
     .sort();
   const killerPowerIcons = await scrapeKillerPowerIcons(killerCharacters, iconSources);
-  writeFileSync(KILLER_POWER_ICONS_JSON, JSON.stringify(killerPowerIcons, null, 2) + "\n");
-  console.log(`Wrote ${Object.keys(killerPowerIcons).length} killer Power icons`);
-
   // Counted before anything is written, so tripping the guard leaves the
   // previous data intact — the GitHub Action commits whatever it finds in
   // data/, and a half-replaced directory is worse than a skipped run.
@@ -1378,6 +1414,9 @@ async function main() {
   const bySlug = <T extends { slug: string }>(rows: readonly T[]): T[] =>
     [...rows].sort((a, b) => (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0));
   writeFileSync(LOADOUT_DESCRIPTIONS_JSON, JSON.stringify(loadoutDescriptions, null, 2) + "\n");
+  writeFileSync(KILLER_POWER_ICONS_JSON, JSON.stringify(killerPowerIcons, null, 2) + "\n");
+  console.log(`Wrote ${Object.keys(killerPowerIcons).length} killer Power icons`);
+
   writeFileSync(ITEMS_JSON, JSON.stringify(bySlug(itemSplit.rows), null, 2) + "\n");
   writeFileSync(ADDONS_JSON, JSON.stringify(bySlug(addonSplit.rows), null, 2) + "\n");
   writeFileSync(OFFERINGS_JSON, JSON.stringify(bySlug(offeringSplit.rows), null, 2) + "\n");

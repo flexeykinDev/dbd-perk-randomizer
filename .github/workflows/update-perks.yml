@@ -117,6 +117,7 @@ jobs:
           npm run sync:localization
           npm run sync:characters
           npm run sync:loadout-localization
+          npm run sync:loadout-addons
       - name: Refresh RU descriptions
         id: ru_descriptions
         continue-on-error: true
@@ -131,6 +132,14 @@ jobs:
         run: |
           npm run scrape:perks
           npm run scrape:loadout
+
+      - name: Validate and refresh both game locales
+        id: game
+        run: |
+          python3 scripts/sync-game.py
+          if git diff --quiet -- 'data/game-*.json'; then
+            echo "unchanged=true" >> "$GITHUB_OUTPUT"
+          fi
 
       # Both scrapes stamp the time they ran into meta.json, so a week where
       # the wiki did not move still leaves the tree "dirty" with nothing worth
@@ -259,6 +268,7 @@ jobs:
           branch: auto/update-perks
           delete-branch: true
           add-paths: |
+            data/game-*.json
             data/perks.json
             data/meta.json
             data/characters.json
@@ -291,6 +301,7 @@ jobs:
         if: >-
           steps.worth.outputs.any == 'true'
           && steps.cpr.outputs.pull-request-number != ''
+          && steps.game.outputs.unchanged == 'true'
           && steps.classify.outputs.safe == 'true'
           && steps.validate.outcome == 'success'
         env:

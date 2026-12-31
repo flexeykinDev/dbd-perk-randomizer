@@ -12,12 +12,11 @@
 // here, so in practice the fallback below is a frame or two on a cold
 // cache, not a spinner people watch.
 import { useSyncExternalStore } from "react";
-import type { LocalizedDescription } from "./types";
-
 export interface DescriptionEntry {
-  description: string;
-  descriptionRu?: LocalizedDescription;
-  descriptionRuRaw?: string;
+  ruCore?: string;
+  enCore?: string;
+  ru: string;
+  en: string;
 }
 
 type Lookup = Record<string, DescriptionEntry>;
@@ -42,8 +41,8 @@ async function fetchBundle(which: Which): Promise<void> {
   // what makes them their own.
   const mod =
     which === "perks"
-      ? await import("@/data/perk-descriptions.json")
-      : await import("@/data/loadout-descriptions.json");
+      ? await import("@/data/game-perks.json")
+      : await import("@/data/game-loadout.json");
   loaded[which] = (mod.default ?? mod) as unknown as Lookup;
   emit();
 }

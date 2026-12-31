@@ -1,0 +1,1954 @@
+{
+  "balanced-landing": {
+    "ru": "Ловкое Приземление",
+    "en": "Balanced Landing"
+  },
+  "better-than-new": {
+    "ru": "Как новенький",
+    "en": "Better Than New"
+  },
+  "boil-over": {
+    "ru": "Через Край",
+    "en": "Boil Over"
+  },
+  "boon-circle-of-healing": {
+    "ru": "Дар: Круг исцеления",
+    "en": "Boon: Circle of Healing"
+  },
+  "boon-dark-theory": {
+    "ru": "Дар: Теория мрака",
+    "en": "Boon: Dark Theory"
+  },
+  "boon-exponential": {
+    "ru": "Дар: Экспонента",
+    "en": "Boon: Exponential"
+  },
+  "boon-illumination": {
+    "ru": "Дар: Освещение",
+    "en": "Boon: Illumination"
+  },
+  "boon-shadow-step": {
+    "ru": "Дар: Уход в тень",
+    "en": "Boon: Shadow Step"
+  },
+  "boon-steadfast": {
+    "ru": "Дар: Непоколебимость",
+    "en": "Boon: Steadfast"
+  },
+  "botany-knowledge": {
+    "ru": "Познания в Ботанике",
+    "en": "Botany Knowledge"
+  },
+  "champion-of-light": {
+    "ru": "Воин Света",
+    "en": "Champion of Light"
+  },
+  "dance-with-me": {
+    "ru": "Потанцуй Со Мной",
+    "en": "Dance With Me"
+  },
+  "dark-sense": {
+    "ru": "Темное Чувство",
+    "en": "Dark Sense"
+  },
+  "dead-hard": {
+    "ru": "Крепкий Орешек",
+    "en": "Dead Hard"
+  },
+  "detective-s-hunch": {
+    "ru": "Детективное Чутье",
+    "en": "Detective's Hunch"
+  },
+  "invocation-treacherous-crows": {
+    "ru": "Чары «Предательские вороны»",
+    "en": "Invocation: Treacherous Crows"
+  },
+  "invocation-weaving-spiders": {
+    "ru": "Чары: Пауки-прядильщики",
+    "en": "Invocation: Weaving Spiders"
+  },
+  "iron-will": {
+    "ru": "Железная Воля",
+    "en": "Iron Will"
+  },
+  "kindred": {
+    "ru": "Кровные Узы",
+    "en": "Kindred"
+  },
+  "light-footed": {
+    "ru": "Легкоступ",
+    "en": "Light-footed"
+  },
+  "no-mither": {
+    "ru": "Без Сожаления",
+    "en": "No Mither"
+  },
+  "no-one-left-behind": {
+    "ru": "Никто Не Остался Позади",
+    "en": "No One Left Behind"
+  },
+  "one-two-three-four": {
+    "ru": "РАЗ, ДВА, ТРИ, ЧЕТЫРЕ!",
+    "en": "ONE-TWO-THREE-FOUR!"
+  },
+  "open-handed": {
+    "ru": "Игра в Открытую",
+    "en": "Open-Handed"
+  },
+  "plunderer-s-instinct": {
+    "ru": "Мародерское Чутье",
+    "en": "Plunderer's Instinct"
+  },
+  "quick-and-quiet": {
+    "ru": "Быстрый и Тихий",
+    "en": "Quick & Quiet"
+  },
+  "repressed-alliance": {
+    "ru": "Скрытый союз",
+    "en": "Repressed Alliance"
+  },
+  "slippery-meat": {
+    "ru": "Скользкое Мясо",
+    "en": "Slippery Meat"
+  },
+  "small-game": {
+    "ru": "Мелкая Дичь",
+    "en": "Small Game"
+  },
+  "spine-chill": {
+    "ru": "Мурашки по Спине",
+    "en": "Spine Chill"
+  },
+  "stake-out": {
+    "ru": "Выслеживание Подозреваемого",
+    "en": "Stake Out"
+  },
+  "teamwork-throw-down": {
+    "ru": "Командная работа: Скромная победа",
+    "en": "Teamwork: Throw Down"
+  },
+  "teamwork-toughen-up": {
+    "ru": "Командная работа: Собраться с силами",
+    "en": "Teamwork: Toughen Up"
+  },
+  "up-the-ante": {
+    "ru": "Повысить Ставки",
+    "en": "Up the Ante"
+  },
+  "urban-evasion": {
+    "ru": "Городской Бег",
+    "en": "Urban Evasion"
+  },
+  "we-ll-make-it": {
+    "ru": "Мы Справимся",
+    "en": "We'll make it"
+  },
+  "we-re-gonna-live-forever": {
+    "ru": "Мы Будем Жить Вечно",
+    "en": "We're Gonna Live Forever"
+  },
+  "windows-of-opportunity": {
+    "ru": "Уникальная Возможность",
+    "en": "Windows of Opportunity"
+  },
+  "barbecue-and-chilli": {
+    "ru": "Барбекю и Чили",
+    "en": "Barbecue & Chili"
+  },
+  "beast-of-prey": {
+    "ru": "Хищный Зверь",
+    "en": "Beast of Prey"
+  },
+  "bitter-murmur": {
+    "ru": "Тихий Шорох",
+    "en": "Bitter Murmur"
+  },
+  "blood-warden": {
+    "ru": "Кровавый Смотритель",
+    "en": "Blood Warden"
+  },
+  "brutal-strength": {
+    "ru": "Зверская Сила",
+    "en": "Brutal Strength"
+  },
+  "dead-man-s-switch": {
+    "ru": "Аварийная кнопка",
+    "en": "Dead Man’s Switch"
+  },
+  "deerstalker": {
+    "ru": "Охотник на Оленей",
+    "en": "Deerstalker"
+  },
+  "distressing": {
+    "ru": "Сеющий Страх",
+    "en": "Distressing"
+  },
+  "dragon-s-grip": {
+    "ru": "Драконья хватка",
+    "en": "Dragon’s Grip"
+  },
+  "fire-up": {
+    "ru": "Яркое Пламя",
+    "en": "Fire Up"
+  },
+  "hex-blood-favour": {
+    "ru": "Порча: Благоволение крови",
+    "en": "Hex: Blood Favor"
+  },
+  "hex-crowd-control": {
+    "ru": "Порча: Контроль толпы",
+    "en": "Hex: Crowd Control"
+  },
+  "hex-devour-hope": {
+    "ru": "Порча: Пожирание Надежды",
+    "en": "Hex: Devour Hope"
+  },
+  "hex-face-the-darkness": {
+    "ru": "Порча: Лик мрака",
+    "en": "Hex: Face the Darkness"
+  },
+  "hex-haunted-ground": {
+    "ru": "Порча: Проклятая Земля",
+    "en": "Hex: Haunted Ground"
+  },
+  "hex-hive-mind": {
+    "ru": "Порча: Разум улья",
+    "en": "Hex: Hive Mind"
+  },
+  "hex-huntress-lullaby": {
+    "ru": "Порча: Колыбельная Охотницы",
+    "en": "Hex: Huntress Lullaby"
+  },
+  "hex-no-one-escapes-death": {
+    "ru": "Порча: Никому не скрыться от Смерти",
+    "en": "Hex: No One Escapes Death"
+  },
+  "hex-nothing-but-misery": {
+    "ru": "Порча: Только отчаяние",
+    "en": "Hex: Nothing But Misery"
+  },
+  "hex-overture-of-doom": {
+    "ru": "Порча: Предвестие рока",
+    "en": "Hex: Overture of Doom"
+  },
+  "hex-pentimento": {
+    "ru": "Порча: Пентименто",
+    "en": "Hex: Pentimento"
+  },
+  "hex-retribution": {
+    "ru": "Порча: Кара",
+    "en": "Hex: Retribution"
+  },
+  "hex-ruin": {
+    "ru": "Порча: Погибель",
+    "en": "Hex: Ruin"
+  },
+  "hex-scared-to-death": {
+    "ru": "Порча: Смертельный испуг",
+    "en": "Hex: Scared to Death"
+  },
+  "hex-the-third-seal": {
+    "ru": "Порча: Третья Печать",
+    "en": "Hex: The Third Seal"
+  },
+  "hex-thrill-of-the-hunt": {
+    "ru": "Порча: Охотничий Азарт",
+    "en": "Hex: Thrill of the Hunt"
+  },
+  "hex-under-your-thumb": {
+    "ru": "Порча: В твоей власти",
+    "en": "Hex: Under Your Thumb"
+  },
+  "hex-undying": {
+    "ru": "Порча: Не-смерть",
+    "en": "Hex: Undying"
+  },
+  "hex-wretched-fate": {
+    "ru": "Порча: Горькая участь",
+    "en": "Hex: Wretched Fate"
+  },
+  "iron-grasp": {
+    "ru": "Мертвая Хватка",
+    "en": "Iron Grasp"
+  },
+  "lightborn": {
+    "ru": "Детище Света",
+    "en": "Lightborn"
+  },
+  "make-your-choice": {
+    "ru": "Выбор За Тобой",
+    "en": "Make your Choice"
+  },
+  "monitor-and-abuse": {
+    "ru": "Слежка и Наказание",
+    "en": "Monitor & Abuse"
+  },
+  "overwhelming-presence": {
+    "ru": "Невыносимое Присутствие",
+    "en": "Overwhelming Presence"
+  },
+  "pop-goes-the-weasel": {
+    "ru": "Чертик Из Табакерки",
+    "en": "Pop Goes the Weasel"
+  },
+  "remember-me": {
+    "ru": "Помни Меня",
+    "en": "Remember Me"
+  },
+  "scourge-hook-floods-of-rage": {
+    "ru": "Секущий крюк «Пучина ярости»",
+    "en": "Scourge Hook: Floods of Rage"
+  },
+  "scourge-hook-hangman-s-trick": {
+    "ru": "Секущий крюк: Секрет Палача",
+    "en": "Scourge Hook: Hangman's Trick"
+  },
+  "scourge-hook-monstrous-shrine": {
+    "ru": "Секущий крюк: Чудовищный храм",
+    "en": "Scourge Hook: Monstrous Shrine"
+  },
+  "scourge-hook-pain-resonance": {
+    "ru": "Секущий крюк: Резонанс боли",
+    "en": "Scourge Hook: Pain Resonance"
+  },
+  "shadowborn": {
+    "ru": "Детище Тьмы",
+    "en": "Shadowborn"
+  },
+  "sloppy-butcher": {
+    "ru": "Небрежный Мясник",
+    "en": "Sloppy Butcher"
+  },
+  "spirit-fury": {
+    "ru": "Ярость Духа",
+    "en": "Spirit Fury"
+  },
+  "thwack": {
+    "ru": "БАЦ!",
+    "en": "THWACK!"
+  },
+  "territorial-imperative": {
+    "ru": "Территориальный Императив",
+    "en": "Territorial Imperative"
+  },
+  "turn-back-the-clock": {
+    "ru": "Перевести часы назад",
+    "en": "Turn Back The Clock"
+  },
+  "unnerving-presence": {
+    "ru": "Пугающее Присутствие",
+    "en": "Unnerving Presence"
+  },
+  "addon:abdominal-dressing": {
+    "ru": "Брюшные Повязки",
+    "en": "Abdominal Dressing"
+  },
+  "addon:adi-valente-issue-1": {
+    "ru": "«Ади Валенте» №1",
+    "en": "Adi Valente #1"
+  },
+  "addon:alchemist-s-ring": {
+    "ru": "Кольцо алхимика",
+    "en": "Alchemist’s Ring"
+  },
+  "addon:all-seeing-blood": {
+    "ru": "«Всевидящий» - Кровь",
+    "en": "\"All Seeing\" - Blood"
+  },
+  "addon:all-seeing-spirit": {
+    "ru": "«Всевидящий» - Дух",
+    "en": "\"All Seeing\" - Spirit"
+  },
+  "addon:alucard-s-shield": {
+    "ru": "Щит Алукарда",
+    "en": "Alucard’s Shield"
+  },
+  "addon:amanita-toxin": {
+    "ru": "Яд Мухомора",
+    "en": "Amanita Toxin"
+  },
+  "addon:amon-s-necktie": {
+    "ru": "Галстук Амона",
+    "en": "Amon’s Necktie"
+  },
+  "addon:anteiku-apron": {
+    "ru": "Фартук «Антэйку»",
+    "en": "Anteiku Apron"
+  },
+  "addon:anxious-gasp": {
+    "ru": "Тревожный Вздох",
+    "en": "Anxious Gasp"
+  },
+  "addon:aogiri-tree-robe": {
+    "ru": "Одежда «Дерево Аогири»",
+    "en": "Aogiri Tree Robe"
+  },
+  "addon:ash-s-innards": {
+    "ru": "Внутренности Эша",
+    "en": "Ash’s Innards"
+  },
+  "addon:ataxic-respiration": {
+    "ru": "Атактическое Дыхание",
+    "en": "Ataxic Respiration"
+  },
+  "addon:award-winning-chilli": {
+    "ru": "Чили-Победитель Состязания",
+    "en": "Award-Winning Chili"
+  },
+  "addon:bad-man-keepsake": {
+    "ru": "Памятный Сувенир Плохиша",
+    "en": "Bad Man Keepsake"
+  },
+  "addon:bad-man-s-last-breath": {
+    "ru": "Последний Вздох «Плохиша»",
+    "en": "\"Bad Man's\" Last Breath"
+  },
+  "addon:bag-of-gears": {
+    "ru": "Мешок с Шестеренками",
+    "en": "Bag of Gears"
+  },
+  "addon:bandaged-haft": {
+    "ru": "Обмотанная Рукоять",
+    "en": "Bandaged Haft"
+  },
+  "addon:battle-axe-head": {
+    "ru": "Лезвие боевого топора",
+    "en": "Battleaxe Head"
+  },
+  "addon:bayshore-s-cigar": {
+    "ru": "Сигара Бейшора",
+    "en": "Bayshore’s Cigar"
+  },
+  "addon:bayshore-s-gold-tooth": {
+    "ru": "Золотой зуб Бейшора",
+    "en": "Bayshore’s Gold Tooth"
+  },
+  "addon:begrimed-head": {
+    "ru": "Испачканный Топор",
+    "en": "Begrimed Head"
+  },
+  "addon:bent-nail": {
+    "ru": "Погнутый гвоздь",
+    "en": "Bent Nail"
+  },
+  "addon:black-box": {
+    "ru": "Черная Коробка",
+    "en": "Black Box"
+  },
+  "addon:blacksmith-s-hammer": {
+    "ru": "Кузнечный молот",
+    "en": "Blacksmith’s Hammer"
+  },
+  "addon:blind-warrior-mud": {
+    "ru": "«Слепой воин» - Грязь",
+    "en": "\"Blind Warrior\" - Mud"
+  },
+  "addon:blind-warrior-white": {
+    "ru": "«Слепой воин» - Белая Краска",
+    "en": "\"Blind Warrior\" - White"
+  },
+  "addon:blink-mud": {
+    "ru": "«Скачок» - Грязь",
+    "en": "\"Blink\" - Mud"
+  },
+  "addon:blink-white": {
+    "ru": "«Скачок» - Белая Краска",
+    "en": "\"Blink\" - White"
+  },
+  "addon:blond-hair": {
+    "ru": "Светлый волос",
+    "en": "Blonde Hair"
+  },
+  "addon:blood-amber": {
+    "ru": "Кровавый Янтарь",
+    "en": "Blood Amber"
+  },
+  "addon:bloodied-mud": {
+    "ru": "Кровавая Грязь",
+    "en": "Bloodied Mud"
+  },
+  "addon:bloodied-water": {
+    "ru": "Кровавая Вода",
+    "en": "Bloodied Water"
+  },
+  "addon:bloody-coil": {
+    "ru": "Кровавая Пружина",
+    "en": "Bloody Coil"
+  },
+  "addon:blue-dress": {
+    "ru": "Голубое Платье",
+    "en": "Blue Dress"
+  },
+  "addon:bog-water": {
+    "ru": "Болотная Вода",
+    "en": "Bog Water"
+  },
+  "addon:bone-clapper": {
+    "ru": "Костяной Язычок Колокола",
+    "en": "Bone Clapper"
+  },
+  "addon:bonnie-s-guitar-strings": {
+    "ru": "Гитарные струны Бонни",
+    "en": "Bonnie’s Guitar Strings"
+  },
+  "addon:bottle-of-chloroform": {
+    "ru": "Бутылка Хлороформа",
+    "en": "Bottle of Chloroform"
+  },
+  "addon:boyfriend-s-memo": {
+    "ru": "Записка от Парня",
+    "en": "Boyfriend's Memo"
+  },
+  "addon:brand-new-part": {
+    "ru": "Новая Деталь",
+    "en": "Brand New Part"
+  },
+  "addon:brett-s-cap": {
+    "ru": "Кепка Бретта",
+    "en": "Brett’s Cap"
+  },
+  "addon:brian-s-intestine": {
+    "ru": "Кишки Брайана",
+    "en": "Brian’s Intestine"
+  },
+  "addon:broken-chain": {
+    "ru": "Разорванная цепь",
+    "en": "Broken Chain"
+  },
+  "addon:burning-man-painting": {
+    "ru": "Рисунок «Горящий человек»",
+    "en": "Burning Man Painting"
+  },
+  "addon:call-to-arms": {
+    "ru": "Призыв к оружию",
+    "en": "Call To Arms"
+  },
+  "addon:calm-carter-s-notes": {
+    "ru": "«Спокойствие» - Заметки Картера",
+    "en": "\"Calm\" - Carter's Notes"
+  },
+  "addon:calm-class-i": {
+    "ru": "«Спокойствие» - Класс I",
+    "en": "\"Calm\" - Class I"
+  },
+  "addon:calm-class-ii": {
+    "ru": "«Спокойствие» - Класс II",
+    "en": "\"Calm\" - Class II"
+  },
+  "addon:campbell-s-last-breath": {
+    "ru": "Последний Вздох Кемпбелла",
+    "en": "Campbell's Last Breath"
+  },
+  "addon:carburettor-tuning-guide": {
+    "ru": "Руководство по Настройке Карбюратора",
+    "en": "Carburetor Tuning Guide"
+  },
+  "addon:cat-block": {
+    "ru": "Кубик с Кошкой",
+    "en": "Cat Block"
+  },
+  "addon:cat-s-eye": {
+    "ru": "Кошачий глаз",
+    "en": "Cat’s Eye"
+  },
+  "addon:catatonic-boy-s-treasure": {
+    "ru": "Сокровище Мальчика-кататоника",
+    "en": "Catatonic Boy's Treasure"
+  },
+  "addon:cerberus-talon": {
+    "ru": "Коготь Цербера",
+    "en": "Cerberus Talon"
+  },
+  "addon:chainsaw-file": {
+    "ru": "Напильник для Бензопилы",
+    "en": "Chainsaw File"
+  },
+  "addon:chatterer-s-tooth": {
+    "ru": "Зуб Щелкунчика",
+    "en": "Chatterer’s Tooth"
+  },
+  "addon:cheap-gin-bottle": {
+    "ru": "Бутылка Дешевого Джина",
+    "en": "Cheap Gin Bottle"
+  },
+  "addon:chica-s-bib": {
+    "ru": "Слюнявчик Чики",
+    "en": "Chica’s Bib"
+  },
+  "addon:chilli": {
+    "ru": "Чили",
+    "en": "Chili"
+  },
+  "addon:cigar-box": {
+    "ru": "Коробка из-под Сигар",
+    "en": "Cigar Box"
+  },
+  "addon:cinderella-music-box": {
+    "ru": "Музыкальная шкатулка с Золушкой",
+    "en": "Cinderella Music Box"
+  },
+  "addon:class-photo": {
+    "ru": "Групповое Фото",
+    "en": "Class Photo"
+  },
+  "addon:clean-rag": {
+    "ru": "Чистая Тряпка",
+    "en": "Clean Rag"
+  },
+  "addon:clock-tower-gear": {
+    "ru": "Снаряжение «Часовая башня»",
+    "en": "Clock Tower Gear"
+  },
+  "addon:coarse-stone": {
+    "ru": "Грубый Оселок",
+    "en": "Coarse Stone"
+  },
+  "addon:combat-straps": {
+    "ru": "Боевые Ремни",
+    "en": "Combat Straps"
+  },
+  "addon:coxcombed-clapper": {
+    "ru": "Обмотанный Язычок",
+    "en": "Coxcombed Clapper"
+  },
+  "addon:cracked-turtle-egg": {
+    "ru": "Разбитое Яйцо Черепахи",
+    "en": "Cracked Turtle Egg"
+  },
+  "addon:crate-of-gears": {
+    "ru": "Ящик с Шестеренками",
+    "en": "Crate of Gears"
+  },
+  "addon:crimson-ceremony-book": {
+    "ru": "Книга «Багровая церемония»",
+    "en": "Crimson Ceremony Book"
+  },
+  "addon:cut-thru-u-single": {
+    "ru": "Сингл «Сквозь тебя»",
+    "en": "Cut Thru U Single"
+  },
+  "addon:cutting-wire": {
+    "ru": "Режущая Проволока",
+    "en": "Cutting Wire"
+  },
+  "addon:cypress-necklet": {
+    "ru": "Кипарисовое Ожерелье",
+    "en": "Cypress Necklet"
+  },
+  "addon:dark-cincture": {
+    "ru": "Темный Веревочный Пояс",
+    "en": "Dark Cincture"
+  },
+  "addon:dead-fly-mud": {
+    "ru": "Грязь с Мертвой Мухой",
+    "en": "Dead Fly Mud"
+  },
+  "addon:dead-rabbit": {
+    "ru": "Мертвый Кролик",
+    "en": "Dead Rabbit"
+  },
+  "addon:death-throes-compilation": {
+    "ru": "Сборник «Предсмертные муки»",
+    "en": "Death Throes Compilation"
+  },
+  "addon:deerskin-gloves": {
+    "ru": "Перчатки из Оленевой Кожи",
+    "en": "Deerskin Gloves"
+  },
+  "addon:depth-gauge-rake": {
+    "ru": "Ограничитель для Заточки Цепи",
+    "en": "Depth Gauge Rake"
+  },
+  "addon:discipline-carter-s-notes": {
+    "ru": "«Дисциплина» - Заметки Картера",
+    "en": "\"Discipline\" - Carter's Notes"
+  },
+  "addon:discipline-class-ii": {
+    "ru": "«Дисциплина» - Класс II",
+    "en": "\"Discipline\" - Class II"
+  },
+  "addon:discipline-class-iii": {
+    "ru": "«Дисциплина» - Класс III",
+    "en": "\"Discipline\" - Class III"
+  },
+  "addon:disfigured-ear": {
+    "ru": "Обезображенное Ухо",
+    "en": "Disfigured Ear"
+  },
+  "addon:dragonfly-wings": {
+    "ru": "Крылья Стрекозы",
+    "en": "Dragonfly Wings"
+  },
+  "addon:dried-cherry-blossom": {
+    "ru": "Высушенный Цветок Вишни",
+    "en": "Dried Cherry Blossom"
+  },
+  "addon:dried-cicada": {
+    "ru": "Сушеная Цикада",
+    "en": "Dried Cicada"
+  },
+  "addon:dull-bracelet": {
+    "ru": "Потертый Браслет",
+    "en": "Dull Bracelet"
+  },
+  "addon:edge-of-revival-album": {
+    "ru": "Альбом «Край возрождения»",
+    "en": "Edge of Revival Album"
+  },
+  "addon:eleven-s-soda": {
+    "ru": "Банка Одиннадцатой",
+    "en": "Eleven's Soda"
+  },
+  "addon:emetic-potion": {
+    "ru": "Рвотное",
+    "en": "Emetic potion"
+  },
+  "addon:engineer-s-fang": {
+    "ru": "Клык Инженера",
+    "en": "Engineer’s Fang"
+  },
+  "addon:ether-15-vol": {
+    "ru": "15-процентный Эфир",
+    "en": "Ether 15 vol%"
+  },
+  "addon:face-mask": {
+    "ru": "Лицевая Маска",
+    "en": "Face Mask"
+  },
+  "addon:fastening-tools": {
+    "ru": "Крепежные Инструменты",
+    "en": "Fastening Tools"
+  },
+  "addon:fingerless-parade-gloves": {
+    "ru": "Клоунские Перчатки Без Пальцев",
+    "en": "Fingerless Parade Gloves"
+  },
+  "addon:flask-of-bleach": {
+    "ru": "Мензурка с Отбеливателем",
+    "en": "Flask of Bleach"
+  },
+  "addon:flower-babushka": {
+    "ru": "Бабушкин Платок",
+    "en": "Flower Babushka"
+  },
+  "addon:focus-lens": {
+    "ru": "Фокусирующая Линза",
+    "en": "Focus Lens"
+  },
+  "addon:follower-s-cowl": {
+    "ru": "Капюшон адепта",
+    "en": "Follower’s Cowl"
+  },
+  "addon:foreign-plant-fibres": {
+    "ru": "Волокна неизвестных растений",
+    "en": "Foreign Plant Fibers"
+  },
+  "addon:foxy-s-hook": {
+    "ru": "Крюк Фокси",
+    "en": "Foxy’s Hook"
+  },
+  "addon:fragile-wheeze": {
+    "ru": "Тихий Хрип",
+    "en": "Fragile Wheeze"
+  },
+  "addon:fragrant-tuft-of-hair": {
+    "ru": "Ароматный Клок Волос",
+    "en": "Fragrant Tuft of Hair"
+  },
+  "addon:frank-s-heart": {
+    "ru": "Сердце Фрэнка",
+    "en": "Frank’s Heart"
+  },
+  "addon:freddy-s-hat": {
+    "ru": "Шляпа Фредди",
+    "en": "Freddy’s Hat"
+  },
+  "addon:garden-rake": {
+    "ru": "Садовые Грабли",
+    "en": "Garden Rake"
+  },
+  "addon:garish-make-up-kit": {
+    "ru": "Набор Яркого Грима",
+    "en": "Garish Makeup Kit"
+  },
+  "addon:gel-dressings": {
+    "ru": "Гелевые Повязки",
+    "en": "Gel Dressings"
+  },
+  "addon:ghost-face-caught-on-tape": {
+    "ru": "«Гоуст Фейс пойман на камеру»",
+    "en": "“Ghost Face Caught on Tape”"
+  },
+  "addon:gifted-bamboo-comb": {
+    "ru": "Подаренная Бамбуковая Расческа",
+    "en": "Gifted Bamboo Comb"
+  },
+  "addon:glass-fragment": {
+    "ru": "Осколок Стекла",
+    "en": "Glass Fragment"
+  },
+  "addon:glowing-concoction": {
+    "ru": "Светящаяся Смесь",
+    "en": "Glowing Concoction"
+  },
+  "addon:gold-creek-whiskey": {
+    "ru": "Виски «Голд Крик»",
+    "en": "Gold Creek Whiskey"
+  },
+  "addon:good-guy-box": {
+    "ru": "Коробка «Хороший парень»",
+    "en": "Good Guy Box"
+  },
+  "addon:grandma-s-heart": {
+    "ru": "Бабушкино Сердце",
+    "en": "Grandma's Heart"
+  },
+  "addon:green-dress": {
+    "ru": "Зеленое Платье",
+    "en": "Green Dress"
+  },
+  "addon:grip-wrench": {
+    "ru": "Разводной Ключ",
+    "en": "Grip Wrench"
+  },
+  "addon:grisly-chains": {
+    "ru": "Ужасная цепь",
+    "en": "Grisly Chain"
+  },
+  "addon:haddie-s-calendar": {
+    "ru": "Календарь Хэдди",
+    "en": "Haddie’s Calendar"
+  },
+  "addon:haematite-seal": {
+    "ru": "Гематитовая пломба",
+    "en": "Hematite Seal"
+  },
+  "addon:hair-bow": {
+    "ru": "Бант для Волос",
+    "en": "Hair Bow"
+  },
+  "addon:hair-brush": {
+    "ru": "Расческа для Волос",
+    "en": "Hair Brush"
+  },
+  "addon:half-eggshell": {
+    "ru": "Половина Яичной Скорлупы",
+    "en": "Half Eggshell"
+  },
+  "addon:headline-cut-outs": {
+    "ru": "Вырезки из газет",
+    "en": "Headline Cutouts"
+  },
+  "addon:heavy-duty-battery": {
+    "ru": "Сверхмощная Батарейка",
+    "en": "Heavy Duty Battery"
+  },
+  "addon:heavy-panting": {
+    "ru": "Тяжелая Одышка",
+    "en": "Heavy Panting"
+  },
+  "addon:hellshire-iron": {
+    "ru": "Хелширское клеймо",
+    "en": "Hellshire Iron"
+  },
+  "addon:hide-s-headphones": {
+    "ru": "Наушники Хидэ",
+    "en": "Hide’s Headphones"
+  },
+  "addon:high-current-upgrade": {
+    "ru": "Высокоамперный усилитель",
+    "en": "High Current Upgrade"
+  },
+  "addon:high-end-sapphire-lens": {
+    "ru": "Высококлассные Сапфировые Линзы",
+    "en": "High-end Sapphire lens"
+  },
+  "addon:high-stimulus-electrode": {
+    "ru": "Электрод Для Мощного Импульса",
+    "en": "High Stimulus Electrode"
+  },
+  "addon:hinami-s-umbrella": {
+    "ru": "Зонтик Хинами",
+    "en": "Hinami’s Umbrella"
+  },
+  "addon:homemade-muffler": {
+    "ru": "Самодельный Глушитель",
+    "en": "Homemade Muffler"
+  },
+  "addon:honey-locust-thorn": {
+    "ru": "Колючки гледичии",
+    "en": "Honey Locust Thorns"
+  },
+  "addon:honing-stone": {
+    "ru": "Точильный Камень",
+    "en": "Honing Stone"
+  },
+  "addon:hypnotist-s-watch": {
+    "ru": "Часы гипнотизера",
+    "en": "Hypnotist’s Watch"
+  },
+  "addon:infantry-belt": {
+    "ru": "Разгрузочный Пояс",
+    "en": "Infantry Belt"
+  },
+  "addon:intense-halogen": {
+    "ru": "Интенсивный Галоген",
+    "en": "Intense Halogen"
+  },
+  "addon:iridescent-book-of-vile-darkness": {
+    "ru": "Радужная Книга гнусной тьмы",
+    "en": "Iridescent Book of Vile Darkness"
+  },
+  "addon:iridescent-head": {
+    "ru": "Радужный Топор",
+    "en": "Iridescent Head"
+  },
+  "addon:iridescent-king": {
+    "ru": "Радужный Король",
+    "en": "Iridescent King"
+  },
+  "addon:iridescent-remnant": {
+    "ru": "Радужная «Оболочка»",
+    "en": "Iridescent Remnant"
+  },
+  "addon:iridescent-stone": {
+    "ru": "Радужный Камень",
+    "en": "Iridescent Stone"
+  },
+  "addon:iridescent-uroboros-vial": {
+    "ru": "Радужная склянка «Уробороса»",
+    "en": "Iridescent Uroboros Vial"
+  },
+  "addon:ironworker-s-tongs": {
+    "ru": "Кузнечные щипцы",
+    "en": "Ironworker’s Tongs"
+  },
+  "addon:j-myers-memorial": {
+    "ru": "В Память о Дж. Майерс",
+    "en": "J.Myers Memorial"
+  },
+  "addon:jewellery": {
+    "ru": "Бижутерия",
+    "en": "Jewelry"
+  },
+  "addon:jewellery-box": {
+    "ru": "Коробка с Бижутерией",
+    "en": "Jewelry Box"
+  },
+  "addon:ji-woon-s-autograph": {
+    "ru": "Автограф Чиуна",
+    "en": "Ji-woon's Autograph"
+  },
+  "addon:jigsaw-s-annotated-plan": {
+    "ru": "Подробный План Пилы",
+    "en": "Jigsaw's Annotated Plan"
+  },
+  "addon:jill-s-sandwich": {
+    "ru": "Сэндвич Джилл",
+    "en": "Jill’s Sandwich"
+  },
+  "addon:juniper-bonsai": {
+    "ru": "Можжевеловый Бонсай",
+    "en": "Juniper Bonsai"
+  },
+  "addon:kaiun-talisman": {
+    "ru": "Талисман Каиун",
+    "en": "Kaiun Talisman"
+  },
+  "addon:kanai-anzen-talisman": {
+    "ru": "Талисман канай андзэн",
+    "en": "Kanai-anzen Talisman"
+  },
+  "addon:kane-s-helmet": {
+    "ru": "Шлем Кейна",
+    "en": "Kane’s Helmet"
+  },
+  "addon:kaneki-s-wallet": {
+    "ru": "Бумажник Канэки",
+    "en": "Kaneki’s Wallet"
+  },
+  "addon:katana-tsuba": {
+    "ru": "Цуба Катаны",
+    "en": "Katana Tsuba"
+  },
+  "addon:kerosene-can": {
+    "ru": "Канистра Керосина",
+    "en": "Kerosene Can"
+  },
+  "addon:kid-s-ball-glove": {
+    "ru": "Детская бейсбольная перчатка",
+    "en": "Kid’s Ball Glove"
+  },
+  "addon:kid-s-drawing": {
+    "ru": "Детский Рисунок",
+    "en": "Kid's Drawing"
+  },
+  "addon:knife-scratches": {
+    "ru": "Метки Ножом",
+    "en": "Knife Scratches"
+  },
+  "addon:knight-s-contract": {
+    "ru": "Рыцарский договор",
+    "en": "Knight’s Contract"
+  },
+  "addon:lambert-s-star-map": {
+    "ru": "Звездная карта Ламберт",
+    "en": "Lambert’s Star Map"
+  },
+  "addon:lapis-lazuli": {
+    "ru": "Ляпис-лазурь",
+    "en": "Lapis Lazuli"
+  },
+  "addon:larry-s-blood": {
+    "ru": "Кровь Ларри",
+    "en": "Larry’s Blood"
+  },
+  "addon:larry-s-remains": {
+    "ru": "Останки Ларри",
+    "en": "Larry’s Remains"
+  },
+  "addon:lead-ring": {
+    "ru": "Свинцовое кольцо",
+    "en": "Lead Ring"
+  },
+  "addon:leather-grip": {
+    "ru": "Кожаная Рукоять",
+    "en": "Leather Grip"
+  },
+  "addon:leather-loop": {
+    "ru": "Кожаная Петля",
+    "en": "Leather Loop"
+  },
+  "addon:leopard-print-fabric": {
+    "ru": "Леопардовая ткань",
+    "en": "Leopard-Print Fabric"
+  },
+  "addon:light-chassis": {
+    "ru": "Облегченное Шасси",
+    "en": "Light Chassis"
+  },
+  "addon:lock-of-hair": {
+    "ru": "Прядь Волос",
+    "en": "Lock of Hair"
+  },
+  "addon:long-guide-bar": {
+    "ru": "Длинное Реле для Бензопилы",
+    "en": "Long Guide Bar"
+  },
+  "addon:long-life-battery": {
+    "ru": "Аккумулятор с Мощным Зарядом",
+    "en": "Long Life Battery"
+  },
+  "addon:lopro-chains": {
+    "ru": "Облегченные цепи",
+    "en": "Lo Pro Chains"
+  },
+  "addon:lorenza-s-remains": {
+    "ru": "Останки Лоренцы",
+    "en": "Lorenza's Remains"
+  },
+  "addon:lost-memories-book": {
+    "ru": "Книга «Потерянные воспоминания»",
+    "en": "Lost Memories Book"
+  },
+  "addon:low-amp-filament": {
+    "ru": "Тонкая Нить Накаливания",
+    "en": "Low Amp Filament"
+  },
+  "addon:madeleine-s-glove": {
+    "ru": "Перчатка Мадлен",
+    "en": "Madeleine’s Glove"
+  },
+  "addon:madeleine-s-scarf": {
+    "ru": "Шарф Мадлен",
+    "en": "Madeleine’s Scarf"
+  },
+  "addon:mado-s-glove": {
+    "ru": "Перчатка Мадо",
+    "en": "Mado’s Glove"
+  },
+  "addon:magnetised-manacles": {
+    "ru": "Магнитные кандалы",
+    "en": "Magnetized Manacles"
+  },
+  "addon:malthinker-s-skull": {
+    "ru": "Череп плоходумца",
+    "en": "Malthinker’s Skull"
+  },
+  "addon:manna-grass-braid": {
+    "ru": "Венок из Манника",
+    "en": "Manna Grass Braid"
+  },
+  "addon:maple-knight": {
+    "ru": "Кленовый Конь",
+    "en": "Maple Knight"
+  },
+  "addon:marvin-s-blood": {
+    "ru": "Кровь Марвина",
+    "en": "Marvin’s Blood"
+  },
+  "addon:medical-scissors": {
+    "ru": "Медицинские Ножницы",
+    "en": "Medical Scissors"
+  },
+  "addon:medusa-s-hair": {
+    "ru": "Волосы Медузы",
+    "en": "Medusa’s Hair"
+  },
+  "addon:memorial-flower": {
+    "ru": "Мемориальный Цветок",
+    "en": "Memorial Flower"
+  },
+  "addon:metal-spoon": {
+    "ru": "Металлическая Ложка",
+    "en": "Metal Spoon"
+  },
+  "addon:mews-guts": {
+    "ru": "Кишки Мяуса",
+    "en": "Mew's Guts"
+  },
+  "addon:mikhail-s-eye": {
+    "ru": "Глаз Михаила",
+    "en": "Mikhail’s Eye"
+  },
+  "addon:mint-rag": {
+    "ru": "Зеленая Тряпка",
+    "en": "Mint Rag"
+  },
+  "addon:mirror-shard": {
+    "ru": "Осколок Зеркала",
+    "en": "Mirror Shard"
+  },
+  "addon:misty-day-remains-of-judgement": {
+    "ru": "Туманный день, останки правосудия",
+    "en": "Misty Day, Remains of Judgment"
+  },
+  "addon:mother-daughter-ring": {
+    "ru": "Кольцо от Мамы",
+    "en": "Mother-Daughter Ring"
+  },
+  "addon:mouldy-electrode": {
+    "ru": "Заплесневелый Электрод",
+    "en": "Moldy Electrode"
+  },
+  "addon:moulted-skin": {
+    "ru": "Растекшаяся шкурка",
+    "en": "Molted Skin"
+  },
+  "addon:muddy-sports-day-cap": {
+    "ru": "Грязная Бейсболка",
+    "en": "Muddy Sports Day Cap"
+  },
+  "addon:ne-parasite": {
+    "ru": "Паразит Ne-α (Ne-Альфа)",
+    "en": "NE-α Parasite"
+  },
+  "addon:needle-and-thread": {
+    "ru": "Иголка и Нитка",
+    "en": "Needle & Thread"
+  },
+  "addon:notebook-of-theories": {
+    "ru": "Блокнот с предположениями",
+    "en": "Notebook of Theories"
+  },
+  "addon:oak-haft": {
+    "ru": "Дубовое Топорище",
+    "en": "Oak Haft"
+  },
+  "addon:odd-bulb": {
+    "ru": "Странная Лампочка",
+    "en": "Odd Bulb"
+  },
+  "addon:oily-coil": {
+    "ru": "Маслянистая Пружина",
+    "en": "Oily Coil"
+  },
+  "addon:olsen-s-journal": {
+    "ru": "Дневник Олсена",
+    "en": "Olsen’s Journal"
+  },
+  "addon:olsen-s-wallet": {
+    "ru": "Кошелек Олсена",
+    "en": "Olsen’s Wallet"
+  },
+  "addon:on-target-single": {
+    "ru": "Сингл «Вижу цель»",
+    "en": "On Target Single"
+  },
+  "addon:order-carter-s-notes": {
+    "ru": "«Порядок» - Заметки Картера",
+    "en": "\"Order\" - Carter's Notes"
+  },
+  "addon:order-class-i": {
+    "ru": "«Порядок» - Класс I",
+    "en": "\"Order\" - Class I"
+  },
+  "addon:order-class-ii": {
+    "ru": "«Порядок» - Класс II",
+    "en": "\"Order\" - Class II"
+  },
+  "addon:origami-crane": {
+    "ru": "Журавль Оригами",
+    "en": "Origami Crane"
+  },
+  "addon:outdoor-rope": {
+    "ru": "Крепкая Веревка",
+    "en": "Outdoor Rope"
+  },
+  "addon:padded-jaws": {
+    "ru": "Мягкие Челюсти",
+    "en": "Padded Jaws"
+  },
+  "addon:paint-thinner": {
+    "ru": "Растворитель для Краски",
+    "en": "Paint Thinner"
+  },
+  "addon:parker-s-headband": {
+    "ru": "Повязка Паркера",
+    "en": "Parker’s Headband"
+  },
+  "addon:philly": {
+    "ru": "«Филадельфия»",
+    "en": "“Philly”"
+  },
+  "addon:pill-bottle": {
+    "ru": "Пузырек для Лекарства",
+    "en": "Pill Bottle"
+  },
+  "addon:plague-bile": {
+    "ru": "Желчь Чумы",
+    "en": "Plague Bile"
+  },
+  "addon:plaid-flannel": {
+    "ru": "Клетчатая Фланель",
+    "en": "Plaid Flannel"
+  },
+  "addon:pocket-watch": {
+    "ru": "Карманные Часы",
+    "en": "Pocket Watch"
+  },
+  "addon:pocket-watch-dark-lord": {
+    "ru": "Карманные Часы",
+    "en": "Pocket Watch"
+  },
+  "addon:polished-electrode": {
+    "ru": "Отполированный Электрод",
+    "en": "Polished Electrode"
+  },
+  "addon:powdered-eggshell": {
+    "ru": "Измельченная Яичная Скорлупа",
+    "en": "Powdered Eggshell"
+  },
+  "addon:prayer-kneeler": {
+    "ru": "Скамейка для молитвы",
+    "en": "Prayer Kneeler"
+  },
+  "addon:primer-bulb": {
+    "ru": "Сжимной Насос",
+    "en": "Primer Bulb"
+  },
+  "addon:protective-gloves": {
+    "ru": "Защитные Перчатки",
+    "en": "Protective Gloves"
+  },
+  "addon:prototype-claws": {
+    "ru": "Прототип Перчатки с Лезвиями",
+    "en": "Prototype Claws"
+  },
+  "addon:pussy-willow-catkins": {
+    "ru": "Сережки из Ивы",
+    "en": "Pussy Willow Catkins"
+  },
+  "addon:queen-s-sceptre": {
+    "ru": "Скипетр королевы",
+    "en": "Queen's Scepter"
+  },
+  "addon:randomised-strobes": {
+    "ru": "Случайные импульсы",
+    "en": "Randomized Strobes"
+  },
+  "addon:razor-wires": {
+    "ru": "Колючая Проволока",
+    "en": "Razor Wires"
+  },
+  "addon:red-paint-brush": {
+    "ru": "Красная Кисть",
+    "en": "Red Paint Brush"
+  },
+  "addon:redhead-s-pinkie-finger": {
+    "ru": "Мизинец Рыжей Девушки",
+    "en": "Redhead's Pinky Finger"
+  },
+  "addon:reflective-fragment": {
+    "ru": "Светоотражающий Осколок",
+    "en": "Reflective Fragment"
+  },
+  "addon:renjiro-s-bloody-glove": {
+    "ru": "Окровавленная перчатка Рендзиро",
+    "en": "Renjiro’s Bloody Glove"
+  },
+  "addon:restraint-carter-s-notes": {
+    "ru": "«Усмирение» - Заметки Картера",
+    "en": "\"Restraint\" - Carter's Notes"
+  },
+  "addon:restraint-class-ii": {
+    "ru": "«Усмирение» - Класс II",
+    "en": "\"Restraint\" - Class II"
+  },
+  "addon:restraint-class-iii": {
+    "ru": "«Усмирение» - Класс III",
+    "en": "\"Restraint\" - Class III"
+  },
+  "addon:rin-s-broken-watch": {
+    "ru": "Сломанные Часы Рин",
+    "en": "Rin's Broken Watch"
+  },
+  "addon:ripper-brace": {
+    "ru": "Напульсник из «Потрошителя»",
+    "en": "Ripper Brace"
+  },
+  "addon:robin-feather": {
+    "ru": "Перо Малиновки",
+    "en": "Robin Feather"
+  },
+  "addon:rope-necklet": {
+    "ru": "Веревочное Ожерелье",
+    "en": "Rope Necklet"
+  },
+  "addon:rubber-gloves": {
+    "ru": "Резиновые Перчатки",
+    "en": "Rubber Gloves"
+  },
+  "addon:rubber-grip": {
+    "ru": "Резиновая Рукоятка",
+    "en": "Rubber Grip"
+  },
+  "addon:rules-set-no-2": {
+    "ru": "Набор правил №2",
+    "en": "Rule Set No.2"
+  },
+  "addon:rust-coloured-egg": {
+    "ru": "Яйцо цвета ржавчины",
+    "en": "Rust-colored Egg"
+  },
+  "addon:rusted-chains": {
+    "ru": "Ржавая Цепь",
+    "en": "Rusted Chain"
+  },
+  "addon:rusted-jaws": {
+    "ru": "Ржавые Челюсти",
+    "en": "Rusted Jaws"
+  },
+  "addon:rusty-attachments": {
+    "ru": "Ржавые Клыки",
+    "en": "Rusty Attachments"
+  },
+  "addon:rusty-flute": {
+    "ru": "Ржавая Флейта",
+    "en": "Rusty Flute"
+  },
+  "addon:rusty-head": {
+    "ru": "Ржавый Топор",
+    "en": "Rusty Head"
+  },
+  "addon:rusty-shackles": {
+    "ru": "Ржавые Кандалы",
+    "en": "Rusty Shackles"
+  },
+  "addon:scarred-hand": {
+    "ru": "Рука со Шрамом",
+    "en": "Scarred Hand"
+  },
+  "addon:scrapped-tape": {
+    "ru": "Сломанная Кассета",
+    "en": "Scrapped Tape"
+  },
+  "addon:scraps": {
+    "ru": "Старые Запчасти",
+    "en": "Scraps"
+  },
+  "addon:scratched-mirror": {
+    "ru": "Поцарапанное Зеркало",
+    "en": "Scratched Mirror"
+  },
+  "addon:secondary-coil": {
+    "ru": "Дополнительная Пружина",
+    "en": "Secondary Coil"
+  },
+  "addon:security-guard-s-badge": {
+    "ru": "Значок охранника",
+    "en": "Security Guard’s Badge"
+  },
+  "addon:self-adherent-wrap": {
+    "ru": "Самоклеющиеся Бинты",
+    "en": "Self Adherent Wrap"
+  },
+  "addon:serrated-jaws": {
+    "ru": "Зазубренные Челюсти",
+    "en": "Serrated Jaws"
+  },
+  "addon:shadow-dance-blood": {
+    "ru": "«Танец Теней» - Кровь",
+    "en": "\"Shadow Dance\" - Blood"
+  },
+  "addon:shadow-dance-white": {
+    "ru": "«Танец Теней» - Белая Краска",
+    "en": "\"Shadow Dance\" - White"
+  },
+  "addon:shattered-syringe": {
+    "ru": "Разбитый Шприц",
+    "en": "Shattered Syringe"
+  },
+  "addon:shattered-wrist-rocket": {
+    "ru": "Сломанная «Ракета»",
+    "en": "Shattered Wrist Rocket"
+  },
+  "addon:sheep-block": {
+    "ru": "Кубик с Овцами",
+    "en": "Sheep Block"
+  },
+  "addon:shiawase-amulet": {
+    "ru": "Амулет Сиавасэ",
+    "en": "Shiawase Amulet"
+  },
+  "addon:shiny-pin": {
+    "ru": "Сияющая Брошь",
+    "en": "Shiny Pin"
+  },
+  "addon:shop-lubricant": {
+    "ru": "Производственная Смазка",
+    "en": "Shop Lubricant"
+  },
+  "addon:slice-of-frank": {
+    "ru": "Ошметок Фрэнка",
+    "en": "Slice of Frank"
+  },
+  "addon:slow-release-toxin": {
+    "ru": "Токсин Медленного Действия",
+    "en": "Slow-Release Toxin"
+  },
+  "addon:smelly-inner-soles": {
+    "ru": "Вонючие Стельки",
+    "en": "Smelly Inner Soles"
+  },
+  "addon:socket-swivels": {
+    "ru": "Шарнирный Ключ",
+    "en": "Socket Swivels"
+  },
+  "addon:solvent-jug": {
+    "ru": "Сосуд с Растворителем",
+    "en": "Solvent Jug"
+  },
+  "addon:spark-plug": {
+    "ru": "Свеча Зажигания",
+    "en": "Spark Plug"
+  },
+  "addon:spasmodic-breath": {
+    "ru": "Судорожный Вздох",
+    "en": "Spasmodic Breath"
+  },
+  "addon:speed-limiter": {
+    "ru": "Ограничитель Скорости",
+    "en": "Speed Limiter"
+  },
+  "addon:spiked-boots": {
+    "ru": "Сапоги с Шипами",
+    "en": "Spiked Boots"
+  },
+  "addon:spoiled-meal": {
+    "ru": "Сгнившая еда",
+    "en": "Spoiled Meal"
+  },
+  "addon:spring-clamp": {
+    "ru": "Пружинный Зажим",
+    "en": "Spring Clamp"
+  },
+  "addon:starling-feather": {
+    "ru": "Перо Скворца",
+    "en": "Starling Feather"
+  },
+  "addon:sticky-soda-bottle": {
+    "ru": "Липкая Бутылка Из-под Газировки",
+    "en": "Sticky Soda Bottle"
+  },
+  "addon:styptic-agent": {
+    "ru": "Кровоостанавливающий Препарат",
+    "en": "Styptic Agent"
+  },
+  "addon:sulphuric-acid-vial": {
+    "ru": "Пробирка с Серной Кислотой",
+    "en": "Sulfuric Acid Vial"
+  },
+  "addon:surgical-suture": {
+    "ru": "Хирургическая Игла",
+    "en": "Surgical Suture"
+  },
+  "addon:swamp-orchid-necklet": {
+    "ru": "Ожерелье из Болотной Орхидеи",
+    "en": "Swamp Orchid Necklet"
+  },
+  "addon:swift-hunt-blood": {
+    "ru": "«Стремительная охота» - Кровь",
+    "en": "\"Swift Hunt\" - Blood"
+  },
+  "addon:swift-hunt-mud": {
+    "ru": "«Стремительная охота» - Грязь",
+    "en": "\"Swift Hunt\" - Mud"
+  },
+  "addon:swift-hunt-white": {
+    "ru": "«Стремительная охота» - Белая Краска",
+    "en": "\"Swift Hunt\" - White"
+  },
+  "addon:swing-chains": {
+    "ru": "Цепь от Качелей",
+    "en": "Swing Chains"
+  },
+  "addon:tacky-earrings": {
+    "ru": "Безвкусные Серьги",
+    "en": "Tacky Earrings"
+  },
+  "addon:tampered-timer": {
+    "ru": "Модифицированный Таймер",
+    "en": "Tampered Timer"
+  },
+  "addon:tar-bottle": {
+    "ru": "Смоляная Бутылка",
+    "en": "Tar Bottle"
+  },
+  "addon:tattoo-s-middle-finger": {
+    "ru": "Татуированный Средний Палец",
+    "en": "Tattoo's Middle Finger"
+  },
+  "addon:tear-soaked-tenugui": {
+    "ru": "Мокрое от слез тэнугуи",
+    "en": "Tear Soaked Tenugui"
+  },
+  "addon:tequila-moonrock": {
+    "ru": "Текила «Лунный камень»",
+    "en": "Tequila Moonrock"
+  },
+  "addon:the-beast-s-marks": {
+    "ru": "Метки Зверя",
+    "en": "The Beast's Marks"
+  },
+  "addon:the-beast-soot": {
+    "ru": "«Зверь» - Сажа",
+    "en": "\"The Beast\" - Soot"
+  },
+  "addon:the-black-goat-s-egg": {
+    "ru": "Яйцо черного козла",
+    "en": "The Black Goat’s Egg"
+  },
+  "addon:the-ghost-soot": {
+    "ru": "«Гоуст Фейс» — Сажа",
+    "en": "\"The Ghost\" - Soot"
+  },
+  "addon:the-hound-soot": {
+    "ru": "«Ищейка» - Сажа",
+    "en": "\"The Hound\" - Soot"
+  },
+  "addon:the-serpent-soot": {
+    "ru": "«Змей» - Сажа",
+    "en": "\"The Serpent\" - Soot"
+  },
+  "addon:theatre-binoculars": {
+    "ru": "Театральный бинокль",
+    "en": "Theater Binoculars"
+  },
+  "addon:thick-cork-stopper": {
+    "ru": "Толстая Пробка",
+    "en": "Thick Cork Stopper"
+  },
+  "addon:tir-optic": {
+    "ru": "TIR Оптика",
+    "en": "TIR Optic"
+  },
+  "addon:tombstone-piece": {
+    "ru": "Кусок Надгробия",
+    "en": "Tombstone Piece"
+  },
+  "addon:torn-bookmark": {
+    "ru": "Порванная Закладка",
+    "en": "Torn Bookmark"
+  },
+  "addon:town-watch-s-torch": {
+    "ru": "Караульный факел",
+    "en": "Town Watch’s Torch"
+  },
+  "addon:trapper-bag": {
+    "ru": "Охотничья Сумка",
+    "en": "Trapper Bag"
+  },
+  "addon:trapper-gloves": {
+    "ru": "Охотничьи Перчатки",
+    "en": "Trapper Gloves"
+  },
+  "addon:traveller-s-hat": {
+    "ru": "Шляпа путника",
+    "en": "Traveler’s Hat"
+  },
+  "addon:trickster-s-glove": {
+    "ru": "Перчатка Трюкача",
+    "en": "Trickster's Glove"
+  },
+  "addon:tuned-carburettor": {
+    "ru": "Калиброванный карбюратор",
+    "en": "Tuned Carburetor"
+  },
+  "addon:unicorn-block": {
+    "ru": "Кубик с Единорогом",
+    "en": "Unicorn Block"
+  },
+  "addon:upside-down-resin": {
+    "ru": "Смола с Изнанки",
+    "en": "Upside Down Resin"
+  },
+  "addon:uroboros-tendril": {
+    "ru": "Ошметок «Уробороса»",
+    "en": "Uroboros Tendril"
+  },
+  "addon:uroboros-virus": {
+    "ru": "Вирус «Уроборос»",
+    "en": "Uroboros Virus"
+  },
+  "addon:valtiel-sect-photograph": {
+    "ru": "Фотография секты Валтиэля",
+    "en": "Valtiel Sect Photograph"
+  },
+  "addon:vanity-mirror": {
+    "ru": "Дамское Зеркало",
+    "en": "Vanity Mirror"
+  },
+  "addon:vegetable-oil": {
+    "ru": "Растительное Масло",
+    "en": "Vegetable Oil"
+  },
+  "addon:venomous-concoction": {
+    "ru": "Ядовитая Смесь",
+    "en": "Venomous Concoction"
+  },
+  "addon:vermilion-webcap": {
+    "ru": "Киноварный паутинник",
+    "en": "Vermillion Webcap"
+  },
+  "addon:vhs-porn": {
+    "ru": "Порнуха на Кассете",
+    "en": "VHS Porn"
+  },
+  "addon:victim-s-detailed-routine": {
+    "ru": "Распорядок дня жертвы",
+    "en": "Victim’s Detailed Routine"
+  },
+  "addon:victim-s-map": {
+    "ru": "Карта жертвы",
+    "en": "Victim’s Map"
+  },
+  "addon:victor-s-soldier": {
+    "ru": "Солдатик Виктора",
+    "en": "Victor’s Soldier"
+  },
+  "addon:waiting-for-you-watch": {
+    "ru": "Часы-реквизит",
+    "en": "Waiting for You Watch"
+  },
+  "addon:wakizashi-saya": {
+    "ru": "Сая Вакидзаси",
+    "en": "Wakizashi Saya"
+  },
+  "addon:walleye-s-matchbook": {
+    "ru": "Спичечный коробок из «Судака»",
+    "en": "Walleye's Matchbook"
+  },
+  "addon:wanted-poster": {
+    "ru": "Плакат «В розыске»",
+    "en": "Wanted Poster"
+  },
+  "addon:warden-s-keys": {
+    "ru": "Ключи начальника тюрьмы",
+    "en": "Warden’s Keys"
+  },
+  "addon:warg-s-fang": {
+    "ru": "Клык варга",
+    "en": "Warg’s Fang"
+  },
+  "addon:waterlogged-shoe": {
+    "ru": "Вымокший Ботинок",
+    "en": "Waterlogged Shoe"
+  },
+  "addon:wax-brick": {
+    "ru": "Кусок Воска",
+    "en": "Wax Brick"
+  },
+  "addon:white-hair-ribbon": {
+    "ru": "Белый Бант",
+    "en": "White Hair Ribbon"
+  },
+  "addon:white-nit-comb": {
+    "ru": "Белый Гребень от Паразитов",
+    "en": "White Nit Comb"
+  },
+  "addon:wide-lens": {
+    "ru": "Широкоугольные Линзы",
+    "en": "Wide Lens"
+  },
+  "addon:willow-wreath": {
+    "ru": "Ивовый Венок",
+    "en": "Willow Wreath"
+  },
+  "addon:windstorm-blood": {
+    "ru": "«Ураган» - Кровь",
+    "en": "\"Windstorm\" - Blood"
+  },
+  "addon:windstorm-mud": {
+    "ru": "«Ураган» - Грязь",
+    "en": "\"Windstorm\"- Mud"
+  },
+  "addon:windstorm-white": {
+    "ru": "«Ураган» - Белая Краска",
+    "en": "\"Windstorm\" - White"
+  },
+  "addon:wire-spool": {
+    "ru": "Катушка Проволоки",
+    "en": "Wire Spool"
+  },
+  "addon:wooden-horse": {
+    "ru": "Деревянная Лошадь",
+    "en": "Wooden Horse"
+  },
+  "addon:wooden-oni-mask": {
+    "ru": "Деревянная маска они",
+    "en": "Wooden Oni Mask"
+  },
+  "addon:wool-shirt": {
+    "ru": "Шерстяная Рубашка",
+    "en": "Wool Shirt"
+  },
+  "addon:yamori-s-mask": {
+    "ru": "Маска Ямори",
+    "en": "Yamori’s Mask"
+  },
+  "addon:z-block": {
+    "ru": "Кубик с буквой «Z»",
+    "en": "\"Z\" Block"
+  },
+  "item:all-hallows-eve-lunchbox": {
+    "ru": "Ланчбокс Всех Святых",
+    "en": "All Hallows' Eve Lunchbox"
+  },
+  "item:apprentice-s-fog-vial": {
+    "ru": "Флакон подмастерья с Туманом",
+    "en": "Apprentice's Fog Vial"
+  },
+  "item:artisan-s-fog-vial": {
+    "ru": "Флакон мастерового с Туманом",
+    "en": "Artisan's Fog Vial"
+  },
+  "item:broken-key": {
+    "ru": "Сломанный Ключ",
+    "en": "Broken Key"
+  },
+  "item:camping-aid-kit": {
+    "ru": "Походная Аптечка",
+    "en": "Camping Aid Kit"
+  },
+  "item:commodious-toolbox": {
+    "ru": "Вместительный Ящик с Инструментами",
+    "en": "Commodious Toolbox"
+  },
+  "item:dull-key": {
+    "ru": "Потертый Ключ",
+    "en": "Dull Key"
+  },
+  "item:emergency-med-kit": {
+    "ru": "Аптечка первой помощи",
+    "en": "Emergency Med-kit"
+  },
+  "item:engineer-s-toolbox": {
+    "ru": "Инструменты Инженера",
+    "en": "Engineer's Toolbox"
+  },
+  "item:mechanic-s-toolbox": {
+    "ru": "Инструменты Механика",
+    "en": "Mechanic's Toolbox"
+  },
+  "item:ranger-med-kit": {
+    "ru": "Аптечка лесничего",
+    "en": "Ranger Med-kit"
+  },
+  "item:skeleton-key": {
+    "ru": "Ключ Скелета",
+    "en": "Skeleton Key"
+  },
+  "item:sport-flashlight": {
+    "ru": "Спортивный Фонарик",
+    "en": "Sport Flashlight"
+  },
+  "item:toolbox": {
+    "ru": "Ящик с Инструментами",
+    "en": "Toolbox"
+  },
+  "item:utility-flashlight": {
+    "ru": "Тяжелый Фонарь",
+    "en": "Utility Flashlight"
+  },
+  "item:vigo-s-fog-vial": {
+    "ru": "Флакон Виго с Туманом",
+    "en": "Vigo's Fog Vial"
+  },
+  "item:will-o-wisp": {
+    "ru": "Блуждающий Огонек",
+    "en": "Will O' Wisp"
+  },
+  "item:worn-out-tools": {
+    "ru": "Изношенные Инструменты",
+    "en": "Worn-out Tools"
+  },
+  "offering:ardent-raven-wreath": {
+    "ru": "Пламенный Венок Ворона",
+    "en": "Ardent Raven Wreath"
+  },
+  "offering:ardent-shrike-wreath": {
+    "ru": "Пламенный Венок Сорокопута",
+    "en": "Ardent Shrike Wreath"
+  },
+  "offering:ardent-spotted-owl-wreath": {
+    "ru": "Пламенный Венок Пятнистой Совы",
+    "en": "Ardent Spotted Owl Wreath"
+  },
+  "offering:ardent-tanager-wreath": {
+    "ru": "Пламенный Венок Танагры",
+    "en": "Ardent Tanager Wreath"
+  },
+  "offering:black-salt-statuette": {
+    "ru": "Статуэтка из Черной Соли",
+    "en": "Black Salt Statuette"
+  },
+  "offering:black-ward": {
+    "ru": "Черный Защитник",
+    "en": "Black Ward"
+  },
+  "offering:bloody-party-streamers": {
+    "ru": "Окровавленные Праздничные Гирлянды",
+    "en": "Bloody Party Streamers"
+  },
+  "offering:bound-envelope": {
+    "ru": "Перевязанный Конверт",
+    "en": "Bound Envelope"
+  },
+  "offering:cream-chalk-pouch": {
+    "ru": "Мешок с Мелом Кремового цвета",
+    "en": "Cream Chalk Pouch"
+  },
+  "offering:cut-coin": {
+    "ru": "Разрезанная Монета",
+    "en": "Cut Coin"
+  },
+  "offering:devout-raven-wreath": {
+    "ru": "Молитвенный Венок Ворона",
+    "en": "Devout Raven Wreath"
+  },
+  "offering:devout-shrike-wreath": {
+    "ru": "Молитвенный Венок Сорокопута",
+    "en": "Devout Shrike Wreath"
+  },
+  "offering:devout-spotted-owl-wreath": {
+    "ru": "Молитвенный Венок Пятнистой Совы",
+    "en": "Devout Spotted Owl Wreath"
+  },
+  "offering:devout-tanager-wreath": {
+    "ru": "Молитвенный Венок Танагры",
+    "en": "Devout Tanager Wreath"
+  },
+  "offering:faint-reagent": {
+    "ru": "Слабый Реагент",
+    "en": "Faint Reagent"
+  },
+  "offering:fragrant-bog-laurel": {
+    "ru": "Душистый Вереск",
+    "en": "Fragrant Bog Laurel"
+  },
+  "offering:fragrant-crispleaf-amaranth": {
+    "ru": "Душистый Лист Ширицы",
+    "en": "Fragrant Crispleaf Amaranth"
+  },
+  "offering:fragrant-primrose-blossom": {
+    "ru": "Душистый Цветок Примулы",
+    "en": "Fragrant Primrose Blossom"
+  },
+  "offering:fragrant-sweet-william": {
+    "ru": "Душистый Цветок Гвоздики",
+    "en": "Fragrant Sweet William"
+  },
+  "offering:fresh-bog-laurel": {
+    "ru": "Свежий Вереск",
+    "en": "Fresh Bog Laurel"
+  },
+  "offering:fresh-crispleaf-amaranth": {
+    "ru": "Свежая Ширица",
+    "en": "Fresh Crispleaf Amaranth"
+  },
+  "offering:fresh-primrose-blossom": {
+    "ru": "Свежий Цветок Примулы",
+    "en": "Fresh Primrose Blossom"
+  },
+  "offering:fresh-sweet-william": {
+    "ru": "Свежая Гвоздика",
+    "en": "Fresh Sweet William"
+  },
+  "offering:hazy-reagent": {
+    "ru": "Туманный Реагент",
+    "en": "Hazy Reagent"
+  },
+  "offering:hollow-shell": {
+    "ru": "Пустая Оболочка",
+    "en": "Hollow Shell"
+  },
+  "offering:ivory-chalk-pouch": {
+    "ru": "Мешок с Мелом из Слоновой Кости",
+    "en": "Ivory Chalk Pouch"
+  },
+  "offering:murky-reagent": {
+    "ru": "Мутный Реагент",
+    "en": "Murky Reagent"
+  },
+  "offering:putrid-oak": {
+    "ru": "Разложившийся Дуб",
+    "en": "Putrid Oak"
+  },
+  "offering:rotten-oak": {
+    "ru": "Гнилой Дуб",
+    "en": "Rotten Oak"
+  },
+  "offering:sealed-envelope": {
+    "ru": "Запечатанный Конверт",
+    "en": "Sealed Envelope"
+  },
+  "offering:shiny-coin": {
+    "ru": "Блестящая Монета",
+    "en": "Shiny Coin"
+  },
+  "offering:shroud-of-separation": {
+    "ru": "Пелена Разлуки",
+    "en": "Shroud of Separation"
+  },
+  "offering:survivor-pudding": {
+    "ru": "Пудинг из Выживших",
+    "en": "Survivor Pudding"
+  },
+  "offering:tarnished-coin": {
+    "ru": "Потускневшая Монета",
+    "en": "Tarnished Coin"
+  },
+  "offering:vigo-s-blueprint": {
+    "ru": "Чертеж Виго",
+    "en": "Vigo’s Blueprint"
+  },
+  "offering:vigo-s-jar-of-salty-lips": {
+    "ru": "Банка Виго с Засоленными Губами",
+    "en": "Vigo's Jar of Salty Lips"
+  },
+  "offering:white-ward": {
+    "ru": "Белый Защитник",
+    "en": "White Ward"
+  }
+}

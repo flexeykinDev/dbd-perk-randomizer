@@ -1,3 +1,4 @@
+import gameNames from "@/data/game-names.json";
 import perksData from "@/data/perks.json";
 import metaData from "@/data/meta.json";
 import charactersData from "@/data/characters.json";
@@ -16,7 +17,7 @@ import { pickCoherentPerks, type CoherenceLevel } from "./coherence";
    the contents (the footer's counts come from meta.json), so re-evaluating
    this in the browser against the visitor's own date cannot desync hydration -
    which is what lets an already-deployed build pick up a Chapter on the day. */
-export const perks: Perk[] = available(perksData as Perk[]);
+export const perks: Perk[] = available(perksData as Perk[]).map(x => ({ ...x, name: (gameNames as Record<string, typeof x.name>)[x.slug] ?? x.name }));
 export const perksMeta: PerksMeta = metaData as PerksMeta;
 const characterPortraits: Record<string, string> = charactersData;
 

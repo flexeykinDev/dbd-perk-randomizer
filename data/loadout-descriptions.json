@@ -893,7 +893,7 @@
   },
   "addon:discipline-class-ii": {
     "description": "Project Awakening ECT procedure for disciplinary action which uses a fixed dose at high voltage.Can cause a state of moderate paranoia in the patient. Reduces the Detonation delay of the Shock Therapy Attack by -0.06 seconds. Survivors affected by Madness suffer from the Affliction of Discipline: Madness II: During a Chase, Survivors perceive an Illusionary Red Stain and Terror Radius, as if you were constantly right behind them. This effect lingers for 6 seconds after the Chase ends. Madness III: In any situation, Survivors perceive an Illusionary Red Stain and Terror Radius, as if you were constantly right behind them. You share into your patients' Madness and can see the Illusionary Red Stain. \"We re-educate our patients with the greatest care.\" — Léry's Memorial Institute",
-    "descriptionRuRaw": "Электрошоковая процедура проекта \"Пробуждение\", применявшаяся в качестве наказания. Использует дозированный, но крайне мощный разряд тока. Может вызвать у пациента умеренную паранойю. Уменьшает задержку срабатывания \"Шоковой терапии\" на 10%[3]. Выжившие с эффектом \"Безумие\" страдают от психического расстройства \"Дисциплина\": Безумие II: во время погони выжившие видят иллюзорное красное свечение и чувствуют радиус террора Доктора так, будто он находится прямо у них за спиной. После окончания погони эффект действует еще 6 сек. Безумие III: иллюзорное красное свечение и радиус террора присутствуют все время. При этом Доктор сам видит иллюзорное красное свечение. \"Мы перевоспитываем наших пациентов с всевозможной мягкостью\" - Мемориальный Институ Лэри"
+    "descriptionRuRaw": "«Шоковая терапия» срабатывает на 0,06 сек. раньше. При Безумии II выжившему кажется, что Доктор прямо за спиной. Ложное красное свечение и радиус террора сохраняются ещё 6 секунд после погони. При Безумии III эффект постоянный. Доктор тоже видит ложное свечение."
   },
   "addon:order-class-ii": {
     "description": "A high stimulus ECT procedure, part of a patient's daily routine at the Léry's Memorial Institute.Can cause a state of moderate confusion in the patient. Reduces the Cool-down duration of Static Blast by -2.5 seconds. Survivors affected by Madness suffer from the Affliction of Order: Broken Pallets are randomly replaced by dropped or upright Illusionary Pallets, which persist until approached by Survivors. New Illusionary Pallets are generated every 20 seconds. You share into your patients' Madness and can see the Illusionary Pallets. \"Side effects are very rare.\" — Léry's Memorial Institute",
@@ -909,7 +909,7 @@
   },
   "addon:discipline-class-iii": {
     "description": "Project Awakening ECT procedure for disciplinary action which uses a fixed dose at very high voltage.Can cause a state of serious paranoia in the patient. Reduces the Detonation delay of the Shock Therapy Attack by -0.08 seconds. Survivors affected by Madness suffer from the Affliction of Discipline: Madness II: During a Chase, Survivors perceive an Illusionary Red Stain and Terror Radius, as if you were constantly right behind them. This effect lingers for 6 seconds after the Chase ends. Madness III: In any situation, Survivors perceive an Illusionary Red Stain and Terror Radius, as if you were constantly right behind them. You share into your patients' Madness and can see the Illusionary Red Stain. \"Respect of our patients is at the core of our principles.\" — Léry's Memorial Institute",
-    "descriptionRuRaw": "Электрошоковая процедура проекта \"Пробуждение\", применявшаяся в качестве наказания. Использует дозированный, но крайне мощный разряд тока. Может вызвать у пациента серьезную паранойю. Уменьшает задержку срабатывания \"Шоковой терапии\" на 15%[2]. Выжившие с эффектом \"Безумие\" страдают от психического расстройства \"Дисциплина\": Безумие II: во время погони выжившие видят иллюзорное красное свечение и чувствуют радиус террора Доктора так, будто он находится прямо у них за спиной. После окончания погони эффект действует еще 6 сек. Безумие III: иллюзорное красное свечение и радиус террора присутствуют все время. При этом Доктор сам видит иллюзорное красное свечение. \"Один из главных наших принципов - уважение к пациентам\" - Мемориальный Институт Лэри"
+    "descriptionRuRaw": "«Шоковая терапия» срабатывает на 0,08 сек. раньше. При Безумии II выжившему кажется, что Доктор прямо за спиной. Ложное красное свечение и радиус террора сохраняются ещё 6 секунд после погони. При Безумии III эффект постоянный. Доктор тоже видит ложное свечение."
   },
   "addon:restraint-class-iii": {
     "description": "An experimental ECT procedure developed within The Fog.Uses a high stimulus wavelength to link the patient's and The Doctor's minds.This procedure is known to cause serious cases of hallucinations in the patient. The Auras of Survivors who have their Madness increased by one Tier are revealed to you for 2 seconds. Survivors affected by Madness suffer from the Affliction of Restraint: Increases the duration of Illusionary Doctors by +6 seconds. You share into your patients' Madness and can see the Illusionary Doctors.",
@@ -933,7 +933,7 @@
   },
   "addon:discipline-carter-s-notes": {
     "description": "Project Awakening ECT procedure for disciplinary action, annotated by Doctor Herman Carter himself.The intolerably high voltage leaves the patient in a severe state of paranoia. Reduces the Detonation delay of the Shock Therapy Attack by -0.1 seconds. Survivors affected by Madness suffer from the Affliction of Discipline: Madness II: During a Chase, Survivors perceive an Illusionary Red Stain and Terror Radius, as if you were constantly right behind them. This effect lingers for 6 seconds after the Chase ends. Madness III: In any situation, Survivors perceive an Illusionary Red Stain and Terror Radius, as if you were constantly right behind them. You share into your patients' Madness and can see the Illusionary Red Stain. \"To avoid relapse from our most tenacious subjects, use maximum levels when proceeding with disciplinary actions.\" — Herman Carter",
-    "descriptionRuRaw": "Электрошоковая процедура проекта \"Пробуждение\", применявшаяся в качестве наказания. Назначалась самим доктором Германом Картером. Невыносимо мощный разряд тока вызывает у пациента беспросветную паранойю. Уменьшает задержку срабатывания \"Шоковой терапии\" на 20%[1]. Выжившие с эффектом \"Безумие\" страдают от психического расстройства \"Дисциплина\": Безумие II: во время погони выжившие видят иллюзорное красное свечение и чувствуют радиус террора Доктора так, будто он находится прямо у них за спиной. После окончания погони эффект действует еще 6 сек. Безумие III: иллюзорное красное свечение и радиус террора присутствуют все время. При этом Доктор сам видит иллюзорное красное свечение. \"Во избежание рецидива у особо упертых пациентов всегда используйте максимальный уровень разряда при приручении к дисциплине.\" - Г. Картер"
+    "descriptionRuRaw": "«Шоковая терапия» срабатывает на 0,1 сек. раньше. При Безумии II выжившему кажется, что Доктор прямо за спиной. Ложное красное свечение и радиус террора сохраняются ещё 6 секунд после погони. При Безумии III эффект постоянный. Доктор тоже видит ложное свечение."
   },
   "addon:order-carter-s-notes": {
     "description": "An experimental version of the ECT procedure, annotated by Doctor Herman Carter himself.The long, constant stimulus leaves the patient in a state of severe confusion. Reduces the Cool-down duration of Static Blast by -3 seconds. Survivors affected by Madness suffer from the Affliction of Order: Broken Pallets are randomly replaced by dropped or upright Illusionary Pallets, which persist until approached by Survivors. New Illusionary Pallets are generated every 20 seconds. You share into your patients' Madness and can see the Illusionary Pallets. \"The stimulus must be kept active at a convulsive level.\" — Herman Carter",
@@ -3832,64 +3832,84 @@
     "descriptionRuRaw": "Эту перчатку Рендзиро прижимал к груди, когда сын нанес ему удар. Все выжившие могут видеть шарики крови на том же расстоянии, что и вы. Когда выживший прикасается к шарику крови, его аура подсвечивается на 2 сек. \"Когда все утекает сквозь пальцы, держись за свою честь\" - \"Учение Рендзиро\" 14:12"
   },
   "addon:allie-s-scalp": {
-    "description": "\"The most horrifying moments start with a simple cut.\" Once per Trial, downing a Tortured Survivor with a basic-attack applies Terrified."
+    "description": "\"The most horrifying moments start with a simple cut.\" Once per Trial, downing a Tortured Survivor with a basic-attack applies Terrified.",
+    "descriptionRuRaw": "Самый чудовищный кошмар порой начинается с легкого пореза. Можно один раз за матч смертельно ранить базовой атакой выжившего с \"Пыткой\" и наложить на него эффект \"Запуганность\"."
   },
   "addon:blackened-heart": {
-    "description": "\"A still-beating heart, dark and crawling with worms.\" After Taunting a Survivor, downing a Survivor with a Toy grants that Toy +1 extra Deadliness point."
+    "description": "\"A still-beating heart, dark and crawling with worms.\" After Taunting a Survivor, downing a Survivor with a Toy grants that Toy +1 extra Deadliness point.",
+    "descriptionRuRaw": "Все еще бьющееся сердце, пусть почерневшее и кишащее червями. После насмешки над запуганным выжившим, когда вы нанесете смертельное ранение следующему с помощью игрушки, она дает 1 дополнительное очко смертоносности."
   },
   "addon:bottle-of-bleach": {
-    "description": "\"Causes agonizing pain when applied to wounds. And kills 99.9% of household bacteria!\" Decreases Torture decay rate by -15 %."
+    "description": "\"Causes agonizing pain when applied to wounds. And kills 99.9% of household bacteria!\" Decreases Torture decay rate by -15 %.",
+    "descriptionRuRaw": "Вызывает чудовищную боль при попадании на раны. А еще убивает 99.9% домашних бактерий! Замедляет ослабевание \"Пытки\" на 15%."
   },
   "addon:mike-s-phone": {
-    "description": "\"It's busted, just like Mike's head.\" Hitting a non-regressing Generator with a Toy causes it to lose -5 % progress and start regressing."
+    "description": "\"It's busted, just like Mike's head.\" Hitting a non-regressing Generator with a Toy causes it to lose -5 % progress and start regressing.",
+    "descriptionRuRaw": "Разлетелся вдребезги, прямо как голова Майка. Попадание игрушкой по не ветшающему генератору повреждает его."
   },
   "addon:bloodstained-bullet": {
-    "description": "\"A bloody bullet that was lodged in Tara's corpse.\" Shooting a Survivor further than 16 metres away grants +10 % Haste Status Effect for 10 seconds. When you apply Torture, the next Bag of Toys search is guaranteed to contain the Handgun."
+    "description": "\"A bloody bullet that was lodged in Tara's corpse.\" Shooting a Survivor further than 16 metres away grants +10 % Haste Status Effect for 10 seconds. When you apply Torture, the next Bag of Toys search is guaranteed to contain the Handgun.",
+    "descriptionRuRaw": "Окровавленная пуля, извлеченная из трупа Тары. Попадание в выжившего из пистолета с расстояния более чем в 16 м дает вам 10% \"Спешки\" на 10 сек. Когда вы подвергнете выжившего пытке, в мешке с игрушками при следующем использовании с гарантией будет пистолет."
   },
   "addon:brooke-s-pustule": {
-    "description": "\"A weeping blister that bubbled as acid ate through Brooke's face.\" While standing in the Acid Puddle and for 5 seconds after, increase basic-breaking speed of Pallets and Breakable Walls by +25 %. When you apply Torture, the next Bag of Toys search is guaranteed to contain the Acid Bottle."
+    "description": "\"A weeping blister that bubbled as acid ate through Brooke's face.\" While standing in the Acid Puddle and for 5 seconds after, increase basic-breaking speed of Pallets and Breakable Walls by +25 %. When you apply Torture, the next Bag of Toys search is guaranteed to contain the Acid Bottle.",
+    "descriptionRuRaw": "Сочащийся кровью волдырь, вздувшийся, пока кислота разъедала лицо Брук. При нахождении в кислоте и еще 5 сек. после этого базовое ломание досок и разрушаемых стен происходит на 25% быстрее. Когда вы подвергнете выжившего пытке, в мешке с игрушками при следующем использовании с гарантией будет бутылка с кислотой."
   },
   "addon:burnt-wings": {
-    "description": "\"Everything Sienna held dear went up in flames.\" Increases the duration of Flames by +5 seconds. When you apply Torture, the next Bag of Toys search is guaranteed to contain the Flamethrower."
+    "description": "\"Everything Sienna held dear went up in flames.\" Increases the duration of Flames by +5 seconds. When you apply Torture, the next Bag of Toys search is guaranteed to contain the Flamethrower.",
+    "descriptionRuRaw": "Все, что было дорого Сиенне, поглотило пламя. Продлевает горение предметов окружения на 5 сек. Когда вы подвергнете выжившего пытке, в мешке с игрушками при следующем использовании с гарантией будет огнемет."
   },
   "addon:shiny-tricycle": {
-    "description": "\"Three wheels means you'll maintain your balance on the bloodiest of floors.\" When the Bike Horn detects more than 1 Survivor, reveal other Survivors who were not detected for 8 seconds. When you apply Torture, the next Bag of Toys search is guaranteed to contain the Bike Horn."
+    "description": "\"Three wheels means you'll maintain your balance on the bloodiest of floors.\" When the Bike Horn detects more than 1 Survivor, reveal other Survivors who were not detected for 8 seconds. When you apply Torture, the next Bag of Toys search is guaranteed to contain the Bike Horn.",
+    "descriptionRuRaw": "Три колеса гарантируют, что вы не потеряете равновесие даже на залитом кровью полу. Когда клаксон обнаруживает сразу нескольких выживших, вы видите ауры всех остальных выживших в течение 5 сек. Когда вы подвергнете выжившего пытке, в мешке с игрушками при следующем использовании с гарантией будет клаксон."
   },
   "addon:sienna-s-flesh": {
-    "description": "\"A strip of skin torn from Sienna during a brutal beating.\" Increases the range of the Flail by +20 %. When you apply Torture, the next Bag of Toys search is guaranteed to contain the Flail."
+    "description": "\"A strip of skin torn from Sienna during a brutal beating.\" Increases the range of the Flail by +20 %. When you apply Torture, the next Bag of Toys search is guaranteed to contain the Flail.",
+    "descriptionRuRaw": "Полоска кожи, вырванная из тела Сиенны во время жестокого избиения. Повышает дальность удара кистенем на 20%. Когда вы подвергнете выжившего пытке, в мешке с игрушками при следующем использовании с гарантией будет кистень."
   },
   "addon:candy-head-bowl": {
-    "description": "\"Dig deep into Mom's skull and grab a treat.\" Detecting a Survivor with the Bike Horn resets Bag of Toys cool-down."
+    "description": "\"Dig deep into Mom's skull and grab a treat.\" Detecting a Survivor with the Bike Horn resets Bag of Toys cool-down.",
+    "descriptionRuRaw": "Покопайся в маминой черепушке и возьми там вкусняшку. При обнаружении выжившего с помощью клаксона мгновенно перезаряжается \"Мешок с игрушками\"."
   },
   "addon:dead-opossum": {
-    "description": "\"A lifeless carcass that still holds plenty of entertainment value.\" Hitting a Survivor with the Handgun or the Flail reveals all other Survivor locations within 24 metres for 3 seconds."
+    "description": "\"A lifeless carcass that still holds plenty of entertainment value.\" Hitting a Survivor with the Handgun or the Flail reveals all other Survivor locations within 24 metres for 3 seconds.",
+    "descriptionRuRaw": "Бездыханный трупик, все еще представляющий немалую ценность как предмет для развлечений. Попадание по выжившему из пистолета или кистенем вынуждает всех других выживших в пределах 24 м закричать и выдать себя на 3 сек."
   },
   "addon:emily": {
-    "description": "\"A small porcelain doll that must be wondering where Mommy went.\" Toys available in the Bag of Toys appear in a set order: Bike Horn. Handgun. Flamethrower. Flail. Acid Bottle."
+    "description": "\"A small porcelain doll that must be wondering where Mommy went.\" Toys available in the Bag of Toys appear in a set order: Bike Horn. Handgun. Flamethrower. Flail. Acid Bottle.",
+    "descriptionRuRaw": "Фарфоровая куколка, которая, видимо, гадает куда подевалась ее мамочка. Игрушки, доступные в мешке с игрушками, появляются в заданном порядке: клаксон, пистолет, огнемет, кистень, бутылка с кислотой."
   },
   "addon:thornton-salt": {
-    "description": "\"It's a bit digested but otherwise still good.\" Tortured Survivors suffer from Mangled and Haemorrhage Status Effects. These effects linger for 40 seconds after Torture is removed."
+    "description": "\"It's a bit digested but otherwise still good.\" Tortured Survivors suffer from Mangled and Haemorrhage Status Effects. These effects linger for 40 seconds after Torture is removed.",
+    "descriptionRuRaw": "Тут одной щепоткой не обойтись. На подвергающихся пыткам выживших накладываются эффекты \"Травма\" и \"Кровотечение\". Они продолжают воздействовать на жертву еще 40 сек. после снятия эффекта \"Пытка\"."
   },
   "addon:victoria-s-eye": {
-    "description": "\"It's a bit digested but otherwise still good.\" Hitting a Survivor with the Acid Bottle or the Flamethrower reveals their aura for 5 seconds."
+    "description": "\"It's a bit digested but otherwise still good.\" Hitting a Survivor with the Acid Bottle or the Flamethrower reveals their aura for 5 seconds.",
+    "descriptionRuRaw": "Немного пожеванный, но в целом неплохой. Прямое поражение выжившего огнем или кислотой делает его ауру видимой на 5 сек."
   },
   "addon:art-crispies": {
-    "description": "\"A surprise in every box!\" When you Torture a Survivor, you both gain between +5 % and +15 % Haste Status Effect for 5 seconds."
+    "description": "\"A surprise in every box!\" When you Torture a Survivor, you both gain between +5 % and +15 % Haste Status Effect for 5 seconds.",
+    "descriptionRuRaw": "Сюрприз в каждой коробке! Когда вы пытаете выжившего, на вас обоих накладывается эффект \"Спешка\" случайной силы (от 5% до 15%). Действует он 5 сек."
   },
   "addon:explosive-gift": {
-    "description": "\"A disarmingly joyful gift that's sure to be a blast.\" For each Toy with maximum Deadliness, reduce your Terror Radius size by -20 %."
+    "description": "\"A disarmingly joyful gift that's sure to be a blast.\" For each Toy with maximum Deadliness, reduce your Terror Radius size by -20 %.",
+    "descriptionRuRaw": "Обезоруживающе радостный подарок, который точно прогремит на всю округу. За каждую игрушку с максимальной смертоносностью ваш радиус террора сокращается на 20%."
   },
   "addon:jonathan-s-skull": {
-    "description": "\"The bespectacled skull of Sienna's brother. Hilarious!\" Damaging or Torturing a Survivor with a Toy grants 1 Token, up to 10 Tokens. Manually Taunting consumes all Tokens then, if at least 1 Token was consumed, reveal all Survivor auras within 8 metres plus +2 metres per Token for 6 seconds."
+    "description": "\"The bespectacled skull of Sienna's brother. Hilarious!\" Damaging or Torturing a Survivor with a Toy grants 1 Token, up to 10 Tokens. Manually Taunting consumes all Tokens then, if at least 1 Token was consumed, reveal all Survivor auras within 8 metres plus +2 metres per Token for 6 seconds.",
+    "descriptionRuRaw": "Безглазая черепушка братца Сиенны. Умора, да и только! Причиняя урон выжившему или подвергая его пытке с помощью игрушки, вы получаете жетон (макс. 10 штук). Когда вы насмехаетесь, все жетоны расходуются. Если был потрачен хотя бы 1, вам в течение 6 сек. становятся видны ауры всех выживших в пределах 8 м плюс 2 м за каждый жетон."
   },
   "addon:wacky-jacks": {
-    "description": "\"110% of your recommended daily intake of sugar.\" Reduces maximum possible Deadliness points by -1 point to 5 points."
+    "description": "\"110% of your recommended daily intake of sugar.\" Reduces maximum possible Deadliness points by -1 point to 5 points.",
+    "descriptionRuRaw": "Содержит 110% рекомендованной суточной дозы сахара. Значение смертоносности, необходимой игрушке для достижения максимума, не будет превышать 5 очков."
   },
   "addon:duct-tape": {
-    "description": "\"Made for restraining victims but could probably be used to keep things in place.\" Equipping a Toy within 0.5 seconds of opening the Bag of Toys reduces its cool-down by -5 seconds."
+    "description": "\"Made for restraining victims but could probably be used to keep things in place.\" Equipping a Toy within 0.5 seconds of opening the Bag of Toys reduces its cool-down by -5 seconds.",
+    "descriptionRuRaw": "Изготовлено, чтобы обездвиживать жертв, но можно использовать и для закрепления предметов на месте. Взятие игрушки в пределах 0.5 сек. после открытия мешка с игрушками ускоряет его перезарядку на 5 сек."
   },
   "addon:the-ninth-circle": {
-    "description": "\"Sadistic, creepy, and shockingly gory. What kind of person would be interested in this?\" Taunting a Survivor for the first time grants 1 Token. When the Exit Gates are powered and The Ninth Circle has 4 Tokens, reduce the cool-down of Bag of Toys to 1 second."
+    "description": "\"Sadistic, creepy, and shockingly gory. What kind of person would be interested in this?\" Taunting a Survivor for the first time grants 1 Token. When the Exit Gates are powered and The Ninth Circle has 4 Tokens, reduce the cool-down of Bag of Toys to 1 second.",
+    "descriptionRuRaw": "Садизм, жуть и шокирующе кровавая мерзость. Кому вообще может такое нравиться? Каждый раз, когда вы впервые насмехаетесь над запуганным выжившим, вам дается жетон. Максимум их можно набрать 4 штуки. При подаче питания на ворота, если у вас накопилось 4 жетона, перезарядка мешка с игрушками сокращается до 1 сек."
   },
   "offering:hollow-shell": {
     "description": "Grants +25 % bonus Bloodpoints in all Scoring Categories. The bonus Bloodpoints are applied after exiting the Trial. \"An unidentifiable cocoon which was breached by whatever was inside.\"",
