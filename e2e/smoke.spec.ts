@@ -167,7 +167,7 @@ test.describe("DBD randomizer", () => {
       .click();
     // exact: true — a fuzzy match also catches the "Случайный персонаж"
     // (Random Character) button elsewhere on the page.
-    await expect(page.getByText("Персонаж", { exact: true })).toBeVisible();
+    await expect(page.getByRole("dialog").getByAltText("Персонаж", { exact: true })).toBeVisible();
     // RU locale (see playwright.config.ts) shows the translated character
     // name, not the English slug — "Квентин", not "Quentin".
     await expect(page.getByText("Квентин", { exact: true })).toBeVisible();

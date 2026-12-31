@@ -32,9 +32,11 @@ export function MoreMenu({ children }: { children: ReactNode }) {
     function onKeyDown(e: KeyboardEvent) {
       if (e.key === "Escape") setOpen(false);
     }
+    window.addEventListener("resize", reposition);
     document.addEventListener("pointerdown", onPointerDown);
     document.addEventListener("keydown", onKeyDown);
     return () => {
+      window.removeEventListener("resize", reposition);
       document.removeEventListener("pointerdown", onPointerDown);
       document.removeEventListener("keydown", onKeyDown);
     };
@@ -51,14 +53,16 @@ export function MoreMenu({ children }: { children: ReactNode }) {
   // rect on open and clamping against the actual viewport width is the
   // only way to guarantee the panel stays fully on-screen regardless of
   // where the trigger ends up.
+  function reposition() {
+    if (!rootRef.current) return;
+    const rect = rootRef.current.getBoundingClientRect();
+    const left = rect.left + (rect.width - PANEL_WIDTH) / 2;
+    const max = window.innerWidth - PANEL_WIDTH - VIEWPORT_MARGIN;
+    setPanelOffset(Math.max(VIEWPORT_MARGIN, Math.min(left, max)) - rect.left);
+  }
+
   function toggleOpen() {
-    if (!open && rootRef.current) {
-      const rect = rootRef.current.getBoundingClientRect();
-      const idealLeft = rect.left + rect.width / 2 - PANEL_WIDTH / 2;
-      const maxLeft = window.innerWidth - PANEL_WIDTH - VIEWPORT_MARGIN;
-      const clampedLeft = Math.max(VIEWPORT_MARGIN, Math.min(idealLeft, maxLeft));
-      setPanelOffset(clampedLeft - rect.left);
-    }
+    if (!open) reposition();
     setOpen((o) => !o);
   }
 
@@ -86,7 +90,10 @@ export function MoreMenu({ children }: { children: ReactNode }) {
             exit={{ opacity: 0, scale: 0.96, y: -6 }}
             transition={{ duration: 0.15 }}
             style={{ left: panelOffset }}
-            className="absolute top-full z-30 mt-2 w-72 max-w-[calc(100vw-2rem)] origin-top rounded-2xl border border-border bg-surface p-3 shadow-xl"
+            onClick={(event) => {
+              if ((event.target as Element).closest("[data-opens-dialog]")) setOpen(false);
+            }}
+            className="more-panel absolute top-full z-40 mt-2 w-72 max-w-[calc(100vw-2rem)] origin-top rounded-2xl border border-border bg-surface p-3 shadow-xl"
           >
             {children}
           </motion.div>

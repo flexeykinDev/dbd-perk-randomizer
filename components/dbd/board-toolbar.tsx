@@ -178,15 +178,15 @@ export function BoardToolbar({
 
             <div className="my-1 h-px bg-border" aria-hidden />
 
-            <button type="button" onClick={onOpenStats} className={MENU_ITEM}>
+            <button type="button" onClick={onOpenStats} data-opens-dialog className={MENU_ITEM}>
               <BarChart3 className="size-4 shrink-0" />
               {t({ ru: "Статистика", en: "Stats" })}
             </button>
-            <button type="button" onClick={onOpenVault} className={MENU_ITEM}>
+            <button type="button" onClick={onOpenVault} data-opens-dialog className={MENU_ITEM}>
               <Bookmark className="size-4 shrink-0" />
               {t({ ru: "Мои билды", en: "My builds" })}
             </button>
-            <button type="button" onClick={onOpenHistory} className={MENU_ITEM}>
+            <button type="button" onClick={onOpenHistory} data-opens-dialog className={MENU_ITEM}>
               <History className="size-4 shrink-0" />
               {t({ ru: "История", en: "History" })}
             </button>
@@ -194,7 +194,7 @@ export function BoardToolbar({
                 entry that opens a picker with nothing to apply is worse than
                 no entry. */}
             {mode !== "loadout" && (
-              <button type="button" onClick={onOpenPresets} className={MENU_ITEM}>
+              <button type="button" onClick={onOpenPresets} data-opens-dialog className={MENU_ITEM}>
                 <BookOpen className="size-4 shrink-0" />
                 {t({ ru: "Готовые билды", en: "Preset Builds" })}
               </button>

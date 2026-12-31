@@ -162,6 +162,7 @@ export function ObsOverlayModal({
             onClick={(e) => e.stopPropagation()}
             ref={attachCard}
             {...dialogProps}
+            data-panel={panelTab}
             aria-describedby={descId}
             className={cn(
               isPage
@@ -170,14 +171,15 @@ export function ObsOverlayModal({
                    here the 31 controls get the room they were cramped out
                    of, and the two-column split below lets the preview sit
                    beside the settings instead of under them. */
-                ? "mx-auto w-full max-w-5xl px-4 pb-16"
-                : "modal-card w-full max-w-lg overflow-y-auto rounded-2xl border border-border bg-surface p-5 shadow-2xl lg:max-w-xl",
+                ? "obs-editor mx-auto w-full max-w-5xl px-4 pb-16"
+                : "modal-card obs-editor w-full overflow-y-auto border border-border bg-surface shadow-2xl",
             )}
           >
             <div aria-live="polite" className="sr-only">
               {copy.announcement}
             </div>
 
+            <div className="obs-top">
             {!isPage && (
             <header className="flex items-start justify-between gap-3">
               <div className="flex items-center gap-2.5">
@@ -230,7 +232,7 @@ export function ObsOverlayModal({
                 feedback: "too much content", and the constructor being
                 "very deep hidden"). */}
             <div
-              className="mt-4 flex items-center gap-1 rounded-full border border-border bg-background/60 p-1 text-control"
+              className="mt-3 flex items-center gap-4 border-b border-border text-control"
               role="tablist"
             >
               {(["overlay", "twitch", "constructor"] as const).map((tab) => (
@@ -239,12 +241,15 @@ export function ObsOverlayModal({
                   type="button"
                   role="tab"
                   aria-selected={panelTab === tab}
-                  onClick={() => setPanelTab(tab)}
+                  onClick={(event) => {
+                    event.currentTarget.closest(".modal-card")?.scrollTo(0, 0);
+                    setPanelTab(tab);
+                  }}
                   className={cn(
-                    "flex-1 rounded-full px-3 py-1.5 text-control font-semibold transition-colors",
+                    "min-h-11 border-b-2 font-medium transition-colors",
                     panelTab === tab
-                      ? "bg-accent/15 text-accent"
-                      : "text-muted hover:bg-surface-hover hover:text-foreground",
+                      ? "border-foreground text-foreground"
+                      : "border-transparent text-muted hover:text-foreground",
                   )}
                 >
                   {tab === "overlay"
@@ -256,8 +261,10 @@ export function ObsOverlayModal({
               ))}
             </div>
 
+            </div>
             {panelTab === "overlay" && (
-              <>
+              <div className="obs-workspace">
+                <div className="min-w-0">
                 {/* The job, first and said out loud.
 
                     This block used to be third, under a connection-status line
@@ -269,11 +276,11 @@ export function ObsOverlayModal({
                     control on screen. */}
                 <p className="mt-4 text-meta font-medium text-foreground">
                   {t({
-                    ru: "1. Скопируйте ссылку и вставьте её в источник «Браузер» в OBS",
-                    en: "1. Copy this link and paste it into a Browser source in OBS",
+                    ru: "Ссылка для источника «Браузер» в OBS",
+                    en: "URL for the OBS Browser source",
                   })}
                 </p>
-                <div className="mt-2 flex flex-wrap items-center gap-2">
+                <div className="obs-link mt-2 flex flex-wrap items-center gap-2">
                   <code
                     data-testid="obs-overlay-url"
                     className="min-w-0 flex-1 basis-full truncate rounded-lg border border-border bg-background px-3 py-2 text-meta text-foreground sm:basis-auto"
@@ -367,13 +374,11 @@ export function ObsOverlayModal({
                   >
                     <Maximize2 className="size-3.5" />
                     {t({
-                      ru: "Открыть на целой странице",
+                      ru: "На весь экран",
                       en: "Open on a full page",
                     })}
                   </a>
                 )}
-
-                <ObsHoldControl hold={hold} />
 
                 <ObsPreviewCanvas
                   options={options}
@@ -385,6 +390,10 @@ export function ObsOverlayModal({
                 />
 
                 <ObsLayoutBookmarks options={options} />
+
+                </div>
+                <div className="min-w-0">
+                <ObsHoldControl hold={hold} />
 
                 <ObsAppearancePanel
                   options={options}
@@ -445,7 +454,8 @@ export function ObsOverlayModal({
                     en: "Keep the main site tab open — the overlay just mirrors whatever build is showing there.",
                   })}
                 </p>
-              </>
+                </div>
+              </div>
             )}
 
             {panelTab === "twitch" && (

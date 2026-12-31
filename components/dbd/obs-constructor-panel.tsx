@@ -26,7 +26,7 @@ export function ObsConstructorPanel({
   const t = useT();
 
   return (
-    <div className="mt-4 rounded-xl border border-border bg-background/60 p-3.5">
+    <div className="mt-5 text-left">
       <div className="mb-2 flex items-center gap-2">
         <Wrench className="size-3.5 text-muted" />
         <h3 className="text-meta font-semibold tracking-wide text-muted uppercase">
@@ -35,7 +35,7 @@ export function ObsConstructorPanel({
       </div>
       <p className="mb-3 text-hint text-muted">
         {t({
-          ru: "Собери билд с нуля — независимо от того, что сгенерировано на сайте сейчас, например чтобы заранее подготовить билд для анонса.",
+          ru: "Выберите до четырёх перков для команды в чате. Текущий билд сохранится.",
           en: "Build one from scratch — independent of whatever's currently rolled on the main site, e.g. to prepare an announcement build ahead of time.",
         })}
       </p>

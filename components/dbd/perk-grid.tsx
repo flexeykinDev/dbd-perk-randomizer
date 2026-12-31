@@ -381,8 +381,8 @@ export function PerkDetailModal({
   onClose: () => void;
 }) {
   const t = useT();
+  const portrait = perk && getCharacterPortrait(perk.character);
   const roleColor = perk ? ROLE_COLOR[perk.role] : null;
-  const portrait = perk ? getCharacterPortrait(perk.character) : undefined;
   const { attachCard, dialogProps } = useModal({
     open: perk !== null,
     onClose,
@@ -400,107 +400,59 @@ export function PerkDetailModal({
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4 backdrop-blur-sm"
         >
           <motion.div
-            initial={{ opacity: 0, scale: 0.95, y: 10 }}
-            animate={{ opacity: 1, scale: 1, y: 0 }}
-            exit={{ opacity: 0, scale: 0.95, y: 10 }}
-            transition={{ type: "spring", stiffness: 400, damping: 32 }}
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: 6 }}
+            transition={{ duration: 0.16, ease: "easeOut" }}
             onClick={(e) => e.stopPropagation()}
             ref={attachCard}
             {...dialogProps}
-            /* flex column + .modal-card: the card is capped to the visible
-               viewport and splits into a fixed header, a scrolling middle,
-               and a fixed action row, so a long description scrolls inside
-               the card instead of growing it past the screen. Matches the
-               shape the pool manager already uses. */
-            className="modal-card relative flex w-full max-w-sm flex-col overflow-hidden rounded-2xl border border-border bg-gradient-to-b from-surface to-background text-left shadow-2xl"
+            className="modal-card detail-card flex w-full flex-col overflow-hidden border border-border bg-surface text-left shadow-2xl"
           >
-            {/* Soft role-colored glow behind the header — the "lighter"
-                treatment instead of a flat gray panel. */}
-            <div
-              aria-hidden
-              className={cn(
-                "pointer-events-none absolute -top-16 left-1/2 h-40 w-64 -translate-x-1/2 rounded-full blur-3xl",
-                roleColor.glow,
-              )}
-            />
-
-            <div className="relative shrink-0 px-6 pt-6 pb-4">
+            <div className="detail-heading relative shrink-0">
               <button
                 type="button"
                 onClick={onClose}
                 aria-label={t({ ru: "Закрыть", en: "Close" })}
-                className="absolute top-4 right-4 flex size-7 items-center justify-center rounded-full text-muted transition-colors hover:bg-surface-hover hover:text-foreground"
+                className="absolute top-2 right-2 flex size-10 items-center justify-center rounded-full text-muted transition-colors hover:bg-surface-hover hover:text-foreground"
               >
-                <X className="size-4" />
+                <X className="size-5" />
               </button>
 
-              <div className="flex items-center gap-3 pr-8">
-                <span
-                  className={cn(
-                    "relative shrink-0 rounded-xl ring-2 ring-offset-2 ring-offset-surface",
-                    roleColor.ring,
-                  )}
-                >
+              <div className="flex items-center gap-3 pr-9">
+                <span className="shrink-0 rounded-lg bg-background/70">
                   {/* eslint-disable-next-line @next/next/no-img-element -- next/image ignores basePath for unoptimized runtime src, see lib/asset-path.ts */}
                   <img
                     src={withBasePath(perk.icon)}
                     alt={perk.name[language]}
                     width={56}
                     height={56}
-                    className="size-14 rounded-xl icon-art object-cover"
+                    className="size-12 icon-art object-cover sm:size-14"
                   />
                 </span>
                 <div>
-                  <p className="font-semibold text-foreground">
+                  <p className="text-lg leading-tight font-semibold tracking-tight text-foreground">
                     {perk.name[language]}
                   </p>
-                  <p className="flex items-center gap-1.5 text-meta">
+                  <p className="mt-1 flex flex-wrap items-center gap-x-1.5 text-meta">
                     <span className={cn("font-medium", roleColor.text)}>
                       {perk.role === "survivor"
                         ? t({ ru: "Выживший", en: "Survivor" })
                         : t({ ru: "Убийца", en: "Killer" })}
                     </span>
-                    <span className="text-muted">
-                      · {getCharacterName(perk.character, language)}
+                    <span className="flex items-center gap-1.5 text-muted">
+                      {portrait && (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img src={withBasePath(portrait)} className="size-6 rounded-full object-cover" alt={t({ru:"Персонаж",en:"Character"})} />
+                      )}
+                      {getCharacterName(perk.character, language)}
                     </span>
                   </p>
                 </div>
               </div>
             </div>
 
-            {/* min-h-0 is what actually makes this scroll: a flex child
-                defaults to min-height:auto, which refuses to shrink below
-                its content and would push the card past its max-height
-                instead of overflowing inside it. */}
-            <div className="modal-scroll relative min-h-0 flex-1 px-6">
-              {portrait && (
-                <div className="flex items-center gap-3 rounded-xl border border-border bg-surface/60 p-3">
-                  <span
-                    className={cn(
-                      "relative shrink-0 overflow-hidden rounded-full ring-2 ring-offset-2 ring-offset-surface",
-                      roleColor.ring,
-                    )}
-                  >
-                    {/* eslint-disable-next-line @next/next/no-img-element -- next/image ignores basePath for unoptimized runtime src, see lib/asset-path.ts */}
-                    <img
-                      src={withBasePath(portrait)}
-                      alt={getCharacterName(perk.character, language)}
-                      width={48}
-                      height={48}
-                      className="size-12 object-cover"
-                    />
-                  </span>
-                  <div>
-                    <p className="text-hint text-muted">
-                      {t({ ru: "Персонаж", en: "Character" })}
-                    </p>
-                    <p className="text-meta font-medium text-foreground">
-                      {getCharacterName(perk.character, language)}
-                    </p>
-                  </div>
-                </div>
-              )}
-
+            <div className="modal-scroll min-h-0 flex-1">
               <PerkDescriptionPanel key={perk.slug} perk={perk} language={language} />
               {/* Bottom breathing room lives on the scroll region, not as a
                   margin on the last child — a margin there collapses out of
@@ -511,11 +463,11 @@ export function PerkDetailModal({
 
             {/* Stays put while the body scrolls: on a short screen this is
                 the one control that must never be the thing scrolled off. */}
-            <div className="relative shrink-0 border-t border-border/60 bg-background/80 px-6 py-4 backdrop-blur-sm">
+            <div className="detail-actions flex shrink-0 flex-wrap items-center justify-between border-t border-border">
               <button
                 type="button"
                 onClick={() => onCopy(perk)}
-                className="flex w-full items-center justify-center gap-1.5 rounded-lg border border-border py-2 text-control font-medium text-muted transition-colors hover:border-accent/50 hover:bg-accent/10 hover:text-accent"
+                className="flex min-h-10 items-center gap-2 text-control font-medium text-foreground hover:underline"
               >
                 <Copy className="size-3.5" />
                 {t({ ru: "Копировать", en: "Copy" })}
@@ -530,9 +482,9 @@ export function PerkDetailModal({
                 href={wrongDataUrl(perk.name[language])}
                 target="_blank"
                 rel="noreferrer"
-                className="mt-2 block text-center text-hint text-muted underline decoration-dotted underline-offset-4 transition-colors hover:text-foreground"
+                className="block py-2 text-xs text-muted underline decoration-dotted underline-offset-4 transition-colors hover:text-foreground"
               >
-                {t({ ru: "Неверный текст? Сообщить", en: "Wrong text? Report it" })}
+                {t({ ru: "Сообщить об ошибке", en: "Report an error" })}
               </a>
             </div>
           </motion.div>

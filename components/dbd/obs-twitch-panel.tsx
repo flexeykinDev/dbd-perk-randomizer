@@ -56,7 +56,7 @@ export function ObsTwitchPanel({
   const [advancedOpen, setAdvancedOpen] = useState(false);
 
   return (
-    <div className="mt-4 rounded-xl border border-border bg-background/60 p-3.5">
+    <div className="mt-5 text-left">
       <div className="mb-2 flex items-center gap-2">
         <MessageCircle className="size-3.5 text-muted" />
         <h3 className="text-meta font-semibold tracking-wide text-muted uppercase">

@@ -429,7 +429,6 @@ function LoadoutDetailModal({
     piece?.kind === "addon" && piece.character !== GENERAL_CHARACTER
       ? piece.character
       : null;
-  const portrait = character ? getCharacterPortrait(character) : undefined;
   const itemType = piece && "itemType" in piece ? piece.itemType : undefined;
 
   return (
@@ -443,59 +442,45 @@ function LoadoutDetailModal({
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4 backdrop-blur-sm"
         >
           <motion.div
-            initial={{ opacity: 0, scale: 0.95, y: 10 }}
-            animate={{ opacity: 1, scale: 1, y: 0 }}
-            exit={{ opacity: 0, scale: 0.95, y: 10 }}
-            transition={{ type: "spring", stiffness: 400, damping: 32 }}
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: 6 }}
+            transition={{ duration: 0.16, ease: "easeOut" }}
             onClick={(e) => e.stopPropagation()}
             ref={attachCard}
             {...dialogProps}
-            /* Same fixed-header / scrolling-body / fixed-action shape as
-               PerkDetailModal — see its comment. */
-            className="modal-card relative flex w-full max-w-sm flex-col overflow-hidden rounded-2xl border border-border bg-gradient-to-b from-surface to-background text-left shadow-2xl"
+            className="modal-card detail-card flex w-full flex-col overflow-hidden border border-border bg-surface text-left shadow-2xl"
           >
-            <div
-              aria-hidden
-              className={cn(
-                "pointer-events-none absolute -top-16 left-1/2 h-40 w-64 -translate-x-1/2 rounded-full blur-3xl",
-                roleColor.glow,
-              )}
-            />
-
-            <div className="relative shrink-0 px-6 pt-6 pb-4">
+            <div className="detail-heading relative shrink-0">
               <button
                 type="button"
                 onClick={onClose}
                 aria-label={t({ ru: "Закрыть", en: "Close" })}
-                className="absolute top-4 right-4 flex size-7 items-center justify-center rounded-full text-muted transition-colors hover:bg-surface-hover hover:text-foreground"
+                className="absolute top-2 right-2 flex size-10 items-center justify-center rounded-full text-muted transition-colors hover:bg-surface-hover hover:text-foreground"
               >
-                <X className="size-4" />
+                <X className="size-5" />
               </button>
 
-              <div className="flex items-center gap-3 pr-8">
-                <span
-                  className={cn(
-                    "relative shrink-0 rounded-xl ring-2 ring-offset-2 ring-offset-surface",
-                    roleColor.ring,
-                  )}
-                >
+              <div className="flex items-center gap-3 pr-9">
+                <span className="shrink-0 rounded-lg bg-background/70">
                   {/* eslint-disable-next-line @next/next/no-img-element -- next/image ignores basePath for unoptimized runtime src, see lib/asset-path.ts */}
                   <img
                     src={withBasePath(piece.icon)}
                     alt={piece.name[language]}
                     width={56}
                     height={56}
-                    className="size-14 rounded-xl icon-art object-cover"
+                    className="size-12 icon-art object-cover sm:size-14"
                   />
                 </span>
                 <div>
-                  <p className="font-semibold text-foreground">
+                  <p className="text-lg leading-tight font-semibold tracking-tight text-foreground">
                     {piece.name[language]}
                   </p>
-                  <p className="flex flex-wrap items-center gap-1.5 text-meta">
+                  <p className="mt-1 flex flex-wrap items-center gap-x-1.5 text-meta">
                     <span className={cn("font-medium", roleColor.text)}>
                       {t(KIND_LABEL[piece.kind])}
                     </span>
+                    {character && <span className="text-muted">· {getCharacterName(character, language)}</span>}
                     {itemType && (
                       <span className="text-muted">
                         ·{" "}
@@ -515,43 +500,7 @@ function LoadoutDetailModal({
               </div>
             </div>
 
-            {/* min-h-0 is what lets this actually scroll instead of
-                stretching the card — see PerkDetailModal. */}
-            <div className="modal-scroll relative min-h-0 flex-1 px-6">
-              {character && (
-                <div className="flex items-center gap-3 rounded-xl border border-border bg-surface/60 p-3">
-                  <span
-                    className={cn(
-                      "relative shrink-0 overflow-hidden rounded-full ring-2 ring-offset-2 ring-offset-surface",
-                      roleColor.ring,
-                    )}
-                  >
-                    {portrait ? (
-                      // eslint-disable-next-line @next/next/no-img-element -- next/image ignores basePath for unoptimized runtime src, see lib/asset-path.ts
-                      <img
-                        src={withBasePath(portrait)}
-                        alt={getCharacterName(character, language)}
-                        width={48}
-                        height={48}
-                        className="size-12 object-cover"
-                      />
-                    ) : (
-                      <span className="flex size-12 items-center justify-center bg-surface text-muted">
-                        ?
-                      </span>
-                    )}
-                  </span>
-                  <div>
-                    <p className="text-hint text-muted">
-                      {t({ ru: "Убийца", en: "Killer" })}
-                    </p>
-                    <p className="text-meta font-medium text-foreground">
-                      {getCharacterName(character, language)}
-                    </p>
-                  </div>
-                </div>
-              )}
-
+            <div className="modal-scroll min-h-0 flex-1">
               <LoadoutDescriptionPanel
                 key={`${piece.kind}:${piece.slug}`}
                 piece={piece}
@@ -562,11 +511,11 @@ function LoadoutDetailModal({
               <div className="h-6" aria-hidden />
             </div>
 
-            <div className="relative shrink-0 border-t border-border/60 bg-background/80 px-6 py-4 backdrop-blur-sm">
+            <div className="detail-actions flex shrink-0 flex-wrap items-center justify-between border-t border-border">
               <button
                 type="button"
                 onClick={() => onCopy(piece)}
-                className="flex w-full items-center justify-center gap-1.5 rounded-lg border border-border py-2 text-control font-medium text-muted transition-colors hover:border-accent/50 hover:bg-accent/10 hover:text-accent"
+                className="flex min-h-10 items-center gap-2 text-control font-medium text-foreground hover:underline"
               >
                 <Copy className="size-3.5" />
                 {t({ ru: "Копировать", en: "Copy" })}

@@ -167,7 +167,7 @@ export function VaultModal({
           initial={{ opacity: 0, scale: 0.97 }}
           animate={{ opacity: 1, scale: 1 }}
           exit={{ opacity: 0, scale: 0.97 }}
-          className="flex max-h-[85vh] w-full max-w-lg flex-col overflow-hidden rounded-2xl border border-border bg-background shadow-2xl"
+          className="modal-card library-dialog flex w-full max-w-2xl flex-col overflow-hidden rounded-2xl border border-border bg-background shadow-2xl"
         >
           <div className="flex items-center justify-between border-b border-border p-4">
             <h2 className="text-base font-bold">{t({ ru: "Мои билды", en: "My builds" })}</h2>

@@ -113,14 +113,9 @@ export const STYLE_PRESETS: readonly StylePreset[] = [
 
 const DEFAULT_STYLE = STYLE_PRESETS.find((p) => p.id === "roomy")!;
 
-const PREVIEW_BASE_ICON_PX = 34;
-const PREVIEW_BASE_NAME_MAX_WIDTH_PX = 56;
-const PREVIEW_BASE_CHARACTER_PX = 28;
-/** A floor under the aspect-ratio-derived height — a wide/short preset
- *  (e.g. "Roomy" at ~2.6:1) renders the preview box too short for two rows
- *  of icon+label to fit without overlapping. aspect-ratio still wins
- *  whenever it would make the box taller; this is only a minimum. */
-export const PREVIEW_MIN_HEIGHT_PX = 260;
+const PREVIEW_BASE_ICON_PX = 84;
+const PREVIEW_BASE_NAME_MAX_WIDTH_PX = 200;
+const PREVIEW_BASE_CHARACTER_PX = 48;
 
 const clamp = (value: number, min: number, max: number) =>
   Math.min(max, Math.max(min, value));
@@ -230,7 +225,7 @@ export function useObsOverlayOptions(open: boolean) {
      *  the real overlay uses so the two stay proportional. */
     iconPx: Math.round(PREVIEW_BASE_ICON_PX * (scale / 100)),
     characterPx: Math.round(PREVIEW_BASE_CHARACTER_PX * (characterScale / 100)),
-    nameMaxWidthPx: Math.round(PREVIEW_BASE_NAME_MAX_WIDTH_PX * (nameScale / 100)),
+    nameMaxWidthPx: Math.round(PREVIEW_BASE_NAME_MAX_WIDTH_PX * (scale / 100) * (nameScale / 100)),
 
     slotPositionAt: (index: number) =>
       (positions ?? DEFAULT_SLOT_POSITIONS)[index] ?? DEFAULT_SLOT_POSITIONS[index],

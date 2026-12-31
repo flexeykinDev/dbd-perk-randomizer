@@ -64,7 +64,7 @@ export function PresetsModal({
             onClick={(e) => e.stopPropagation()}
             ref={attachCard}
             {...dialogProps}
-            className="modal-card flex w-full max-w-lg flex-col overflow-hidden rounded-2xl border border-border bg-surface shadow-2xl"
+            className="modal-card library-dialog flex w-full max-w-2xl flex-col overflow-hidden rounded-2xl border border-border bg-surface shadow-2xl"
           >
             <div className="flex shrink-0 items-center justify-between gap-3 border-b border-border p-4">
               <div>
@@ -109,7 +109,7 @@ export function PresetsModal({
                       {preset.name[language]}
                     </p>
                     <p className="mt-0.5 text-hint text-muted">{preset.description[language]}</p>
-                    <div className="mt-2.5 flex items-center gap-2">
+                    <div className="preset-pieces mt-2.5 grid grid-cols-4 items-start gap-2">
                       {perks.map((perk) => (
                         <span key={perk.slug} className="flex min-w-0 flex-1 flex-col items-center gap-1">
                           {/* eslint-disable-next-line @next/next/no-img-element -- next/image ignores basePath for unoptimized runtime src, see lib/asset-path.ts */}
@@ -122,7 +122,7 @@ export function PresetsModal({
                             height={48}
                             className="icon-art size-11 rounded-lg object-cover"
                           />
-                          <span className="w-full truncate text-center text-hint leading-tight text-muted">
+                          <span className="w-full text-center text-hint leading-tight text-muted">
                             {perk.name[language]}
                           </span>
                         </span>

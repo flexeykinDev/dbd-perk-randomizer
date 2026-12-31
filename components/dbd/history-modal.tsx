@@ -99,7 +99,7 @@ export function HistoryModal({
               onClick={(e) => e.stopPropagation()}
             ref={attachCard}
             {...dialogProps}
-              className="modal-card flex w-full max-w-lg flex-col overflow-hidden rounded-2xl border border-border bg-surface shadow-2xl"
+              className="modal-card library-dialog flex w-full max-w-2xl flex-col overflow-hidden rounded-2xl border border-border bg-surface shadow-2xl"
             >
               <div className="flex items-center justify-between gap-3 border-b border-border p-4">
                 <div>
@@ -151,7 +151,7 @@ export function HistoryModal({
                       return (
                         <li
                           key={entry.id}
-                          className="flex items-center gap-3 rounded-xl border border-border bg-background/60 p-2.5"
+                          className="history-entry flex items-center gap-3 border-b border-border py-3"
                         >
                           <div className="flex shrink-0 -space-x-2">
                             {pieces.slice(0, 4).map((piece, i) => (
@@ -181,7 +181,7 @@ export function HistoryModal({
                                 · {entry.mode === "loadout" ? t({ ru: "Экипировка", en: "Loadout" }) : t({ ru: "Перки", en: "Perks" })}
                               </span>
                             </p>
-                            <p className="truncate text-hint text-muted">
+                            <p className="text-hint text-muted">
                               {pieces.map((p) => p.name[language]).join(", ")}
                             </p>
                           </div>
