@@ -47,14 +47,14 @@
   },
   "babysitter": {
     "description": "\"While you have a reputation for being self-centred, you risk it all to help those in need.\" Whenever you unhook another Survivor, you benefit from the following effect: The Aura of the Killer is revealed to you for 8 seconds. The unhooked Survivor benefits from the following effects instead for 20/25/30 seconds: Suppresses the creation of their Scratch Marks and Pools of Blood. Increases the strength of their Haste Status Effect by +10 %. \"I promised to keep you shitheads safe, and that's exactly what I plan on doing.\" — Steve Harrington",
-    "descriptionRuRaw": "Когда вы снимаете выжившего с крюка: он получает 10% эффекта \"Спешка\" на 20/25/30 сек.; он не оставляет пятна крови в течение 20/25/30 сек.; он не оставляет следы-трещины в течение 20/25/30 сек.; вы видите ауру убийцы на протяжении 8 сек. \"Спешка\" ускоряет движение убийц и выживших.",
     "descriptionRu": {
       "full": "Когда вы спасаете союзника с крюка, вы видите ауру убийцы 8 секунд. У спасённого на 20/25/30 секунд усиливается «Спешка» на 10%. Всё это время он не оставляет луж крови и следов-трещин.",
       "core": [
         "После спасения с крюка вы видите ауру убийцы **8 сек.**",
         "Спасённый получает **+10%** к «Спешке» и не оставляет следов и крови **20/25/30 сек.**"
       ]
-    }
+    },
+    "descriptionRuRaw": "Когда вы снимаете выжившего с крюка: он получает 10% эффекта \"Спешка\" на 20/25/30 сек.; он не оставляет пятна крови в течение 20/25/30 сек.; он не оставляет следы-трещины в течение 20/25/30 сек.; вы видите ауру убийцы на протяжении 8 сек. \"Спешка\" ускоряет движение убийц и выживших."
   },
   "background-player": {
     "description": "\"You are not usually the centre of attention and in some cases, this can be a good thing.\" Whenever the Killer picks up any other Survivor in the Dying State, Background Player activates for 10 seconds.While active, starting to run triggers the following effect: Grants a +50 % Haste Status Effect for 5 seconds. Background Player cannot be used while Exhausted.Background Player causes the Exhausted Status Effect for 30/25/20 seconds after use. \"You forget about me?\" — Renato Lyra",
@@ -70,7 +70,6 @@
   },
   "bardic-inspiration": {
     "description": "It's time to give your audience a show.Will you bring the house down or will you choke? Press the Active Ability button while standing and motionless to enter the Performance interaction that lasts up to 15 seconds and empowers other Survivors within 16 metres of your location. The empowering effect depends on the result of you rolling a d20 and lasts for 90 seconds after completing the Performance: 1: You scream, but without notifying the Killer. 2 - 10: Skill Checks grant +1 % Progression. 11 - 19: Skill Checks grant +2 % Progression. 20: Skill Checks grant +3 % Progression. Bardic Inspiration has a cool-down of 110/100/90 seconds after completing the Performance or cancelling it. \"Listen closely! I'm about to save your life!\" — Aestri",
-    "descriptionRuRaw": "Если вы бездействуете, нажмите Е, чтобы начать выступление, приободряя всех выживших в радиусе 16м. Максимальная продолжительность: 15 сек. Пока вы выступаете, остальные выжившие видят вашу ауру. Бросьте d20: 1 | Вы кричите, но ничего не происходит; 2-10 | Базовые проверки реакции дают +1% прогресса; 11-19 | Базовые проверки реакции дают +2% прогресса; 20 | Базовые проверки реакции дают +3% прогресса; Если вы завершите выступление, эффект сохраниться еще на 90 сек. Перезарядка: 110/100/90 сек..",
     "descriptionRu": {
       "full": "Стоя на месте, нажмите кнопку способности. Выступление длится до 15 секунд и усиливает других выживших в пределах 16 м. Бросок d20 определяет бонус к проверкам реакции на 90 секунд после выступления. На единице вы кричите без оповещения убийцы. На 2–10 бонус равен 1%, на 11–19 он равен 2%, на 20 он равен 3%. После завершения или отмены навык перезаряжается 110/100/90 секунд.",
       "core": [
@@ -78,11 +77,11 @@
         "Бросок d20 даёт **+1%** (2–10), **+2%** (11–19) или **+3%** (20). На единице вы только кричите.",
         "Перезарядка после выступления или отмены — **110/100/90 сек.**"
       ]
-    }
+    },
+    "descriptionRuRaw": "Если вы бездействуете, нажмите Е, чтобы начать выступление, приободряя всех выживших в радиусе 16м. Максимальная продолжительность: 15 сек. Пока вы выступаете, остальные выжившие видят вашу ауру. Бросьте d20: 1 | Вы кричите, но ничего не происходит; 2-10 | Базовые проверки реакции дают +1% прогресса; 11-19 | Базовые проверки реакции дают +2% прогресса; 20 | Базовые проверки реакции дают +3% прогресса; Если вы завершите выступление, эффект сохраниться еще на 90 сек. Перезарядка: 110/100/90 сек.."
   },
   "best-gift-ever": {
     "description": "Best Gift Ever starts the Trial with 4/5/6 Tokens:The first time you drop an Item of each type, spend 1 Token to cause the dropped item to be consumed by The Entity, and benefit from an effect based on the Item for the remainder of the Trial: Flashlights: Pallet-stunning the Killer also causes them to be blinded for 2 seconds. Fog Vials: fast-vaulting causes your Scratch Marks to disappear +50 % faster for 5 seconds. Keys: you can rummage each Chest+1 additional time. Maps: you see any auras that last for a duration, for +1 second longer. Med-Kits: healing a Survivor causes you to gain healing progress at 25 % speed. Toolboxes: you see auras of the 3 Generators that are closest together. \"If a demon enters this world in the flesh, a counterpoint must be appointed to stop it from becoming too powerful.\" — Jonathan Shaw",
-    "descriptionRuRaw": "В начале матча вы получаете 4/5/6 шт. жетонов. Роняя предмет каждого типа в первый раз, вы тратите один жетон, после чего упавший предмет поглощается. Эффект зависит от типа предмета: фонарик: оглушая убийцу, вы еще и ослепляете того на 2 сек.; флакон с туманом: в течение 5 сек. после быстрого преодоления препятствия ваши следы-трещины исчезают на 50% быстрее; ключ: вы получаете +1 к обыску любого сундука; карта: вы видите ауры дольше на 1 сек.; аптечка: занимаясь лечением другого выжившего, вы также получаете лечение со скоростью 25%; ящик с инструментами: вы видите ауры 3 генераторов, находящихся ближе всего друг к другу.",
     "descriptionRu": {
       "full": "Вы начинаете с 4/5/6 жетонами. Когда впервые бросаете предмет каждого типа, Сущность забирает его за 1 жетон. Бонус действует до конца матча. Фонарик ослепляет убийцу на 2 секунды при оглушении доской. Флакон тумана ускоряет исчезновение следов на 50% на 5 секунд после быстрого прыжка. Ключ даёт один дополнительный поиск в каждом сундуке. Карта продлевает временное чтение аур на секунду. Аптечка лечит вас со скоростью 25% при лечении другого. Ящик показывает ауры трёх ближайших друг к другу генераторов.",
       "core": [
@@ -90,7 +89,8 @@
         "Предмет исчезает, а бонус остаётся до конца матча. Его вид зависит от предмета.",
         "Фонарик даёт ослепление, флакон скрывает следы, ключ даёт повторный поиск. Карта продлевает чтение аур, аптечка лечит вас, ящик показывает генераторы."
       ]
-    }
+    },
+    "descriptionRuRaw": "В начале матча вы получаете 4/5/6 шт. жетонов. Роняя предмет каждого типа в первый раз, вы тратите один жетон, после чего упавший предмет поглощается. Эффект зависит от типа предмета: фонарик: оглушая убийцу, вы еще и ослепляете того на 2 сек.; флакон с туманом: в течение 5 сек. после быстрого преодоления препятствия ваши следы-трещины исчезают на 50% быстрее; ключ: вы получаете +1 к обыску любого сундука; карта: вы видите ауры дольше на 1 сек.; аптечка: занимаясь лечением другого выжившего, вы также получаете лечение со скоростью 25%; ящик с инструментами: вы видите ауры 3 генераторов, находящихся ближе всего друг к другу."
   },
   "better-together": {
     "description": "\"You seek justice and uncover the truth no matter what obstacle stands in your way.\" While repairing any Generator, you and the other Survivors benefit from the following primary effect: The Aura of that Generator is revealed to all Survivors and highlighted in yellow. Whenever the Killer downs another Survivor while you are repairing, you benefit from the following secondary effect: The Auras of all Survivors are revealed to you for 20/25/30 seconds. \"Let's burn that lab to the ground.\" — Nancy Wheeler",
@@ -110,7 +110,6 @@
   },
   "blood-pact": {
     "description": "It is as if a latent part of yourself has awakened.You feel like you can reach out beyond yourself for assistance. When either you or the Obsession become injured by any means, Blood Pact activates: Your Auras are constantly revealed to one another. Completing a Healing Action on the Obsession or having them complete one on yourself, grants both of you a 5/6/7 % Haste Status Effect. This effect lasts for as long as you both remain within 16 metres of one another. If you are the Obsession, getting Hooked will cause an another Survivor to become the Obsession. Reduces your chance of becoming the initial Obsession by reducing the default value by -100 %.The Killer can only be obsessed with one Survivor at a time.",
-    "descriptionRuRaw": "Пока убийца одержим не вами: когда вы или объект одержимости получаете ранение, вы видите ауры друг друга; если вы завершаете лечение объекта одержимости или он завершает лечить вас, пока вы остаетесь в пределах 16м друг от друга, вы оба получаете 5/6/7% эффекта \"Спешка\". Если убийца одержим вами и подвешивает вас на крюк, объектом одержимости становится другой выживший. В начале матча шанс, что убийца будет одержим вами, снижается. \"Спешка\" ускоряет движение убийц и выживших.",
     "descriptionRu": {
       "full": "Если вы или объект одержимости ранены, вы видите ауры друг друга. Когда один из вас заканчивает лечить другого, вы оба получаете «Спешку» 5/6/7%, пока находитесь в пределах 16 м друг от друга. Если объект одержимости вы, после подвешивания на крюк одержимость переходит к другому выжившему. Базовый шанс стать первым объектом одержимости снижен на 100%.",
       "core": [
@@ -118,7 +117,8 @@
         "После лечения друг друга вы оба получаете **5/6/7%** «Спешки», пока между вами не больше **16 м**.",
         "Если объект одержимости вы, на крюке этот статус переходит к другому выжившему."
       ]
-    }
+    },
+    "descriptionRuRaw": "Пока убийца одержим не вами: когда вы или объект одержимости получаете ранение, вы видите ауры друг друга; если вы завершаете лечение объекта одержимости или он завершает лечить вас, пока вы остаетесь в пределах 16м друг от друга, вы оба получаете 5/6/7% эффекта \"Спешка\". Если убийца одержим вами и подвешивает вас на крюк, объектом одержимости становится другой выживший. В начале матча шанс, что убийца будет одержим вами, снижается. \"Спешка\" ускоряет движение убийц и выживших."
   },
   "blood-rush": {
     "description": "\"Your mind and body are honed for great feats, allowing you to push through with extra effort when necessary.\" After being unhooked by any means, Blood Rush activates for 40/50/60 seconds.While active, press the Active Ability button to trigger the following effect: Instantly recover from an existing Exhausted Status Effect. Blood Rush does not cause the Exhausted Status Effect.Blood Rush is deactivated prematurely when performing a Conspicuous Action.Blood Rush deactivates after use and is disabled for the remainder of the Trial once the Exit Gates are powered. \"Just gotta... push through!\" — Renato Lyra",
@@ -206,7 +206,6 @@
   },
   "change-of-plan": {
     "description": "\"Rather than give in to danger, you recalculate and adjust your strategy.\" You start the Trial with 2 Tokens. While hiding inside a Locker and holding a non-event Toolbox, press Active Ability button to spend 1 Token and transform your Toolbox into a Med-Kit of the same rarity with a random add-on of the same rarity. The new Med-kit has 80/90/100 % of its charges. \"Oh my god, oh my god, oh my god, oh my god.\" — Dustin Henderson",
-    "descriptionRuRaw": "В начале матча вы получаете жетоны (2шт.). Пока вы прячетесь в шкафчике и держите в руках ящик с инструментами, не относящийся к событию, нажмите F, чтобы потратить 1 жетон и превратить ящик с инструментами и улучшения в аптечку той же редкости с 80/90/100% зарядов и случайными улучшениями той же редкости.",
     "descriptionRu": {
       "full": "В начале матча у вас 2 жетона. Спрячьтесь в шкафчике с обычным ящиком для инструментов и нажмите кнопку активной способности. За 1 жетон ящик превратится в аптечку той же редкости со случайным улучшением той же редкости и запасом зарядов 80/90/100%. Ящики событий не подходят.",
       "core": [
@@ -214,7 +213,8 @@
         "В шкафчике обменяйте ящик вне события и **1 жетон** на аптечку той же редкости.",
         "Аптечка получит случайное улучшение той же редкости и **80/90/100%** зарядов."
       ]
-    }
+    },
+    "descriptionRuRaw": "В начале матча вы получаете жетоны (2шт.). Пока вы прячетесь в шкафчике и держите в руках ящик с инструментами, не относящийся к событию, нажмите F, чтобы потратить 1 жетон и превратить ящик с инструментами и улучшения в аптечку той же редкости с 80/90/100% зарядов и случайными улучшениями той же редкости."
   },
   "chemical-trap": {
     "description": "\"In the Fog, an officer must adapt to the materials at hand.\" After repairing Generators for a total of 20 %, Chemical Trap activates: Press the Active Ability button while near a dropped Pallet to install a Trap, which stays active for 40/50/60 seconds. When the Killer breaks the Trapped Pallet, its Trap explodes, spraying the Killer with a chemical compound: Causes the Killer to suffer from a -50 % Hindered Status Effect for 4 seconds. Chemical Trap deactivates after triggering successfully or once the timer runs out. The Auras of Trapped Pallets are revealed to all Survivors in yellow. \"How do we kill it, Ash?\" — Ellen Ripley",
@@ -313,7 +313,6 @@
   },
   "diversion": {
     "description": "After staying in the Terror Radius without being chased for 30/25/20 seconds, Diversion activates.While active, press the Active Ability button while crouched and motionless to throw a pebble in the direction you are facing: Creates a distraction for the Killer at its landing location 20 metres away: Triggers a Loud Noise Notification. Creates fake Scratch Marks. Diversion deactivates after use. \"There's what is easy and then there's what is right. If you confuse the two, there's no telling what you become.\" — Adam Francis",
-    "descriptionRuRaw": "Когда вы в течение 30/25/20 сек., пригнувшись и бездействуя, прячетесь в радиусе террора убийцы, используйте Е, чтобы бросить камешек 20м, который: привлечет внимание убийцы; оставит следы-трещины.",
     "descriptionRu": {
       "full": "Проведите 30/25/20 секунд в радиусе террора вне погони. Присядьте, остановитесь и нажмите кнопку активной способности. Камешек пролетит 20 м в направлении взгляда. В месте падения появятся ложные следы-трещины, а убийца получит уведомление о шуме. После броска навык отключается.",
       "core": [
@@ -321,7 +320,8 @@
         "Присядьте и нажмите кнопку способности, стоя на месте.",
         "В **20 м** перед вами появятся ложные следы и уведомление о шуме."
       ]
-    }
+    },
+    "descriptionRuRaw": "Когда вы в течение 30/25/20 сек., пригнувшись и бездействуя, прячетесь в радиусе террора убийцы, используйте Е, чтобы бросить камешек 20м, который: привлечет внимание убийцы; оставит следы-трещины."
   },
   "do-no-harm": {
     "description": "\"Helping those in need comes easily, no matter how dire things get.\" When healing another Survivor, depending on their accumulated Hook Stages, you benefit from the following effects: Increases your Altruistic Healing speed by 30/35/40 % per Hook Stage. Increases the Progression bonus of Great Healing Skill Checks by +3 %. Increases the odds of triggering a Skill Check by +5 %. \"Look at me. My name's Orela, and I'm gonna make sure you're all right.\" — Orela Rose",
@@ -350,7 +350,6 @@
   },
   "dramaturgy": {
     "description": "\"When people bring you on to their project, they do so because of the unexpected magic you bring to your performance.\" Whenever you are at full health, Dramaturgy activates.While active, press the Active Ability button while running to run with knees high for 0.5 seconds before benefitting from the following primary effect: Grants a +25 Haste Status Effect for 2 seconds. Afterwards, Dramaturgy triggers any one of the following secondary effects, but never the same one twice in a row: Grants a second instance of the primary Haste Status Effect. Inflicts the Exposed Status Effect for 12 seconds. Causes you to scream. Grants a randomly selected Rare Item pre-equipped with a random selection of Add-ons. This causes you to automatically drop any previously held Item. Dramaturgy cannot be used while Exhausted.Dramaturgy causes the Exhausted Status Effect for 60/50/40 seconds. \"Take the part. It's a good movie, he says. What's the worst that can happen?\" — Nicolas Cage",
-    "descriptionRuRaw": "Если вы здоровы и бежите, нажмите Е, чтобы: получить 25% эффекта \"Спешка\" на 2 сек.; получить эффект \"Усталость\" на 60/50/40 сек.. Затем происходит одно из случайных событий: вы получаете 25% эффекта \"Спешка\" на 2 сек.; вы получаете эффект \"Уязвимость\" на 12 сек.; вы получаете случайный редкий предмет со случайными улучшениями; вы кричите, но ничего не происходит. Один и тот же эффект не может произойти два раза подряд. \"Спешка\" ускоряет движение убийц и выживших. Усталые выжившие не могут использовать навыки, которые вызывают \"Усталость\". Уязвимые выжившие получают смертельные ранения от базовых атак, даже если полностью здоровы.",
     "descriptionRu": {
       "full": "Когда вы здоровы, нажмите кнопку активной способности на бегу. Через 0,5 секунды вы получите 25% «Спешки» на 2 секунды. Затем случайно сработает один из эффектов. Вы можете повторно получить «Спешку», стать уязвимым на 12 секунд, закричать или получить редкий предмет со случайными улучшениями, выронив прежний. Один и тот же эффект не выпадает дважды подряд. Навык вызывает «Усталость» на 60/50/40 секунд и недоступен при ней.",
       "core": [
@@ -358,7 +357,8 @@
         "Затем случайно получите ещё один рывок, «Уязвимость» на **12 сек.**, крик или редкий предмет взамен текущего.",
         "«Усталость» на **60/50/40 сек.** блокирует навык."
       ]
-    }
+    },
+    "descriptionRuRaw": "Если вы здоровы и бежите, нажмите Е, чтобы: получить 25% эффекта \"Спешка\" на 2 сек.; получить эффект \"Усталость\" на 60/50/40 сек.. Затем происходит одно из случайных событий: вы получаете 25% эффекта \"Спешка\" на 2 сек.; вы получаете эффект \"Уязвимость\" на 12 сек.; вы получаете случайный редкий предмет со случайными улучшениями; вы кричите, но ничего не происходит. Один и тот же эффект не может произойти два раза подряд. \"Спешка\" ускоряет движение убийц и выживших. Усталые выжившие не могут использовать навыки, которые вызывают \"Усталость\". Уязвимые выжившие получают смертельные ранения от базовых атак, даже если полностью здоровы."
   },
   "duty-of-care": {
     "description": "\"You live by a code of conduct every day of your life, and are all the better for it.\" While healthy, taking a Protection Hit causes all other Survivors within 12 metres of your location to benefit from the following effect: Grants them a +25 % Haste Status Effect for 4/5/6 seconds. \"Don't worry about me. I've got a knack for bouncing back.\" — Orela Rose",
@@ -517,14 +517,14 @@
   },
   "leader": {
     "description": "\"You are able to organise a team to cooperate more efficiently.\" All other Survivors within 10 metres of your location benefit from the following effect: Increases their Action speeds for Cleansing, Gate-Opening, Healing, Sabotaging, Unhooking, and Unlocking by 20/25/30 %. This effect lingers for 15 seconds after leaving its Area of Effect. Survivors can only be affected by one instance of Leader at a time.",
-    "descriptionRuRaw": "В радиусе 10м от вас другие выжившие: очищают тотемы на 20/25/30% быстрее; лечат на 20/25/30% быстрее; открывают ворота на 20/25/30% быстрее; ломают крючья на 20/25/30% быстрее; снимают товарищей с крюков на 20/25/30% быстрее; открывают сундуки на 20/25/30% быстрее; Когда они отходят от вас, эффект сохраняется еще 20 сек.",
     "descriptionRu": {
       "full": "Союзники в радиусе 10 м на 20/25/30% быстрее лечат, очищают тотемы, открывают сундуки и ворота, ломают крюки и спасают с них. Покинув зону, они сохраняют бонус ещё 20 секунд.",
       "core": [
         "В радиусе **10 м** союзники на **20/25/30%** быстрее лечат, очищают тотемы, открывают сундуки и ворота, ломают крюки и спасают с них.",
         "За пределами зоны бонус действует ещё **20 сек.**"
       ]
-    }
+    },
+    "descriptionRuRaw": "В радиусе 10м от вас другие выжившие: очищают тотемы на 20/25/30% быстрее; лечат на 20/25/30% быстрее; открывают ворота на 20/25/30% быстрее; ломают крючья на 20/25/30% быстрее; снимают товарищей с крюков на 20/25/30% быстрее; открывают сундуки на 20/25/30% быстрее; Когда они отходят от вас, эффект сохраняется еще 20 сек."
   },
   "left-behind": {
     "description": "\"You will get the job done... no matter the cost.\" Once you are the Last Survivor Standing, Left Behind activates: The Aura of the Hatch is revealed to you within 24/28/32 metres. \"I'm not horse-shittin' around. I'm doing this alone!\" — Bill Overbeck",
@@ -603,7 +603,6 @@
   },
   "one-two-three-four": {
     "description": "\"A steady beat makes for steady work.\" While standing and idle, press the Active Ability button to start a Performance: Lasts for up to 15 seconds. Empowers Survivors within 16 metres of your location. Triggers continuous Skill Checks. After successfully completing the Performance, empowered Survivors performing Healing or Repairing actions benefit from the following effect for 90 seconds: Increases the chances of triggering Skill Checks by +20 %. One-Two-Three-Four! has a cool-down of 110/100/90 seconds after cancelling or completing the Performance. \"We are loud! We are heavy! WE ARE AXEKICK!\" — Vee Boonyasak",
-    "descriptionRuRaw": "При бездействии нажмите F, чтобы начать представление и приободрить всех выживших в радиусе 16м на 15 сек. Пока вы выступаете, остальные выжившие видят вашу ауру. В это время вы проходите особые проверки реакции. При лечении или починке базовые проверки реакции появляются на 20% чаще. Если вы успешно завершите представление, его эффект сохранится на 90 сек. Перезарядка: 110/100/90 сек..",
     "descriptionRu": {
       "full": "Стоя на месте, нажмите кнопку активной способности. Выступление длится до 15 секунд и сопровождается непрерывными проверками реакции. При успешном завершении выжившие в радиусе 16 м на 90 секунд получают повышенный на 20% шанс проверок реакции при лечении и ремонте. Перезарядка после отмены или завершения длится 110/100/90 секунд.",
       "core": [
@@ -611,7 +610,8 @@
         "У выживших в радиусе **16 м** шанс проверок при лечении и ремонте выше на **20%** в течение **90 сек.**",
         "Перезарядка — **110/100/90 сек.**"
       ]
-    }
+    },
+    "descriptionRuRaw": "При бездействии нажмите F, чтобы начать представление и приободрить всех выживших в радиусе 16м на 15 сек. Пока вы выступаете, остальные выжившие видят вашу ауру. В это время вы проходите особые проверки реакции. При лечении или починке базовые проверки реакции появляются на 20% чаще. Если вы успешно завершите представление, его эффект сохранится на 90 сек. Перезарядка: 110/100/90 сек.."
   },
   "open-handed": {
     "description": "\"Strengthens the potential in your and your team's Aura-reading abilities.\" All Survivors benefit from the following permanent effect: Increases the radius of all Aura-reading abilities by 8/12/16 metres. Open-Handed only affects Auras that emanate from the Survivor causing them.Survivors can only be affected by one instance of Open-Handed at a time. \"Paying attention is what kept me alive through the years. That, and my good looks of course.\" — Ace Visconti",
@@ -643,7 +643,6 @@
   },
   "plot-twist": {
     "description": "\"Big moments are vital, but you know that sometimes an understated read can be just as powerful.\" Whenever you are in the Injured State, Plot Twist activates.While active, press the Active Ability button while crouching and stationary to trigger the following primary effects: Silently enter the Dying State without notifying the Killer. Suppresses your Grunts of Pain and the creation of Pools of Blood. Unlocks the Self-Recovery ability, allowing you to fully recover from the Dying State: Increases the Recovery speed by +25 %. After self-recovering from the Dying State, you benefit from the following secondary effects: Instantly heals you to full health. Grants a +50 % Haste Status Effect for 2/3/4 seconds. Plot Twist is disabled after recovering by any means, but can be reactivated once more upon powering the Exit Gates. \"I think you'll find this shooting location... captivating.\" — Pauline Stamper",
-    "descriptionRuRaw": "Если вы ранены, пригнулись и бездействуете, нажмите F, чтобы бесшумно получить смертельное ранение. Получив смертельное ранение таким образом, вы один раз за матч: не стонете от боли; Не оставляете лужи крови; восстанавливаетесь на 25% быстрее; можете восстановиться полностью. Восстановившись таким образом, вы: получаете 50% эффекта \"Спешка\" на 2/3/4 сек.; мгновенно восстанавливаете здоровье. Способность снова становится доступна по завершении ремонта всех генераторов. \"Спешка\" ускоряет движение убийц и выживших.",
     "descriptionRu": {
       "full": "Если ранены, присядьте, остановитесь и нажмите кнопку активной способности. Вы бесшумно упадёте, не оставляя крови и не издавая стонов. Вы можете самостоятельно встать, а скорость восстановления повышается на 25%. Если встанете сами, вы полностью исцелитесь и получите 50% «Спешки» на 2/3/4 секунды. После подъёма любым способом навык отключается. Подача питания на ворота позволяет применить его ещё раз.",
       "core": [
@@ -651,7 +650,8 @@
         "Восстановление быстрее на **25%**. Встаньте сами для полного лечения и **50%** «Спешки» на **2/3/4 сек.**",
         "После подъёма повторное применение возможно с подачей питания на ворота."
       ]
-    }
+    },
+    "descriptionRuRaw": "Если вы ранены, пригнулись и бездействуете, нажмите F, чтобы бесшумно получить смертельное ранение. Получив смертельное ранение таким образом, вы один раз за матч: не стонете от боли; Не оставляете лужи крови; восстанавливаетесь на 25% быстрее; можете восстановиться полностью. Восстановившись таким образом, вы: получаете 50% эффекта \"Спешка\" на 2/3/4 сек.; мгновенно восстанавливаете здоровье. Способность снова становится доступна по завершении ремонта всех генераторов. \"Спешка\" ускоряет движение убийц и выживших."
   },
   "plunderer-s-instinct": {
     "description": "Unlocks potential in your Aura-reading ability: The Auras of the following objects are revealed to you: Closed Chests located in the environment. Items sitting inside opened Chests. Items dropped in the environment. Increases the chances of finding rarer Items inside Chests by +50 %. Increases the unlocking speed of Chests by 150/175/200 %. \"The pioneers used to loot these babies for hours.\" — Aizeyu, The Lost Tapes",
@@ -726,14 +726,14 @@
   },
   "resilience": {
     "description": "\"You are motivated in dire situations.\" Whenever you are in the Injured State, Resilience activates: Increases the Action speeds for the following interactions by 7/8/9 %: Blessing or Cleansing Totems. Healing yourself or other Survivors. Opening Exit Gates. Repairing Generators. Sabotaging Hooks. Searching Chests. Unhooking other Survivors. Vaulting Windows. \"Focus, even in these desperate times.\"",
-    "descriptionRuRaw": "Когда вы ранены: благословление и очистка тотемов ускоряются на 7/8/9%; лечение ускоряется на 7/8/9%; скорость открытия ворот увеличивается на 7/8/9%; скорость починки увеличивается на 7/8/9%; вы ломаете крюки на 7/8/9% быстрее; вы снимаете выживших с крюка на 7/8/9% быстрее; вы открываете сундуки на 7/8/9% быстрее; вы прыгаете на 7/8/9% быстрее;",
     "descriptionRu": {
       "full": "Пока вы ранены, вы на 7/8/9% быстрее чините генераторы, лечите себя и союзников, благословляете и очищаете тотемы, открываете ворота и сундуки, ломаете крюки, спасаете с них и перелезаете через окна.",
       "core": [
         "Пока вы ранены, скорость ряда действий выше на **7/8/9%**.",
         "Бонус действует на ремонт, лечение, тотемы, ворота, сундуки, саботаж, спасение с крюка и прыжки через окна."
       ]
-    }
+    },
+    "descriptionRuRaw": "Когда вы ранены: благословление и очистка тотемов ускоряются на 7/8/9%; лечение ускоряется на 7/8/9%; скорость открытия ворот увеличивается на 7/8/9%; скорость починки увеличивается на 7/8/9%; вы ломаете крюки на 7/8/9% быстрее; вы снимаете выживших с крюка на 7/8/9% быстрее; вы открываете сундуки на 7/8/9% быстрее; вы прыгаете на 7/8/9% быстрее;"
   },
   "resurgence": {
     "description": "\"You have come back from near impossible odds... and you will do it again.\" After you are unhooked by any means, Resurgence triggers the following effect: Grants you 50/60/70 % of Healing progression. \"It's my turn, bitch!\" — Jill Valentine",
@@ -833,14 +833,14 @@
   },
   "stake-out": {
     "description": "\"Getting close to the Killer fills you with determination.\" Staying in the Terror Radius and within 24 metres of the Killer without being chased grants +1 Token every 15 seconds, up to a maximum of 2/3/4 Tokens.While performing a skilful interaction that can trigger Skill Checks, you benefit from the following effects: Replaces regular Skill Checks with special Skill Checks. These Skill Checks grant +4 % more progress on success. Succeeding or missing a special Skill Check consumes -1 Token. \"I had you, I had you on your knees. You're runnin' scared because we had you. We're gonna close this case!\" — Detective David Tapp",
-    "descriptionRuRaw": "Прячась в течение 15 сек. в пределах 24 м от убийцы и находясь в его радиусе террора, вы получаете 1 шт. жетонов (макс. 2/3/4 шт.). Если у вас есть хотя бы 1шт. жетонов, базовые проверки реакции, заменяются особыми проверками: При успешной особой проверке реакции вы получаете дополнительно 4% к прогрессу; При провале особой проверки реакции вы дополнительно теряете 4% прогресса.[1]. Независимо от результатов особой проверки реакции вы теряете 1 шт. жетонов",
     "descriptionRu": {
       "full": "Оставайтесь в радиусе террора не дальше 24 м от убийцы вне погони. Каждые 15 секунд вы получаете жетон, максимум 2/3/4. Пока есть жетоны, вместо обычных проверок реакции появляются особые. Успех даёт 4% дополнительного прогресса. При любом результате расходуется жетон.",
       "core": [
         "В радиусе террора до **24 м** от убийцы вне погони вы получаете **1 жетон** каждые **15 сек.** Максимум **2/3/4**.",
         "Особая проверка тратит жетон даже при ошибке. Успех даёт **+4%** прогресса."
       ]
-    }
+    },
+    "descriptionRuRaw": "Прячась в течение 15 сек. в пределах 24 м от убийцы и находясь в его радиусе террора, вы получаете 1 шт. жетонов (макс. 2/3/4 шт.). Если у вас есть хотя бы 1шт. жетонов, базовые проверки реакции, заменяются особыми проверками: При успешной особой проверке реакции вы получаете дополнительно 4% к прогрессу; При провале особой проверки реакции вы дополнительно теряете 4% прогресса.[1]. Независимо от результатов особой проверки реакции вы теряете 1 шт. жетонов"
   },
   "still-sight": {
     "description": "\"A clear mind and calm temperament will always find the means of their escape.\" After standing still for 4/3/2 seconds, Still Sight activates: The following Auras are revealed to you within 24 meters: Killer Chests Generators Still Sight deactivates once you start moving again. \"Breathe in. Breathe out. Now open your eyes.\" — Baermar",
@@ -1161,14 +1161,14 @@
   },
   "gaining-steam": {
     "description": "While within 16 metres of a completed Generator, you benefit from the following effect: Grants a +5 % Haste Status Effect. This effect lingers for 1/3/5 second(s). \"I need a pick-me-up.\" — The Lost Tapes: Branson",
-    "descriptionRuRaw": "Находясь в пределах 16м от починенного генератора, вы получаете 5% эффекта \"Спешка\". Когда вы отходите, эффект сохраняется еще 1/3/5 сек. \"Спешка\" ускоряет движение убийц и выживших.",
     "descriptionRu": {
       "full": "В радиусе 16 м от полностью отремонтированного генератора вы получаете «Спешку» 5%. За пределами этой зоны эффект сохраняется ещё 1/3/5 секунд.",
       "core": [
         "Рядом с готовым генератором (до **16 м**) вы получаете **5%** «Спешки».",
         "После выхода из зоны эффект длится ещё **1/3/5 сек.**"
       ]
-    }
+    },
+    "descriptionRuRaw": "Находясь в пределах 16м от починенного генератора, вы получаете 5% эффекта \"Спешка\". Когда вы отходите, эффект сохраняется еще 1/3/5 сек. \"Спешка\" ускоряет движение убийц и выживших."
   },
   "game-afoot": {
     "description": "\"First you pick your prey, then you pick it apart.\" Whenever you hit the Survivor with currently the highest cumulative Chase time with a Basic Attack, Game Afoot triggers its primary effect: Causes the Obsession Status to transfer to that Survivor. While chasing the Obsession, performing the Break or Damage action causes Game Afoot to trigger its secondary effect: Grants a +10 % Haste Status Effect for 8/9/10 seconds. You can only be obsessed with one Survivor at a time. \"This one might actually be a challenge...\" — Sonhadores Sombrios, Issue #3",
@@ -1216,7 +1216,6 @@
   },
   "hex-eye-for-an-eye": {
     "description": "Anytime you are stunned or blinded by any Survivor a total of 4/3/2 times, and if there is not yet a Hex Totem already associated with Hex: Eye for an Eye and there is at least one Dull Totem remaining in the Trial Grounds, Hex: Eye for an Eye activates on a random Totem: Blinds all Survivors who stun or blind you for 1.5 seconds. This does not affect carried Survivors. The Hex Effects persist until the Hex Totem is either blessed or cleansed by a Survivor, disabling it for the remainder of the Trial. \"When in doubt, hit ‘em with the highbeams!\" — The Lost Tapes: Cameron",
-    "descriptionRuRaw": "Если этот тотем тусклый, то он загорается, когда выживший ослепляет или оглушает вас 4/3/2 раза раз. Когда вас ослепляет или оглушает выживший, которого вы не переносите, он слепнет на 1.5 сек.",
     "descriptionRu": {
       "full": "После 4/3/2 оглушений или ослеплений порча зажигается на случайном тусклом тотеме, если он есть и порча ещё не активна. Выжившие, которые оглушают или ослепляют вас, слепнут на 1,5 секунды. Эффект не действует на выжившего у вас на плече. Очищение или благословение тотема отключает порчу до конца матча.",
       "core": [
@@ -1224,7 +1223,8 @@
         "Пока порча активна, оглушивший или ослепивший вас выживший слепнет на **1,5 сек.**",
         "На выжившего у вас на плече эффект не действует."
       ]
-    }
+    },
+    "descriptionRuRaw": "Если этот тотем тусклый, то он загорается, когда выживший ослепляет или оглушает вас 4/3/2 раза раз. Когда вас ослепляет или оглушает выживший, которого вы не переносите, он слепнет на 1.5 сек."
   },
   "hex-face-the-darkness": {
     "description": "\"You make an example of one of your victims, forcing their allies to become awed by your power.\" If there is still a Dull Totem in the environment, Hex: Face the Darkness lights a Hex Totem after injuring a Survivor by any means, cursing them with its Hex Effects.While cursed, the following effects trigger once every 35/30/25 seconds on all other Survivors outside of the Terror Radius: Causes them to scream. Their Auras are revealed to you for 2 seconds. Hex: Face the Darkness is deactivated once the Cursed Survivor either returns to Healthy or enters the Dying State by any means, extinguishing the Hex Totem.The Hex Effects persist until the Hex Totem is either blessed or cleansed by a Survivor, disabling it for the remainder of the Trial. \"I shall make an example of one. These mewling worms will never know peace.\" — Tarhos Kovács",
@@ -1351,14 +1351,14 @@
   },
   "kill-spree": {
     "description": "When all Survivors have reached the second Hook Stage and all Generators have been completed, you can kill Survivors.While killing a Survivor, Exit Gate Switches are blocked by The Entity and for 12/18/20 seconds after.\"He’s killing them, one by one by one like cows.\" — Cat Lady",
-    "descriptionRuRaw": "Вы можете убивать выживших, если у всех оставшихся есть 2 стадии крюка, а все генераторы починены. Когда вы убиваете выжившего, оба рубильника ворот блокируются. Эффект сохраняется еще 12/16/20 сек. после завершения убийства выжившего.",
     "descriptionRu": {
       "full": "Когда все генераторы отремонтированы и каждый оставшийся выживший достиг второй стадии крюка, вы можете убивать выживших. Сущность блокирует рубильники ворот на время убийства и ещё на 12/18/20 секунд после него.",
       "core": [
         "Можно убивать, когда все генераторы готовы и все оставшиеся выжившие достигли **второй стадии крюка**.",
         "Рубильники ворот заблокированы во время убийства и ещё **12/18/20 сек.** после него."
       ]
-    }
+    },
+    "descriptionRuRaw": "Вы можете убивать выживших, если у всех оставшихся есть 2 стадии крюка, а все генераторы починены. Когда вы убиваете выжившего, оба рубильника ворот блокируются. Эффект сохраняется еще 12/16/20 сек. после завершения убийства выжившего."
   },
   "knock-out": {
     "description": "\"The trauma caused by your brutal attacks makes crying for help painfully difficult.\" Whenever a Survivor moves farther than 10 metres from a Pallet within 6 seconds of dropping it and without the Pallet being destroyed, Knock Out triggers its effect: Causes them to suffer from a -20 % Hindered Status Effect for 2/3/4 seconds. This ends early if the Pallet is broken. \"Oh, that gun's no good. The old way... with a sledge! You see, that way's better. They die better that way.\" — Nubbins Sawyer",
@@ -1459,14 +1459,14 @@
   },
   "one-track-mind": {
     "description": "When you hook any Survivors that is not the Obsession, the following effects apply to the Obsession: Their Aura is revealed for 6/8/10 seconds. They suffer from the Exposed Status Effect for 20 seconds. When you hook the Obsession, the following effects apply to a random Survivor: Causes the Survivor to scream and reveal their location to the Killer. They become the new Obsession. You can only be obsessed with one Survivor at a time. \"Go mess with somebody else!\" — The Lost Tapes: Ty",
-    "descriptionRuRaw": "Когда вы вешаете на крюк выжившего, которым не одержимы: объект одержимости получает эффект \"Уязвимость\" на 20 сек.; вы видите его ауру в течение 6/8/10 сек. Когда вы вешаете объект одержимости на крюк, другой выживший: кричит, оповещая вас; становится объектом одержимости. Уязвимые выжившие получают смертельные ранения от базовых атак, даже если полностью здоровы.",
     "descriptionRu": {
       "full": "Повесьте на крюк выжившего, который не является объектом одержимости. Вы увидите ауру объекта одержимости на 6/8/10 секунд, а он получит «Уязвимость» на 20 секунд. Если вы повесите сам объект одержимости, случайный выживший закричит, выдаст своё местоположение и станет новым объектом одержимости.",
       "core": [
         "Если на крюке не объект одержимости, вы видите ауру объекта **6/8/10 сек.** Он получает «Уязвимость» на **20 сек.**",
         "Если повесить сам объект одержимости, случайный выживший закричит и станет новым объектом одержимости."
       ]
-    }
+    },
+    "descriptionRuRaw": "Когда вы вешаете на крюк выжившего, которым не одержимы: объект одержимости получает эффект \"Уязвимость\" на 20 сек.; вы видите его ауру в течение 6/8/10 сек. Когда вы вешаете объект одержимости на крюк, другой выживший: кричит, оповещая вас; становится объектом одержимости. Уязвимые выжившие получают смертельные ранения от базовых атак, даже если полностью здоровы."
   },
   "oppression": {
     "description": "\"Life has been difficult for you, so you will make it difficult for others.\" Performing the Damage Generator action on a Generator triggers the following effects: Randomly selects up to 4 additional Generators that will also start regressing. Triggers a difficult Skill Check for all Survivors currently repairing them. Oppression has a cool-down of 45/40/35 seconds. \"Damn them as they would damn us.\" — Charlotte Deshayes",
