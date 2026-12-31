@@ -73,7 +73,7 @@ import { ToggleSwitch } from "./toggle-switch";
 import {
   type ShareCardPiece,
 } from "./share-card";
-import { ObsOverlayModal } from "./obs-overlay-modal";
+import dynamic from "next/dynamic";
 import { CharacterPickerModal } from "./character-picker-modal";
 import { playSound, setSoundSurface } from "@/lib/sound";
 import { RitualStage } from "./ritual-stage";
@@ -142,6 +142,8 @@ export function RandomizerBoard() {
   const [historyModalOpen, setHistoryModalOpen] = useState(false);
   const [presetsModalOpen, setPresetsModalOpen] = useState(false);
   const [vaultModalOpen, setVaultModalOpen] = useState(false);
+  // Keep the editor mounted after its first use to preserve unsaved settings.
+  const [editorLoaded, setEditorLoaded] = useState(false);
   const [obsModalOpen, setObsModalOpen] = useState(false);
   const [statsVersion, setStatsVersion] = useState(0);
   /* The Daily Challenge streak. Local only, by design — see the privacy
@@ -1283,7 +1285,10 @@ export function RandomizerBoard() {
           seed={seed}
           dailyStreak={dailyStreak.streak}
           onOpenPool={openExcludePanel}
-          onOpenObs={() => setObsModalOpen(true)}
+          onOpenObs={() => {
+            setEditorLoaded(true);
+            setObsModalOpen(true);
+          }}
           onOpenStats={() => setStatsModalOpen(true)}
           onOpenHistory={() => setHistoryModalOpen(true)}
           onOpenPresets={() => setPresetsModalOpen(true)}
@@ -1810,7 +1815,7 @@ export function RandomizerBoard() {
         version={statsVersion}
       />
 
-      <ObsOverlayModal
+      {editorLoaded && <ObsOverlayModal
         open={obsModalOpen}
         onClose={() => setObsModalOpen(false)}
         perks={perks}
@@ -1823,7 +1828,7 @@ export function RandomizerBoard() {
         onPieceVisibilityChange={settings.setPieceVisibility}
         twitch={twitch}
         hold={obsHold}
-      />
+      />}
 
       <CharacterPickerModal
         key={`char-picker-${mode !== "perks" && role === "killer" ? "killer-loadout" : role}`}
@@ -1840,3 +1845,5 @@ export function RandomizerBoard() {
     </div>
   );
 }
+
+const ObsOverlayModal = dynamic(() => import("./obs-overlay-modal").then(m => m.ObsOverlayModal));

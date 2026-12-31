@@ -4,18 +4,20 @@ import { useEffect } from "react";
 import { MotionConfig } from "framer-motion";
 import { VideoEmbed } from "@/components/video-embed";
 import { RandomizerBoard } from "@/components/dbd/randomizer-board";
-import { ObsOverlay } from "@/components/dbd/obs-overlay";
+import dynamic from "next/dynamic";
 import version from "@/data/game-version.json";
 import { perksMeta } from "@/lib/perks";
 import { useLanguage, useT } from "@/lib/i18n";
 import { useIsObsMode } from "@/lib/use-obs-mode";
 import { useIsEmbedMode } from "@/lib/use-embed-mode";
 import { useIsStreamMode } from "@/lib/use-stream-mode";
-import { EmbedView } from "@/components/dbd/embed-view";
-import { StreamView } from "@/components/dbd/stream-view";
 import { registerServiceWorker } from "@/lib/register-sw";
 import { printConsoleBranding } from "@/lib/console-branding";
 import { currentTrailer } from "@/lib/trailer";
+
+const ObsOverlay = dynamic(() => import("@/components/dbd/obs-overlay").then(m => m.ObsOverlay));
+const EmbedView = dynamic(() => import("@/components/dbd/embed-view").then(m => m.EmbedView));
+const StreamView = dynamic(() => import("@/components/dbd/stream-view").then(m => m.StreamView));
 
 export function RandomizerContent() {
   const t = useT();
