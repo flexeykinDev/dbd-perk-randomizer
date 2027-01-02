@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Dices, Skull, BarChart3 } from "lucide-react";
+import { Dices, Skull, BarChart3, Footprints } from "lucide-react";
 import {
   getAvailablePool,
   getCharactersForRole,
@@ -293,7 +293,8 @@ export function RandomizerBoard() {
     rerollSlot,
     sharedBuild,
     sharedLoadoutPieces,
-    nonce,
+    perkNonce,
+    loadoutNonce,
     clearSlotOverrides,
     rerollAll,
     rerollPerks,
@@ -474,14 +475,14 @@ export function RandomizerBoard() {
   const lastRecordedKey = useRef<string>("");
   useEffect(() => {
     if (!mounted || perks.length === 0) return;
-    const key = `${role}:${nonce}:${activeSeed ?? ""}:${sharedBuild ? "shared" : "rolled"}`;
+    const key = `${role}:${perkNonce}:${activeSeed ?? ""}:${sharedBuild ? "shared" : "rolled"}`;
     if (sharedBuild) return; // viewing someone else's shared build isn't "your" roll
     if (lastRecordedKey.current === key) return;
     lastRecordedKey.current = key;
     recordRoll(role, perks);
     recordHistoryEntry({ mode: "perks", role, keys: perks.map((p) => p.slug) });
     setStatsVersion((v) => v + 1);
-  }, [perks, role, nonce, mounted, activeSeed, sharedBuild]);
+  }, [perks, role, perkNonce, mounted, activeSeed, sharedBuild]);
 
   // Loadout counterpart of the perks-recording effect above — same
   // dedup-by-key and "don't record someone else's shared/history build"
@@ -491,7 +492,7 @@ export function RandomizerBoard() {
   const lastRecordedLoadoutKey = useRef<string>("");
   useEffect(() => {
     if (!mounted || loadoutPieces.length === 0) return;
-    const key = `${role}:${nonce}:${activeSeed ?? ""}:${sharedLoadoutPieces ? "shared" : "rolled"}`;
+    const key = `${role}:${loadoutNonce}:${activeSeed ?? ""}:${sharedLoadoutPieces ? "shared" : "rolled"}`;
     if (sharedLoadoutPieces) return;
     if (lastRecordedLoadoutKey.current === key) return;
     lastRecordedLoadoutKey.current = key;
@@ -501,7 +502,7 @@ export function RandomizerBoard() {
       keys: loadoutPieces.map((p) => `${p.kind}:${p.slug}`),
     });
     setStatsVersion((v) => v + 1);
-  }, [loadoutPieces, role, nonce, mounted, activeSeed, sharedLoadoutPieces]);
+  }, [loadoutPieces, role, loadoutNonce, mounted, activeSeed, sharedLoadoutPieces]);
 
   // Mirrors whatever's currently on screen to the OBS overlay tab, if one's
   // open — see lib/obs-sync.ts. Fires on every display change (regenerate,
@@ -1240,6 +1241,7 @@ export function RandomizerBoard() {
                     : "border-border text-muted hover:bg-surface-hover hover:text-foreground",
                 )}
               >
+                {r === "killer" ? <Skull size={17} /> : <Footprints size={17} />}
                 {t(ROLE_NAME[r])}
               </button>
             );
@@ -1278,6 +1280,7 @@ export function RandomizerBoard() {
         />
 
 
+      </SetupDisclosure>
         <BoardToolbar
           mode={mode}
           excludedPerkCount={excludedSlugs.size}
@@ -1294,21 +1297,20 @@ export function RandomizerBoard() {
           onOpenPresets={() => setPresetsModalOpen(true)}
           onOpenVault={() => setVaultModalOpen(true)}
         />
-      </SetupDisclosure>
       </div>
 
       {mode === "loadout" ? (
         <p className="text-hint text-muted">
           {t({
-            ru: `${battleRoyale ? brRu : "Случайная экипировка"} для ${ROLE_LABEL[role].ru} — нажмите на карточку, чтобы скопировать название`,
-            en: `${battleRoyale ? brEn : "Random loadout"} for ${ROLE_LABEL[role].en} — click a card to copy its name`,
+            ru: `${battleRoyale ? brRu : "Случайная экипировка"} для ${ROLE_LABEL[role].ru} — нажмите на карточку для подробностей`,
+            en: `${battleRoyale ? brEn : "Random loadout"} for ${ROLE_LABEL[role].en} — select a card for details`,
           })}
         </p>
       ) : mode === "all" ? (
         <p className="text-hint text-muted">
           {t({
-            ru: `${battleRoyale ? brRu : "Случайный билд и экипировка"} для ${ROLE_LABEL[role].ru} — нажмите на карточку, чтобы скопировать название`,
-            en: `${battleRoyale ? brEn : "Random build and loadout"} for ${ROLE_LABEL[role].en} — click a card to copy its name`,
+            ru: `${battleRoyale ? brRu : "Случайный билд и экипировка"} для ${ROLE_LABEL[role].ru} — нажмите на карточку для подробностей`,
+            en: `${battleRoyale ? brEn : "Random build and loadout"} for ${ROLE_LABEL[role].en} — select a card for details`,
           })}
         </p>
       ) : perkCount === 0 ? (
@@ -1328,6 +1330,8 @@ export function RandomizerBoard() {
           one grid, same as before this mode existed. */}
       {mode !== "perks" && (
         <LoadoutGrid
+          entrance={effectivePresentation === "minimal" || effectivePresentation === "impact"
+            ? effectivePresentation : "classic"}
           pieces={loadoutPieces}
           role={role}
           language={language}
@@ -1633,7 +1637,7 @@ export function RandomizerBoard() {
           All of it is BELOW Generate, which is the only reason this pass could
           touch spacing at all — at 1366x768 Generate sits at y=616 against a
           640 ceiling, so there is no budget above it. */}
-      <div className="flex w-full flex-col items-center gap-2 sm:gap-2.5">
+      <div className="fog-actions flex w-full flex-col items-center gap-2 sm:gap-2.5">
         <ExportRow
           mode={mode}
           perks={perks}

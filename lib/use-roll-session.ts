@@ -25,7 +25,7 @@ import type { CoherenceLevel } from "./coherence";
  * now named rather than inferred from which lines a function happens to have.
  */
 
-/** The nonce exists only to force a reshuffle; nothing reads its value. */
+/** A counter for each half of a roll also keys its history and stats. */
 type Nonce = number;
 
 export interface RollSession {
@@ -44,7 +44,8 @@ export interface RollSession {
   sharedBuild: Perk[] | null;
   sharedLoadoutPieces: LoadoutPiece[] | null;
   /** Distinguishes "this roll" from the last one, for history and stats. */
-  nonce: Nonce;
+  perkNonce: Nonce;
+  loadoutNonce: Nonce;
 
   /** Drop everything showing and roll both halves fresh. Deliberately does
    *  NOT touch pins: usePerkSlots keeps them across role, count and pool
@@ -121,7 +122,8 @@ export function useRollSession({
   /** How much slack to roll beyond perkCount; see basePerks below. */
   maxPerkCount: number;
 }): RollSession {
-  const [nonce, setNonce] = useState<Nonce>(0);
+  const [perkNonce, setPerkNonce] = useState<Nonce>(0);
+  const [loadoutNonce, setLoadoutNonce] = useState<Nonce>(0);
   const [sharedBuild, setSharedBuild] = useState<Perk[] | null>(null);
   const [sharedLoadoutPieces, setSharedLoadoutPieces] = useState<LoadoutPiece[] | null>(null);
 
@@ -130,7 +132,7 @@ export function useRollSession({
      of its dependencies changes. Keeping pins out of its dependency list is
      what makes "pin a perk" a no-op on the other three slots. */
   const basePerks = useMemo(() => {
-    void nonce; // intentional cache-buster: forces a reshuffle on a reroll
+    void perkNonce; // intentional cache-buster: forces a reshuffle on a reroll
     /* Gated on mode so every effect keyed off `perks` (stats, URL sync, the
        "perks" half of the OBS payload) naturally goes idle in loadout-only
        mode instead of needing its own mode check duplicated everywhere —
@@ -167,7 +169,7 @@ export function useRollSession({
     mounted,
     mode,
     role,
-    nonce,
+    perkNonce,
     sharedBuild,
     excludedPerks,
     perkCount,
@@ -192,7 +194,7 @@ export function useRollSession({
   });
 
   const loadout = useMemo((): Loadout | null => {
-    void nonce;
+    void loadoutNonce;
     if (!mounted || mode === "perks" || sharedLoadoutPieces) return null;
     if (activeSeed) return getSeededLoadout(role, loadoutSlots, activeSeed);
     return getRandomLoadout(role, loadoutSlots, excludedLoadout, Math.random, selectedCharacter);
@@ -201,7 +203,7 @@ export function useRollSession({
     mode,
     sharedLoadoutPieces,
     role,
-    nonce,
+    loadoutNonce,
     activeSeed,
     loadoutSlots,
     excludedLoadout,
@@ -217,23 +219,20 @@ export function useRollSession({
     return flattenLoadout(loadout);
   }, [mode, sharedLoadoutPieces, loadout]);
 
-  const bump = useCallback(() => setNonce((n) => n + 1), []);
-
-  const rerollAll = useCallback(() => {
-    setSharedBuild(null);
-    setSharedLoadoutPieces(null);
-    bump();
-  }, [bump]);
-
   const rerollPerks = useCallback(() => {
     setSharedBuild(null);
-    bump();
-  }, [bump]);
+    setPerkNonce((n) => n + 1);
+  }, []);
 
   const rerollLoadout = useCallback(() => {
     setSharedLoadoutPieces(null);
-    bump();
-  }, [bump]);
+    setLoadoutNonce((n) => n + 1);
+  }, []);
+
+  const rerollAll = useCallback(() => {
+    rerollPerks();
+    rerollLoadout();
+  }, [rerollPerks, rerollLoadout]);
 
   const releaseShared = useCallback(() => {
     setSharedBuild(null);
@@ -269,7 +268,8 @@ export function useRollSession({
     rerollSlot,
     sharedBuild,
     sharedLoadoutPieces,
-    nonce,
+    perkNonce,
+    loadoutNonce,
     rerollAll,
     rerollPerks,
     rerollLoadout,

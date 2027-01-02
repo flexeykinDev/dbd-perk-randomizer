@@ -162,6 +162,7 @@ export function LoadoutExcludePanel({
     onClose,
     label: t({ ru: "Настроить пул экипировки", en: "Manage loadout pool" }),
   });
+  const [filtersOpen, setFiltersOpen] = useState(false);
   const [search, setSearch] = useState("");
   const [status, setStatus] = useState<StatusFilter>("all");
   const [category, setCategory] = useState<string>("all");
@@ -222,6 +223,7 @@ export function LoadoutExcludePanel({
     <AnimatePresence>
       {open && (
         <motion.div
+          transition={{ duration: 0.14 }}
           initial={{ opacity: 0, pointerEvents: "none" }}
           animate={{ opacity: 1, pointerEvents: "auto" }}
           exit={{ opacity: 0, pointerEvents: "none" }}
@@ -229,10 +231,10 @@ export function LoadoutExcludePanel({
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
         >
           <motion.div
-            initial={{ opacity: 0, scale: 0.96, y: 10 }}
+            initial={{ opacity: 0, scale: 0.99, y: 4 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
-            exit={{ opacity: 0, scale: 0.96, y: 10 }}
-            transition={{ type: "spring", stiffness: 400, damping: 34 }}
+            exit={{ opacity: 0, scale: 0.99, y: 4 }}
+            transition={{ duration: 0.16, ease: [0.2, 0, 0, 1] }}
             onClick={(e) => e.stopPropagation()}
             ref={attachCard}
             {...dialogProps}
@@ -269,7 +271,7 @@ export function LoadoutExcludePanel({
             </div>
 
             <div className="flex-1 overflow-y-auto">
-              <div className="sticky top-0 z-10 flex flex-col gap-3 border-b border-border bg-surface p-4">
+              <div data-expanded={filtersOpen} className="pool-controls sticky top-0 z-10 flex flex-col gap-3 border-b border-border bg-surface p-4">
                 <div className="flex flex-wrap items-center gap-2">
                   <div className="relative min-w-40 flex-1">
                     <Search className="pointer-events-none absolute top-1/2 left-2.5 size-3.5 -translate-y-1/2 text-muted" />
@@ -279,12 +281,17 @@ export function LoadoutExcludePanel({
                       onChange={(e) => setSearch(e.target.value)}
                       aria-label={t({ ru: "Поиск экипировки", en: "Search loadout" })}
                       placeholder={t({
-                        ru: "Поиск: EN или RU название…",
-                        en: "Search: EN or RU name…",
+                        ru: "Поиск RU / EN",
+                        en: "Search EN / RU",
                       })}
                       className="w-full rounded-full border border-border bg-background py-1.5 pr-3 pl-8 text-control text-foreground placeholder:text-muted/60 focus:ring-2 focus:ring-accent/40 focus:outline-none"
                     />
                   </div>
+                  <button type="button" className="pool-toggle px-2 py-2 text-control text-accent"
+                    aria-expanded={filtersOpen}
+                    onClick={() => setFiltersOpen((open) => !open)}>
+                    {t({ ru: "Фильтры", en: "Filters" })} · {filtered.length}
+                  </button>
                 </div>
 
                 <div className="flex flex-wrap items-center gap-1.5">

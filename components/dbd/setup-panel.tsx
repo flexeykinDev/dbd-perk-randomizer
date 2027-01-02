@@ -1,6 +1,7 @@
 "use client";
 
-import { RotateCcw, Users, X } from "lucide-react";
+import { motion } from "framer-motion";
+import { Check, RotateCcw, Users, X } from "lucide-react";
 import { BattleRoyaleControl } from "./battle-royale-control";
 import { ControlGroup, ControlPanel } from "./control-panel";
 import { Dropdown } from "./dropdown";
@@ -27,8 +28,8 @@ const COHERENCE_LABEL: Record<CoherenceLevel, { ru: string; en: string }> = {
 
 const COHERENCE_HINT: Record<CoherenceLevel, { ru: string; en: string }> = {
   0: {
-    ru: "Обычный случайный билд — перки не связаны между собой.",
-    en: "The ordinary random build — perks have nothing to do with each other.",
+    ru: "Каждый перк выбирается независимо.",
+    en: "Each perk is drawn independently.",
   },
   1: {
     ru: "Перки, подходящие друг другу, выпадают немного чаще.",
@@ -126,8 +127,26 @@ export function SetupPanel({
           everyone. */}
       <ControlPanel>
         {mode !== "loadout" && (
-          <ControlGroup label={t({ ru: "Сколько:", en: "How many:" })}>
+          <ControlGroup field="count" label={t({ ru: "Перки", en: "Perk count" })}>
             <PerkCountSelect value={perkCount} onChange={onSelectPerkCount} />
+          </ControlGroup>
+        )}
+
+        {mode !== "loadout" && tags.length > 0 && (
+          <ControlGroup field="theme" label={t({ ru: "Тема билда", en: "Build theme" })}>
+            <Dropdown
+              value={themeTag ?? ""}
+              onChange={(v) => onSelectTheme(v || null)}
+              label={t({ ru: "Тема билда", en: "Build theme" })}
+              className="border-border bg-background text-foreground"
+              options={[
+                { value: "", label: t({ ru: "Любая", en: "Any" }) },
+                ...tags.map((tag) => ({
+                  value: tag.id,
+                  label: t({ ru: tag.ru, en: tag.en }),
+                })),
+              ]}
+            />
           </ControlGroup>
         )}
 
@@ -135,7 +154,7 @@ export function SetupPanel({
             Leaving these outside meant switching to Full Loadout in here and
             then finding its slots somewhere else entirely. */}
         {mode !== "perks" && (
-          <ControlGroup label={t({ ru: "Слоты:", en: "Slots:" })}>
+          <ControlGroup field="slots" label={t({ ru: "Экипировка", en: "Equipment" })}>
             {(
               [
                 ["item", { ru: "Предмет", en: "Item" }],
@@ -164,6 +183,7 @@ export function SetupPanel({
                     key={slot}
                     type="button"
                     onClick={() => onToggleLoadoutSlot(slot)}
+                    aria-pressed={on}
                     disabled={unavailable}
                     title={
                       unavailable
@@ -184,6 +204,7 @@ export function SetupPanel({
                         "cursor-not-allowed opacity-45 hover:bg-transparent hover:text-muted",
                     )}
                   >
+                    <Check aria-hidden className={cn("size-4", !on && "invisible")} />
                     {t(label)}
                   </button>
                 );
@@ -193,30 +214,12 @@ export function SetupPanel({
       </ControlPanel>
 
       <ControlPanel>
-        {mode !== "loadout" && tags.length > 0 && (
-          <ControlGroup label={t({ ru: "Тема:", en: "Theme:" })}>
-            <Dropdown
-              value={themeTag ?? ""}
-              onChange={(v) => onSelectTheme(v || null)}
-              label={t({ ru: "Тема билда", en: "Build theme" })}
-              className="border-border bg-background text-foreground"
-              options={[
-                { value: "", label: t({ ru: "Любая", en: "Any" }) },
-                ...tags.map((tag) => ({
-                  value: tag.id,
-                  label: t({ ru: tag.ru, en: tag.en }),
-                })),
-              ]}
-            />
-          </ControlGroup>
-        )}
-
         {/* Sits beside Theme because the two answer neighbouring questions,
             and reads as the softer of the pair on purpose: Theme narrows the
             pool to one idea, this only tilts the draw and leaves every perk
             reachable. */}
         {mode !== "loadout" && mounted && (
-          <ControlGroup label={t({ ru: "Связность:", en: "Coherence:" })}>
+          <ControlGroup field="synergy" label={t({ ru: "Сочетаемость перков", en: "Perk synergy" })}>
             <div
               className="flex items-center gap-1"
               role="radiogroup"
@@ -237,7 +240,11 @@ export function SetupPanel({
                       : "border-border text-muted hover:bg-surface-hover hover:text-foreground",
                   )}
                 >
-                  {t(COHERENCE_LABEL[level])}
+                  {coherenceLevel === level && (
+                    <motion.span aria-hidden layoutId="setup-selection" className="setup-highlight"
+                      transition={{ duration: 0.28, ease: [0.2, 0.85, 0.2, 1] }} />
+                  )}
+                  <span className="relative">{t(COHERENCE_LABEL[level])}</span>
                 </button>
               ))}
             </div>
@@ -294,7 +301,7 @@ export function SetupPanel({
           "reroll" button — Space/Generate already rerolls the build at random,
           so this is specifically for choosing *which* character, with random
           still available as one option inside rather than the only one. */}
-      <div className="flex flex-wrap items-center justify-center gap-2">
+      <div className="setup-actions flex flex-wrap items-center gap-2">
         {selectedCharacter ? (
           <div className="flex items-center gap-2 rounded-full border border-border bg-surface/60 py-1 pr-1 pl-1.5">
             <button
@@ -384,7 +391,7 @@ export function SetupPanel({
             className="tap flex items-center gap-1.5 rounded-full border border-transparent px-3 py-1.5 text-control font-medium text-muted transition-colors hover:border-border hover:bg-surface-hover hover:text-foreground"
           >
             <RotateCcw className="size-3.5" />
-            {t({ ru: "Сбросить настройки", en: "Reset settings" })}
+            {t({ ru: "Сбросить", en: "Reset settings" })}
           </button>
         )}
       </div>

@@ -7,6 +7,8 @@ import { THEME_STORAGE_KEY } from "@/lib/theme";
 import { LanguageProvider } from "@/lib/i18n";
 import { MotionProvider } from "@/components/motion-provider";
 import "./globals.css";
+import "./fog.css";
+import "./studio.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",

@@ -20,7 +20,7 @@ export type ObsBackground = "transparent" | "dark" | "vortex" | "slots";
 /** How a card is framed. Independent of the background on purpose: fog behind
  *  plain icons is a perfectly good look, and so is a reel well on a
  *  transparent scene. */
-export type ObsFrame = "plain" | "ritual" | "slots";
+export type ObsFrame = "plain" | "ritual" | "slots" | "fog";
 
 /** The Vortex background is a live shader by default. `still` renders one
  *  picture per build instead — the same renderer the share card uses — for a
@@ -131,7 +131,7 @@ export const MIN_CHARACTER_SCALE = 40;
 export const MAX_CHARACTER_SCALE = 250;
 
 const BACKGROUNDS: readonly ObsBackground[] = ["transparent", "dark", "vortex", "slots"];
-const FRAMES: readonly ObsFrame[] = ["plain", "ritual", "slots"];
+const FRAMES: readonly ObsFrame[] = ["plain", "ritual", "slots", "fog"];
 const MOTIONS: readonly ObsMotion[] = ["live", "still"];
 
 function parseEntrance(params: URLSearchParams): ObsEntrance {
@@ -414,4 +414,14 @@ export function obsOverlayUrl(
   }
   const query = params.toString();
   return `${window.location.origin}${window.location.pathname}${query ? `?${query}` : ""}${OBS_HASH}`;
+}
+
+
+// The Fog frame uses the same slot centres on the setup canvas and in OBS.
+export function fogPosition(index: number, count: number, perkCount: number) {
+  const split = perkCount > 0 && perkCount < count;
+  const second = split && index >= perkCount;
+  const columns = split ? (second ? count - perkCount : perkCount) : count;
+  const column = second ? index - perkCount : index;
+  return { x: 100 * (column + .5) / Math.max(1, columns), y: split ? (second ? 74 : 26) : 50 };
 }

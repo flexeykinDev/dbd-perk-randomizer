@@ -30,7 +30,10 @@ export function MoreMenu({ children }: { children: ReactNode }) {
       }
     }
     function onKeyDown(e: KeyboardEvent) {
-      if (e.key === "Escape") setOpen(false);
+      if (e.key === "Escape") {
+        setOpen(false);
+        rootRef.current?.querySelector("button")?.focus();
+      }
     }
     window.addEventListener("resize", reposition);
     document.addEventListener("pointerdown", onPointerDown);
@@ -67,7 +70,11 @@ export function MoreMenu({ children }: { children: ReactNode }) {
   }
 
   return (
-    <div ref={rootRef} className="relative">
+    <div ref={rootRef} className="relative"
+      onBlur={(event) => {
+        if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) setOpen(false);
+      }}
+    >
       <button
         type="button"
         onClick={toggleOpen}
@@ -85,13 +92,16 @@ export function MoreMenu({ children }: { children: ReactNode }) {
       <AnimatePresence>
         {open && (
           <motion.div
-            initial={{ opacity: 0, scale: 0.96, y: -6 }}
+            initial={{ opacity: 0, scale: 0.99, y: -3 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
-            exit={{ opacity: 0, scale: 0.96, y: -6 }}
-            transition={{ duration: 0.15 }}
+            exit={{ opacity: 0, scale: 0.99, y: -3 }}
+            transition={{ duration: 0.13, ease: "easeOut" }}
             style={{ left: panelOffset }}
             onClick={(event) => {
-              if ((event.target as Element).closest("[data-opens-dialog]")) setOpen(false);
+              if ((event.target as Element).closest("[data-opens-dialog]")) {
+                rootRef.current?.querySelector("button")?.focus();
+                setOpen(false);
+              }
             }}
             className="more-panel absolute top-full z-40 mt-2 w-72 max-w-[calc(100vw-2rem)] origin-top rounded-2xl border border-border bg-surface p-3 shadow-xl"
           >

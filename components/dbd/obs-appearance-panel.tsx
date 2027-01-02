@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { cn } from "@/lib/cn";
 import { entranceMotion } from "@/lib/obs-entrance";
@@ -64,34 +64,21 @@ const ENTRANCE_LABEL: Record<ObsEntrance, { ru: string; en: string }> = {
  * the real one the first time either changed.
  */
 const PREVIEW_CARDS = 3;
-const PREVIEW_LOOP_MS = 1900;
+
 
 function EntrancePreview({ entrance }: { entrance: ObsEntrance }) {
   const t = useT();
   const [tick, setTick] = useState(0);
   const reduced = useReducedMotion();
 
-  useEffect(() => {
-    if (reduced) return;
-    // Named for the same reason as the restores in lib/ — the compiler's lint
-    // rejects a bare setState in an effect body.
-    function replay() {
-      setTick((n) => n + 1);
-    }
-    const id = setInterval(replay, PREVIEW_LOOP_MS);
-    return () => clearInterval(id);
-  }, [reduced]);
-
   return (
     <div
       className="mt-2 overflow-hidden rounded-lg border border-border bg-background/40"
-      // Decorative: the chips carry the names and the caption repeats the
-      // description, so a screen reader gains nothing from the rectangles.
-      aria-hidden
       data-testid="entrance-preview"
       data-entrance={entrance}
     >
       <div
+        aria-hidden={!reduced}
         className="flex h-20 items-center justify-center gap-2"
         style={{ perspective: entrance === "flip" ? 700 : undefined }}
       >
@@ -104,7 +91,7 @@ function EntrancePreview({ entrance }: { entrance: ObsEntrance }) {
             const motion_ = entranceMotion(entrance, i);
             return (
               <motion.span
-                // Re-keyed each loop so the entrance replays from the start.
+                // Replay only on request or when the effect changes.
                 key={`${entrance}-${tick}-${i}`}
                 initial={motion_.initial}
                 animate={motion_.animate}
@@ -123,6 +110,12 @@ function EntrancePreview({ entrance }: { entrance: ObsEntrance }) {
       </div>
       <p className="border-t border-border/60 px-2.5 py-1.5 text-center text-hint text-muted">
         {t(ENTRANCE_HINT[entrance])}
+        {!reduced && entrance !== "none" && (
+          <button type="button" className="ml-2 px-2 py-1 font-medium text-accent"
+            onClick={() => setTick((n) => n + 1)}>
+            {t({ ru: "Повторить", en: "Replay" })}
+          </button>
+        )}
       </p>
     </div>
   );
@@ -301,6 +294,7 @@ export function ObsAppearancePanel({
         value={options.frame}
         onChange={options.setFrame}
         choices={[
+          { id: "fog", label: { ru: "Туман", en: "Fog" } },
           { id: "plain", label: { ru: "Без рамки", en: "None" } },
           { id: "ritual", label: { ru: "Ритуал", en: "Ritual" } },
           { id: "slots", label: { ru: "Слоты", en: "Slots" } },

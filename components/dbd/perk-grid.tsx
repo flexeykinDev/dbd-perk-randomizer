@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import { Copy, Dices, Info, Lock, LockOpen, X } from "lucide-react";
+import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
+import { Copy, Users, Dices, Info, Lock, LockOpen, X } from "lucide-react";
 import type { Perk } from "@/lib/types";
 import { withBasePath } from "@/lib/asset-path";
 import { isKeyboardFocused } from "@/lib/focus";
@@ -58,12 +58,13 @@ export function PerkGrid({
    *  in this and in nothing else. */
   entrance?: CardEntrance;
 }) {
+  const reduced = useReducedMotion();
   const t = useT();
   const [detailPerk, setDetailPerk] = useState<Perk | null>(null);
 
   if (loading) {
     return (
-      <div className="grid min-h-[220px] w-full max-w-4xl grid-cols-2 gap-3 sm:grid-cols-4">
+      <div className="fog-cards grid min-h-[220px] w-full max-w-4xl grid-cols-2 gap-3 sm:grid-cols-4">
         {Array.from({ length: 4 }).map((_, i) => (
           <div
             key={i}
@@ -91,10 +92,11 @@ export function PerkGrid({
           Letting the grid claim real width and scaling the card art with it
           (see the icon's responsive size-* below) is what actually uses the
           space instead of just centering a small island in it. */}
-      <div className="grid min-h-[220px] w-full max-w-4xl grid-cols-2 gap-4 sm:grid-cols-4">
+      <div className="fog-cards grid min-h-[220px] w-full max-w-4xl grid-cols-2 gap-4 sm:grid-cols-4">
         <AnimatePresence mode="popLayout">
           {perks.map((perk, index) => {
             const roleColor = ROLE_COLOR[perk.role];
+            const face = getCharacterPortrait(perk.character);
             const isPinned = pinnedSlots?.[index] === perk.slug;
             return (
               <motion.div
@@ -103,13 +105,15 @@ export function PerkGrid({
                 // card-entrance.ts. Everything else about the card is shared,
                 // which is the point: a skin here is how the build arrives,
                 // never what the card is.
-                {...entranceFor(entrance, index)}
+                {...entranceFor(reduced ? "minimal" : entrance, index)}
                 role="button"
                 tabIndex={0}
                 // Marks the card itself for the e2e suite, which has to tell
                 // the live build apart from the outgoing cards AnimatePresence
                 // keeps mounted through their exit transition.
                 data-perk-card="1"
+                data-entrance={entrance}
+                data-slot={index}
                 onClick={() => setDetailPerk(perk)}
                 onKeyDown={(e) => {
                   // Only when the card was reached by keyboard. Clicked, it
@@ -173,16 +177,7 @@ export function PerkGrid({
                   isPinned && cn("ring-2", roleColor.ring),
                 )}
               >
-                <motion.span
-                  aria-hidden
-                  className={cn(
-                    "pointer-events-none absolute inset-0 rounded-2xl",
-                    roleColor.glow,
-                  )}
-                  initial={{ opacity: 0.55 }}
-                  animate={{ opacity: 0 }}
-                  transition={{ duration: 0.55, delay: index * 0.075, ease: "easeOut" }}
-                />
+                <span className="fog-index" aria-hidden>{String(index + 1).padStart(2, "0")}</span>
                 {isNewPerk(perk) && (
                   <span
                     className={cn(
@@ -347,8 +342,15 @@ export function PerkGrid({
                     opinion about which browsers have shipped `lh`. Measured,
                     the two agree — 39px at a 16px root, 49px at 2560's 20px
                     one. */}
-                <span className="flex min-h-[2.4375rem] items-center text-body font-medium text-foreground">
+                <span className="fog-perk-name">
                   {perk.name[language]}
+                </span>
+                <span className="fog-origin">
+                  {face ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src={withBasePath(face)} className="character-face" alt="" />
+                  ) : <Users className="size-4 shrink-0" aria-hidden />}
+                  {getCharacterName(perk.character, language)}
                 </span>
               </motion.div>
             );
@@ -443,7 +445,7 @@ export function PerkDetailModal({
                     <span className="flex items-center gap-1.5 text-muted">
                       {portrait && (
                         // eslint-disable-next-line @next/next/no-img-element
-                        <img src={withBasePath(portrait)} className="size-6 rounded-full object-cover" alt={t({ru:"Персонаж",en:"Character"})} />
+                        <img src={withBasePath(portrait)} className="character-face" alt={t({ru:"Персонаж",en:"Character"})} />
                       )}
                       {getCharacterName(perk.character, language)}
                     </span>

@@ -86,7 +86,7 @@ export function BoardToolbar({
 }) {
   const t = useT();
   return (
-    <div className="flex flex-col items-center gap-1.5">
+    <div className="fog-utilities flex flex-col items-center gap-1.5">
       <div className="flex flex-wrap items-center justify-center gap-1.5 rounded-full border border-border bg-surface/60 px-2 py-1.5">
         {/* "all" mode shows perks and loadout together, so it needs a button
             for each pool; every other mode has only one to manage. */}
@@ -132,8 +132,32 @@ export function BoardToolbar({
         <span className="mx-0.5 h-4 w-px bg-border" aria-hidden />
         <MoreMenu>
           <div className="flex flex-col gap-1">
+            <button type="button" onClick={onOpenStats} data-opens-dialog className={MENU_ITEM}>
+              <BarChart3 className="size-4 shrink-0" />
+              {t({ ru: "Статистика", en: "Stats" })}
+            </button>
+            <button type="button" onClick={onOpenVault} data-opens-dialog className={MENU_ITEM}>
+              <Bookmark className="size-4 shrink-0" />
+              {t({ ru: "Мои билды", en: "My builds" })}
+            </button>
+            <button type="button" onClick={onOpenHistory} data-opens-dialog className={MENU_ITEM}>
+              <History className="size-4 shrink-0" />
+              {t({ ru: "История", en: "History" })}
+            </button>
+            {/* Hidden in loadout-only mode: presets are perk builds, and an
+                entry that opens a picker with nothing to apply is worse than
+                no entry. */}
+            {mode !== "loadout" && (
+              <button type="button" onClick={onOpenPresets} data-opens-dialog className={MENU_ITEM}>
+                <BookOpen className="size-4 shrink-0" />
+                {t({ ru: "Готовые билды", en: "Preset Builds" })}
+              </button>
+            )}
+            <div className="my-1 h-px bg-border" aria-hidden />
+
             <button
               type="button"
+              aria-pressed={seed.mode === "daily"}
               onClick={seed.toggleDaily}
               className={cn(
                 "flex w-full items-center gap-2 rounded-lg px-2 py-1.5 text-left text-control font-medium transition-colors",
@@ -175,30 +199,6 @@ export function BoardToolbar({
                 </button>
               )}
             </div>
-
-            <div className="my-1 h-px bg-border" aria-hidden />
-
-            <button type="button" onClick={onOpenStats} data-opens-dialog className={MENU_ITEM}>
-              <BarChart3 className="size-4 shrink-0" />
-              {t({ ru: "Статистика", en: "Stats" })}
-            </button>
-            <button type="button" onClick={onOpenVault} data-opens-dialog className={MENU_ITEM}>
-              <Bookmark className="size-4 shrink-0" />
-              {t({ ru: "Мои билды", en: "My builds" })}
-            </button>
-            <button type="button" onClick={onOpenHistory} data-opens-dialog className={MENU_ITEM}>
-              <History className="size-4 shrink-0" />
-              {t({ ru: "История", en: "History" })}
-            </button>
-            {/* Hidden in loadout-only mode: presets are perk builds, and an
-                entry that opens a picker with nothing to apply is worse than
-                no entry. */}
-            {mode !== "loadout" && (
-              <button type="button" onClick={onOpenPresets} data-opens-dialog className={MENU_ITEM}>
-                <BookOpen className="size-4 shrink-0" />
-                {t({ ru: "Готовые билды", en: "Preset Builds" })}
-              </button>
-            )}
           </div>
         </MoreMenu>
       </div>

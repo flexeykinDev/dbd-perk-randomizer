@@ -59,17 +59,16 @@ export function RandomizerContent() {
        somebody forgets on the thirteenth. */
     <MotionConfig reducedMotion="user">
     <div className="dbd-home mx-auto flex max-w-4xl flex-col items-center text-center">
-      <div className="mb-5 mt-3 flex w-full items-end justify-between text-left sm:mt-8 sm:mb-8">
+      <div className="fog-heading w-full text-left">
         <div>
-          <div className="text-[11px] font-semibold tracking-[.22em] text-muted uppercase">Dead by Daylight</div>
-          <h1 className="mt-1 text-[clamp(1.7rem,5vw,2.7rem)] leading-tight font-bold tracking-tight">
-            {t({ ru: "Случайный билд", en: "Random build" })}
-          </h1>
+          <div className="fog-caption">
+            Dead by Daylight
+            <a href="https://dbd.tricky.lol/api/versions" target="_blank" rel="noreferrer" title={updatedAt}>
+              {t({ ru: "Патч", en: "Patch" })} {version}
+            </a>
+          </div>
+          <h1>{t({ ru: "Случайный билд", en: "Random build" })}</h1>
         </div>
-        <a href="https://dbd.tricky.lol/api/versions" target="_blank" rel="noreferrer"
-          className="mb-1 text-xs text-muted hover:underline" title={updatedAt}>
-          {t({ ru: "Патч", en: "Patch" })} {version}
-        </a>
       </div>
       <RandomizerBoard />
 

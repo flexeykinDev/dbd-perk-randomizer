@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useLayoutEffect, useRef, useState } from "react";
 import { cn } from "@/lib/cn";
 
 export function ToggleSwitch({
@@ -17,6 +17,26 @@ export function ToggleSwitch({
   activeClassName?: string;
 }) {
   const [showTooltip, setShowTooltip] = useState(false);
+  const tip = useRef<HTMLDivElement>(null);
+
+  useLayoutEffect(() => {
+    const el = tip.current;
+    if (!el) return;
+    function align() {
+      if (!el) return;
+      el.style.marginLeft = "0px";
+      const { left, right } = el.getBoundingClientRect();
+      // The setup panel clips its children inside the page gutters.
+      const panel = el.closest("#setup-panel")?.getBoundingClientRect();
+      const start = Math.max(0, panel?.left ?? 0) + 8;
+      const end = Math.min(document.documentElement.clientWidth, panel?.right ?? Infinity) - 8;
+      const shift = Math.max(start - left, Math.min(0, end - right));
+      el.style.marginLeft = shift + "px";
+    }
+    align();
+    window.addEventListener("resize", align);
+    return () => window.removeEventListener("resize", align);
+  }, [showTooltip, tooltip]);
 
   return (
     <div
@@ -59,13 +79,11 @@ export function ToggleSwitch({
           )}
         />
       </button>
-      {tooltip && (
+      {tooltip && showTooltip && (
         <div
+          ref={tip}
           role="tooltip"
-          className={cn(
-            "pointer-events-none absolute bottom-full left-1/2 z-10 mb-2 w-max max-w-56 -translate-x-1/2 rounded-lg border border-border bg-surface px-3 py-1.5 text-center text-meta text-foreground shadow-lg transition-opacity",
-            showTooltip ? "opacity-100" : "opacity-0",
-          )}
+          className="pointer-events-none absolute bottom-full left-1/2 z-10 mb-2 w-max max-w-56 -translate-x-1/2 rounded-lg border border-border bg-surface px-3 py-1.5 text-center text-meta text-foreground shadow-lg"
         >
           {tooltip}
         </div>

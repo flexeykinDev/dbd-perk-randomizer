@@ -100,6 +100,7 @@ export function getRandomPerks(
    *  changed what any existing seed produces. */
   coherence: CoherenceLevel = 0,
 ): Perk[] {
+  if (count <= 0) return [];
   // Never pull from outside the caller's excluded-respecting pool, even when
   // it's smaller than `count` — silently topping up from excluded perks
   // would defeat the entire point of excluding them. Callers should check

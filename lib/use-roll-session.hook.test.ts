@@ -28,6 +28,12 @@ interface Options {
 }
 
 function setup({ mode = "all", role = "survivor", perkCount = 4, activeSeed = null }: Options = {}) {
+  // The board memoizes these. Recreating them on each render would itself
+  // invalidate both draws, masking changes to the partial reroll counters.
+  const loadoutSlots = { item: true, addons: true, offering: true };
+  const excludedPerks = new Set<string>();
+  const excludedLoadout = new Set<string>();
+  const favoriteSlugs = new Set<string>();
   const view = renderHook(
     (p: Required<Options>) =>
       useRollSession({
@@ -35,15 +41,15 @@ function setup({ mode = "all", role = "survivor", perkCount = 4, activeSeed = nu
         mode: p.mode,
         role: p.role,
         perkCount: p.perkCount,
-        loadoutSlots: { item: true, addons: true, offering: true },
+        loadoutSlots,
         activeSeed: p.activeSeed,
         // Unweighted, so these keep exercising the roll they always have.
         coherence: 0,
         poolExhausted: false,
         availableCount: getPerksByRole(p.role).length,
-        excludedPerks: new Set(),
-        excludedLoadout: new Set(),
-        favoriteSlugs: new Set(),
+        excludedPerks,
+        excludedLoadout,
+        favoriteSlugs,
         guaranteeTeachables: false,
         selectedCharacter: null,
         maxPerkCount: 4,
@@ -139,6 +145,33 @@ test("restoreShared applies only the half it was given", () => {
 
 /* ---- the partial rerolls ---- */
 
+test("all mode only redraws and records the requested half", () => {
+  const s = setup();
+  const original = s.roll;
+  act(() => s.roll.rerollPerks());
+  assert.equal(s.roll.loadoutPieces, original.loadoutPieces);
+  assert.equal(s.roll.loadoutNonce, original.loadoutNonce);
+  assert.equal(s.roll.perkNonce, original.perkNonce + 1);
+  const next = s.roll;
+  act(() => s.roll.rerollLoadout());
+  assert.equal(s.roll.perks, next.perks);
+  assert.equal(s.roll.perkNonce, next.perkNonce);
+  assert.equal(s.roll.loadoutNonce, next.loadoutNonce + 1);
+  act(() => s.roll.rerollAll());
+  assert.equal(s.roll.perkNonce, next.perkNonce + 1);
+  assert.equal(s.roll.loadoutNonce, next.loadoutNonce + 2);
+});
+
+test("rerolls cannot change either half of the same seed", () => {
+  const s = setup({ activeSeed: "daily-test" });
+  const original = s.roll;
+  for (const reroll of [s.roll.rerollPerks, s.roll.rerollLoadout, s.roll.rerollAll]) {
+    act(() => reroll());
+    assert.equal(slugsOf(s.roll.perks), slugsOf(original.perks));
+    assert.equal(keysOf(s.roll.loadoutPieces), keysOf(original.loadoutPieces));
+  }
+});
+
 test("rerollPerks keeps a shared loadout", () => {
   // What changing the perk count, the theme, or the teachables toggle does.
   const s = setup();
@@ -220,7 +253,7 @@ test("a seeded build is identical for everyone, and ignores pins entirely", () =
   assert.equal(slugsOf(a.roll.perks), slugsOf(b.roll.perks));
 
   /* fixedBuild passes the roll straight through, so a pin cannot move a
-     seeded build even though the pin itself is still recorded — the board is
+     seeded build and ignores pin attempts — the board is
      what hides the padlocks. The rendered build is the thing that must not
      budge, or two people on the same seed would see different perks. */
   const before = slugsOf(a.roll.perks);

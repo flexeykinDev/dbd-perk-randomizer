@@ -18,7 +18,7 @@ const names = (page: Page) =>
 
 async function buildSignature(page: Page) {
   return page.evaluate(() =>
-    Array.from(document.querySelectorAll("[data-perk-card] img"))
+    Array.from(document.querySelectorAll('[data-perk-card] img[src*="/perks/"]'))
       .map((i) => (i as HTMLImageElement).src)
       .join("|"),
   );

@@ -136,6 +136,7 @@ jobs:
       - name: Validate and refresh both game locales
         id: game
         run: |
+          python3 -m unittest scripts.test_sync_game
           python3 scripts/sync-game.py
           if git diff --quiet -- 'data/game-*.json'; then
             echo "unchanged=true" >> "$GITHUB_OUTPUT"
@@ -179,10 +180,13 @@ jobs:
         id: validate
         if: steps.worth.outputs.any == 'true'
         continue-on-error: true
+        env:
+          NEXT_BASE_PATH: /${{ github.event.repository.name }}
         run: |
           npm run lint
           npm test
           npm run build
+          npm run check:bundle
 
       # The scrape trusts the wiki, and the wiki lags BHVR. On 1 September the
       # 10.1.1 notes changed two perks and a scrape that day returned the old

@@ -1,5 +1,8 @@
 "use client";
 
+import { fogPosition } from "@/lib/use-obs-mode";
+
+import { useState, type KeyboardEvent } from "react";
 import { RotateCcw } from "lucide-react";
 import { withBasePath } from "@/lib/asset-path";
 import { getCharacterName } from "@/lib/character-name";
@@ -30,6 +33,7 @@ export function ObsPreviewCanvas({
   characterPortrait?: string;
 }) {
   const t = useT();
+  const [scene, setScene] = useState(false);
   const {
     attachPreview,
     iconPx: baseIcon,
@@ -48,13 +52,30 @@ export function ObsPreviewCanvas({
   } = options;
   // Scale canvas pixels with the actual preview width, including after zoom.
   const projected = (px: number) => String(100 * px / canvasWidth) + "cqw";
+  const perkCount = pieces.filter(piece => !piece.kind).length;
+  const initial = Array.from({ length: slotCount }, (_, index) =>
+    fogPosition(index, slotCount, perkCount));
   const characterPx = projected(baseCharacter);
   const nameMaxWidthPx = projected(baseNameWidth);
 
+  function nudge(event: KeyboardEvent<HTMLDivElement>, index?: number) {
+    const delta = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[event.key];
+    if (!delta) return;
+    event.preventDefault();
+    const box = event.currentTarget.parentElement!.getBoundingClientRect();
+    const step = event.shiftKey ? 5 : 1;
+    const pos = index === undefined ? characterPositionOrDefault :
+      options.positions ? slotPositionAt(index) : initial[index];
+    const x = box.left + box.width * (pos.x + delta[0] * step) / 100;
+    const y = box.top + box.height * (pos.y + delta[1] * step) / 100;
+    if (index === undefined) dragCharacter(x, y);
+    else dragSlot(index, x, y, initial);
+  }
+
   return (
-    <div className="mt-4">
+    <div className="fog-monitor mt-4">
       <div className="mb-1 flex items-center justify-between gap-2"><h3 className="text-meta font-medium text-muted">
-        {t({ ru: "Превью — перетащи иконки", en: "Preview — drag the icons" })}
+        {t({ ru: "Превью", en: "Preview" })}
       </h3>
         <button
           type="button"
@@ -68,6 +89,7 @@ export function ObsPreviewCanvas({
       </div>
 
       <div
+        data-scene={scene && background === "transparent"}
         ref={attachPreview}
         className={cn(
           "relative mx-auto w-full touch-none overflow-hidden rounded-xl border border-border bg-[repeating-conic-gradient(#8884_0%_25%,transparent_0%_50%)] bg-[length:16px_16px]",
@@ -86,22 +108,26 @@ export function ObsPreviewCanvas({
       >
         {Array.from({ length: slotCount }, (_, index) => {
           const piece = pieces[index];
-          const pos = slotPositionAt(index);
-          const kind = piece?.slug.split(":")[0];
+          const pos = options.positions ? slotPositionAt(index) : initial[index];
+          const kind = piece?.kind;
           const iconPx = projected(baseIcon * (kind === "addon" ? 0.82 : kind === "item" ? 1.15 : 1));
           return (
             <div
+              tabIndex={0}
+              role="group"
+              aria-label={piece?.name[language] ?? String(index + 1)}
+              onKeyDown={(event) => nudge(event, index)}
               key={piece?.slug ?? `placeholder-${index}`}
               onPointerDown={(e) => e.currentTarget.setPointerCapture(e.pointerId)}
               onPointerMove={(e) => {
                 if (e.buttons !== 1) return;
-                dragSlot(index, e.clientX, e.clientY);
+                dragSlot(index, e.clientX, e.clientY, initial);
               }}
               className="absolute flex -translate-x-1/2 -translate-y-1/2 cursor-grab flex-col items-center gap-1 active:cursor-grabbing"
               style={{ left: `${pos.x}%`, top: `${pos.y}%` }}
             >
               <span
-                className="flex items-center justify-center rounded-lg border-2 border-white/25 bg-black/70 p-0.5 shadow-lg"
+                className={options.frame === "fog" ? "fog-medallion" : "flex items-center justify-center rounded-lg border-2 border-white/25 bg-black/70 p-0.5 shadow-lg"}
                 style={{ width: "calc(" + iconPx + " + 4px)", height: "calc(" + iconPx + " + 4px)" }}
               >
                 {piece ? (
@@ -134,8 +160,12 @@ export function ObsPreviewCanvas({
           );
         })}
 
-        {character && characterPortrait && (
+        {options.showCharacter && character && characterPortrait && (
           <div
+            tabIndex={0}
+            role="group"
+            aria-label={t({ ru: "Персонаж", en: "Character" })}
+            onKeyDown={(event) => nudge(event)}
             onPointerDown={(e) => e.currentTarget.setPointerCapture(e.pointerId)}
             onPointerMove={(e) => {
               if (e.buttons !== 1) return;
@@ -177,10 +207,16 @@ export function ObsPreviewCanvas({
         )}
       </div>
 
+      <div className="fog-ruler">
+        <span>{canvasWidth} × {canvasHeight}</span>
+        {background === "transparent" && <button type="button" aria-pressed={scene} onClick={() => setScene(!scene)}>
+          {t(scene ? {ru:"Показать прозрачность", en:"Show transparency"} : {ru:"Пример на фоне", en:"Preview on scene"})}
+        </button>}
+      </div>
       <p className="mt-1.5 text-hint text-muted">
         {t({
-          ru: "После перемещения значков скопируйте ссылку заново.",
-          en: "Copy the link again after moving the icons.",
+          ru: "Перетащите значки или сдвиньте стрелками. Shift увеличивает шаг. Затем скопируйте ссылку.",
+          en: "Drag icons or use arrow keys. Hold Shift for larger steps. Copy the link after moving icons.",
         })}
       </p>
     </div>

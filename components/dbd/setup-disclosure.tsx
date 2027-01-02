@@ -1,32 +1,9 @@
 "use client";
 
-import { ChevronDown } from "lucide-react";
-import { cn } from "@/lib/cn";
+import { SlidersHorizontal } from "lucide-react";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { useT } from "@/lib/i18n";
 
-/**
- * The one disclosure holding everything that is setup rather than rolling.
- *
- * Five rows of controls used to sit between the heading and the build, all
- * in the same pill treatment at the same weight, so nothing read as more
- * important than anything else. Role is the only one left outside, because it
- * is the only thing the defaults cannot guess for you: everything else — mode,
- * how many perks, loadout slots, character, theme, coherence, pools, the
- * overlay and the More menu — is in here.
- *
- * The trigger names what is inside rather than saying "Settings". A disclosure
- * whose label does not say what it hides is how the character picker would
- * have become undiscoverable.
- *
- * Mode was briefly in here and is listed no longer: it went back onto the
- * board, because Full Loadout is not a setting on the thing you came for, it
- * is a different thing to come for — see mode-select.tsx. A label that still
- * promised it would be pointing at the wrong place.
- *
- * Not `<details>`: the content has to animate, and the open state is owned
- * by useSetupDisclosure so it can persist. A button with aria-expanded and
- * aria-controls is the same thing to a screen reader.
- */
 export function SetupDisclosure({
   open,
   onToggle,
@@ -37,6 +14,7 @@ export function SetupDisclosure({
   children: React.ReactNode;
 }) {
   const t = useT();
+  const reduced = useReducedMotion();
 
   return (
     <div className="contents">
@@ -48,9 +26,9 @@ export function SetupDisclosure({
         aria-controls="setup-panel"
         className="tap flex items-center gap-1.5 rounded-full border border-transparent px-3 py-1.5 text-control font-medium text-muted transition-colors hover:border-border hover:bg-surface-hover hover:text-foreground"
       >
-        <ChevronDown
+        <SlidersHorizontal
           aria-hidden
-          className={cn("size-3.5 transition-transform", open && "rotate-180")}
+          className="size-4"
         />
         {t({
           ru: "Настройки",
@@ -58,17 +36,19 @@ export function SetupDisclosure({
         })}
       </button>
 
-      {/* Unmounted when closed, not hidden: these rows carry live controls
-          and a tab stop inside a collapsed panel is a focus trap nobody can
-          see. */}
-      {open && (
-        <div
-          id="setup-panel"
-          className="flex w-full flex-col items-center gap-2 sm:gap-3"
-        >
-          {children}
-        </div>
-      )}
+      <AnimatePresence initial={false}>
+        {open && (
+          <motion.div
+            id="setup-panel"
+            initial={{ height: 0, opacity: 0 }}
+            animate={{ height: "auto", opacity: 1 }}
+            exit={{ height: 0, opacity: 0 }}
+            transition={{ duration: reduced ? 0 : 0.3, ease: [0.22, 1, 0.36, 1] }}
+          >
+            <div className="setup-body">{children}</div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </div>
   );
 }

@@ -24,11 +24,10 @@ test("a first visit lands with the setup controls collapsed", async ({ page }) =
   await expect(trigger).toBeVisible();
   await expect(trigger).toHaveAttribute("aria-expanded", "false");
 
-  // Unmounted, not hidden: a tab stop inside a collapsed panel is a focus
-  // trap nobody can see, so these must be absent rather than invisible.
-  await expect(page.getByRole("button", { name: "Оверлей OBS" })).toHaveCount(0);
+  // Global actions stay reachable even with generation settings collapsed.
+  await expect(page.getByRole("button", { name: "Оверлей OBS" })).toBeVisible();
   await expect(page.getByRole("button", { name: /Выбрать персонажа/ })).toHaveCount(0);
-  await expect(page.getByRole("button", { name: "Ещё", exact: true })).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "Ещё", exact: true })).toBeVisible();
 });
 
 test("opening it reveals every control that moved inside", async ({ page }) => {
@@ -58,7 +57,7 @@ test("the choice is remembered, so it is asked for once", async ({ page }) => {
   await page.goto("/?role=survivor");
   await expect(page.locator("[data-perk-card]")).toHaveCount(4);
   await page.getByRole("button", { name: TRIGGER }).click();
-  await expect(page.getByRole("button", { name: "Оверлей OBS" })).toBeVisible();
+  await expect(page.getByRole("button", { name: /Выбрать персонажа/ })).toBeVisible();
 
   expect(
     await page.evaluate((key) => localStorage.getItem(key), STORAGE_KEY),

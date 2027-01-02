@@ -44,7 +44,7 @@ async function painted(page: Page, testId: string) {
 
 /** Slugs of the build the board itself rolled, off the perk icons' paths. */
 async function boardSlugs(page: Page) {
-  return page.locator("[data-perk-card] img").evaluateAll((els) =>
+  return page.locator('[data-perk-card] img[src*="/perks/"]').evaluateAll((els) =>
     els.map((el) => (el as HTMLImageElement).src.split("/").pop()?.replace(/\.webp.*$/, "") ?? ""),
   );
 }

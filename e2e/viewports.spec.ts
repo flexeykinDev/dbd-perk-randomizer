@@ -262,22 +262,17 @@ for (const vp of BUILD_START_CEILING) {
   });
 }
 
-/* The board carries nothing that only a streamer needs.
- *
- * This is the invariant the stream page exists to protect, and it is worth
- * stating because it is easy to undo by accident: one convenience button
- * promoted out of the setup disclosure and every visitor is paying attention
- * for a feature most of them never use.
- *
- * Measured rather than argued: at rest the board shows 44 controls, 16 of
- * which belong to the four perk cards and 6 to the site chrome. None of the
- * rest are OBS, Twitch or overlay controls — those live behind the setup
- * disclosure, and from there behind either a dialog or #/stream.
- */
-test("no streamer-only control is on the board at rest", async ({ page }) => {
+test("the Battle Royale tooltip fits at the left edge on a narrow board", async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 740 });
+  await page.goto("/?role=survivor");
+  await page.getByRole("switch", { name: "Battle Royale" }).hover();
+  const tip = page.getByRole("tooltip").filter({ hasText: "Копирование билда" });
+  await expect(tip).toBeInViewport({ ratio: 0.99 });
+});
+
+test("the collapsed board offers one OBS entry point and keeps advanced controls inside", async ({ page }) => {
   await page.setViewportSize({ width: 1366, height: 768 });
-  // A first visit: the setup disclosure is collapsed, which is where the one
-  // way in lives.
+  // Reproduce a first visit with generation settings collapsed.
   await page.context().addInitScript(() => {
     try {
       localStorage.removeItem("dbd-randomizer:setup-open");
@@ -288,7 +283,8 @@ test("no streamer-only control is on the board at rest", async ({ page }) => {
   await page.goto("/?role=survivor");
   await expect(page.locator("[data-perk-card]")).toHaveCount(4);
 
-  for (const name of [/Оверлей OBS/, /На странице/, /Twitch/i]) {
+  await expect(page.getByRole("button", { name: "Оверлей OBS", exact: true })).toBeVisible();
+  for (const name of [/На странице/, /Twitch/i]) {
     await expect(
       page.getByRole("button", { name }).or(page.getByRole("link", { name })),
       `a streamer control is on the board at rest: ${name}`,

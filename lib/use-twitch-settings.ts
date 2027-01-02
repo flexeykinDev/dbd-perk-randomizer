@@ -297,11 +297,22 @@ export function useTwitchSettings({
     setVote(next);
   }, []);
 
-  // A vote must not outlive the page, or its timer fires into a component
-  // that is gone.
-  useEffect(() => () => {
-    if (voteTimer.current) clearTimeout(voteTimer.current);
-  }, []);
+  // Ballots belong to the channel that opened the vote. Disconnecting,
+  // switching channels or turning off voting cancels the pending reroll.
+  // A transient socket reconnect leaves the same vote in place.
+  useEffect(() => {
+    function clearCancelledVote() {
+      if (voteRef.current !== NO_VOTE) {
+        voteRef.current = NO_VOTE;
+        setVote(NO_VOTE);
+      }
+    }
+    clearCancelledVote();
+    return () => {
+      if (voteTimer.current !== null) clearTimeout(voteTimer.current);
+      voteTimer.current = null;
+    };
+  }, [mounted, enabled, channel, voteEnabled]);
 
   // The connection itself. Rebuilt whenever anything it configures
   // changes, since a command's trigger, permission or cooldown is baked

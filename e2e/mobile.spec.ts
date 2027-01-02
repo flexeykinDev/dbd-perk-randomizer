@@ -184,7 +184,7 @@ test("opening a card's description is readable rather than clipped", async ({ pa
   expect(box.height).toBeLessThanOrEqual(viewport.height);
   // The description itself has to be on screen, not pushed below the fold
   // by the header.
-  await expect(modal.getByRole("listitem").first()).toBeInViewport();
+  await expect(modal.getByText(/75\/100\/125%/)).toBeInViewport();
 });
 
 test("no keyboard hint is shown to a device with no keyboard", async ({ page }) => {

@@ -39,6 +39,8 @@ jobs:
       - run: npm run lint
       - name: Unit tests
         run: npm test
+      - name: Offline game data sync
+        run: python3 -m unittest scripts.test_sync_game
       - name: Build (static export, includes typecheck)
         run: npm run build
 

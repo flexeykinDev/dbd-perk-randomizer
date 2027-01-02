@@ -25,7 +25,7 @@ export const PRESENTATION_LABEL: Record<Presentation, { ru: string; en: string }
 };
 
 export const PRESENTATION_HINT: Record<Presentation, { ru: string; en: string }> = {
-  classic: { ru: "Карточки по очереди", en: "Cards, one after another" },
+  classic: { ru: "Плавное раскрытие слева направо", en: "Reveal cards from left to right" },
   minimal: { ru: "Билд появляется сразу", en: "The build is just there" },
   impact: { ru: "Все четыре разом", en: "All four at once" },
   ritual: { ru: "Вихрь Сущности — только ПК", en: "The Entity's vortex — PC only" },

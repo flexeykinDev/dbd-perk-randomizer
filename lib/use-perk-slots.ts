@@ -67,9 +67,10 @@ export function usePerkSlots({
   // Separate from pins because they mean opposite things: a pin says "never
   // change this", a single-slot reroll says "change *only* this". Cleared by
   // a full regenerate, which supersedes them.
-  const [slotOverrides, setSlotOverrides] = useState<Record<number, string>>(
-    {},
-  );
+  const [slotOverrides, setSlotOverrides] = useState<Record<number, string>>({});
+  // A slot edit can free a displaced card that would otherwise move a
+  // neighbour on recomputation. Keep that layout only for this exact draw.
+  const [edited, setEdited] = useState<{ draw: Perk[]; cards: Perk[] } | null>(null);
 
   /** A slot-keyed map is only usable here if the perk it names is still
    *  eligible. Pins and single-slot rerolls both survive in state across
@@ -109,63 +110,41 @@ export function usePerkSlots({
   const perks = useMemo(() => {
     if (fixedBuild || basePerks.length === 0) return basePerks;
 
-    // basePerks is rolled with spares (see above), so the character's
-    // teachables aren't necessarily inside the first perkCount of it —
-    // getRandomPerksWithTeachables guarantees they're somewhere in what it
-    // returns and then shuffles. Float them forward, keeping roll order
-    // among the winners so the build still *displays* shuffled rather than
-    // sorted, and leave the losers behind as the spare pool. Depends only
-    // on the roll, never on pins or rerolls, so it can't shift anything.
-    const character = guaranteeTeachables ? selectedCharacter : null;
-    let ordered = basePerks;
-    if (character) {
-      const winners = new Set(
-        [
-          ...basePerks.filter((p) => p.character === character),
-          ...basePerks.filter((p) => p.character !== character),
-        ]
-          .slice(0, perkCount)
-          .map((p) => p.slug),
-      );
-      ordered = [
-        ...basePerks.filter((p) => winners.has(p.slug)),
-        ...basePerks.filter((p) => !winners.has(p.slug)),
-      ];
-    }
-
-    const pins = resolveSlotMap(pinnedPerkSlots);
-    const rerolled = resolveSlotMap(slotOverrides);
+    if (edited?.draw === basePerks) return edited.cards;
 
     const out: (Perk | undefined)[] = new Array(perkCount);
     const claimed = new Set<string>();
-    for (let i = 0; i < perkCount; i++) {
-      // A pin wins over a single-slot reroll on the same slot: they can only
-      // coexist when you pin a slot you'd rerolled, and then they name the
-      // same perk anyway.
-      const fixed = pins.get(i) ?? rerolled.get(i);
-      if (fixed) {
-        out[i] = fixed;
-        claimed.add(fixed.slug);
-      }
+    function assign(slot: number, perk: Perk) {
+      if (out[slot] || claimed.has(perk.slug)) return;
+      out[slot] = perk;
+      claimed.add(perk.slug);
     }
 
-    let spare = perkCount;
+    // Pins take priority even if an old override on a different slot
+    // becomes eligible again when the count increases.
+    for (const [slot, perk] of resolveSlotMap(pinnedPerkSlots)) assign(slot, perk);
+    for (const [slot, perk] of resolveSlotMap(slotOverrides)) assign(slot, perk);
+
+    // Pick the winners from every unclaimed card, including those displaced
+    // by a pin. In a pool of exactly four there are no spare cards.
+    const available = basePerks.filter((p) => !claimed.has(p.slug));
+    const character = guaranteeTeachables ? selectedCharacter : null;
+    const candidates = character
+      ? [...available.filter((p) => p.character === character),
+          ...available.filter((p) => p.character !== character)]
+      : available;
+    const winners = new Set(candidates.slice(0, perkCount - claimed.size));
+    const ordered = basePerks.filter((p) => winners.has(p));
     for (let i = 0; i < perkCount; i++) {
-      if (out[i]) continue;
-      // Normally just `ordered[i]`. The loop only advances into the spares
-      // when a fixed slot has already claimed that perk, which can't happen
-      // from pinning or rerolling alone (a pin names the perk already in
-      // its slot, and rerollSlot draws from outside the roll entirely) —
-      // only from the roll itself changing underneath a pin, e.g. when
-      // Battle Royale shrinks the pool.
-      let pick = ordered[i];
-      while (pick && claimed.has(pick.slug)) pick = ordered[spare++];
-      if (!pick) break;
-      claimed.add(pick.slug);
-      out[i] = pick;
+      if (winners.has(basePerks[i])) assign(i, basePerks[i]);
+    }
+    const displaced = ordered.filter((p) => !claimed.has(p.slug));
+    for (let i = 0; i < perkCount; i++) {
+      if (!out[i] && displaced.length) assign(i, displaced.shift()!);
     }
     return out.filter((p): p is Perk => !!p);
   }, [
+    edited,
     slotOverrides,
     basePerks,
     pinnedPerkSlots,
@@ -176,27 +155,17 @@ export function usePerkSlots({
     selectedCharacter,
   ]);
 
-  /** Rerolls a single slot, leaving the other three exactly as they are.
-   *
-   *  The replacement is drawn from outside `basePerks` entirely, not merely
-   *  outside the visible build. basePerks holds spares that the overlay
-   *  above uses to fill the unpinned slots, so a replacement taken from
-   *  that set would be removed from the fill pool and shunt every later
-   *  slot along by one — a "reroll one slot" that visibly changes three. */
+  /** Reroll a visible slot without moving the others, even if its
+   *  replacement is in the reserve part of this draw. */
   const rerollSlot = useCallback(
     (slot: number) => {
-      if (fixedBuild || slot >= perkCount) return;
-      // A pinned slot is the one thing that outranks this. Rerolling it
-      // would make the padlock a lie.
-      if (pinnedPerkSlots[slot]) return;
-      // After the guards, not before: pressing "3" on a pinned slot, or on a
-      // slot that does not exist, must not click as though something rolled.
-      playSound("deal");
+      if (fixedBuild || !perks[slot]) return;
+      if (pinnedPerkSlots[slot] === perks[slot].slug) return;
 
+      // Reserve only visible cards. The hidden tail of the draw can be
+      // the entire remaining pool after exclusions or Battle Royale.
       const blocked = new Set(combinedExcluded);
-      for (const p of basePerks) blocked.add(p.slug);
       for (const p of perks) blocked.add(p.slug);
-      for (const slug of Object.values(slotOverrides)) blocked.add(slug);
 
       // With "guarantee teachables" on, rerolling a slot that holds one of
       // the character's perks should hand back another of *their* perks —
@@ -220,17 +189,19 @@ export function usePerkSlots({
       )[0];
       if (!replacement) return; // pool has nothing left to offer
 
+      playSound("deal");
+      const cards = [...perks];
+      cards[slot] = replacement;
+      setEdited({ draw: basePerks, cards });
       const slug = replacement.slug;
       setSlotOverrides((prev) => ({ ...prev, [slot]: slug }));
     },
     [
       fixedBuild,
-      perkCount,
       pinnedPerkSlots,
       combinedExcluded,
       basePerks,
       perks,
-      slotOverrides,
       guaranteeTeachables,
       selectedCharacter,
       role,
@@ -239,28 +210,25 @@ export function usePerkSlots({
   );
 
   const togglePin = useCallback((slot: number, slug: string) => {
+    if (fixedBuild || perks[slot]?.slug !== slug) return;
+    const unpin = pinnedPerkSlots[slot] === slug;
+    setEdited({ draw: basePerks, cards: perks });
+    if (unpin) setSlotOverrides((prev) => ({ ...prev, [slot]: slug }));
     setPinnedPerkSlots((prev) => {
       const next = { ...prev };
-      if (next[slot] === slug) {
-        delete next[slot];
-        // Unpinning must not change what's on screen. A pin masks whatever
-        // the roll put in that slot, so simply dropping it would uncover a
-        // different perk — turning "this may change from now on" into "this
-        // changes right now". Handing the slot to the single-slot-reroll
-        // map keeps the same perk visible until something actually rerolls
-        // it, which is the promise the padlock made.
-        setSlotOverrides((o) => ({ ...o, [slot]: slug }));
-      } else {
-        next[slot] = slug;
+      // A dormant pin can refer to this perk at a higher slot count.
+      for (const key of Object.keys(next)) {
+        if (next[Number(key)] === slug) delete next[Number(key)];
       }
+      if (!unpin) next[slot] = slug;
       return next;
     });
-  }, []);
+  }, [basePerks, fixedBuild, perks, pinnedPerkSlots]);
 
-  /** Drops the single-slot rerolls. A whole-build roll supersedes them —
-   *  they were adjustments to the build being replaced. Pins are the
-   *  opposite and deliberately survive. */
-  const clearSlotOverrides = useCallback(() => setSlotOverrides({}), []);
+  const clearSlotOverrides = useCallback(() => {
+    setSlotOverrides({});
+    setEdited(null);
+  }, []);
 
   return { perks, pinnedPerkSlots, togglePin, rerollSlot, clearSlotOverrides };
 }

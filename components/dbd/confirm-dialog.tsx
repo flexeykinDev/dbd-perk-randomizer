@@ -26,6 +26,7 @@ export function ConfirmDialog({
     <AnimatePresence>
       {open && (
         <motion.div
+          transition={{ duration: 0.14 }}
           initial={{ opacity: 0, pointerEvents: "none" }}
           animate={{ opacity: 1, pointerEvents: "auto" }}
           exit={{ opacity: 0, pointerEvents: "none" }}
@@ -33,10 +34,10 @@ export function ConfirmDialog({
           className="fixed inset-0 z-[60] flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
         >
           <motion.div
-            initial={{ opacity: 0, scale: 0.95, y: 10 }}
+            initial={{ opacity: 0, scale: 0.99, y: 4 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
-            exit={{ opacity: 0, scale: 0.95, y: 10 }}
-            transition={{ type: "spring", stiffness: 400, damping: 32 }}
+            exit={{ opacity: 0, scale: 0.99, y: 4 }}
+            transition={{ duration: 0.16, ease: [0.2, 0, 0, 1] }}
             onClick={(e) => e.stopPropagation()}
             className="w-full max-w-sm rounded-2xl border border-border bg-surface p-5 shadow-2xl"
           >

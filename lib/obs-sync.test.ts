@@ -10,6 +10,8 @@ import {
   getOrCreateRoomCode,
   loadLastObsState,
   publishObsState,
+  readObsPayload,
+  subscribeObsState,
   type ObsPerk,
 } from "./obs-sync";
 
@@ -149,8 +151,67 @@ test("an optional field left undefined is dropped rather than stored as null", (
 test("a corrupt stored state reads as nothing rather than throwing", () => {
   for (const bad of ["not json", "null", "[]", '{"role":"survivor"}']) {
     localStorage.setItem(STATE_KEY, bad);
-    // Either a usable payload or null — never an exception into the overlay.
-    const restored = loadLastObsState();
-    if (restored) assert.equal(typeof restored, "object");
+    assert.equal(loadLastObsState(), null);
   }
+});
+
+test("the overlay keeps the latest usable roll across replay, repair and teardown", (t) => {
+  const first = { role: "killer", language: "en", perks: [perk("a")], updatedAt: 20 };
+  assert.equal(loadLastObsState(), null);
+  // Another tab publishes after the overlay's initial read but before subscribe.
+  localStorage.setItem(STATE_KEY, JSON.stringify(first));
+  const rolls: string[] = [];
+  const stop = subscribeObsState((state) => rolls.push(state.perks[0].slug));
+  t.after(stop);
+  assert.deepEqual(rolls, ["a"]);
+  const emit = (value: unknown) => window.dispatchEvent(new window.StorageEvent("storage", {
+    key: STATE_KEY, newValue: JSON.stringify(value),
+  }));
+  emit(first);
+  emit({ ...first, updatedAt: 19, perks: [perk("old")] });
+  emit({ ...first, updatedAt: 50, perks: [null] });
+  emit({ ...first, updatedAt: 50, vote: { endsAt: 100 } });
+  const second = { ...first, updatedAt: 21, perks: [perk("b")] };
+  emit(second);
+  emit(second);
+  emit({ updatedAt: 21, perks: second.perks, language: "en", role: "killer" });
+  emit({ ...second, perks: [perk("c")] }); // A different roll in the same millisecond.
+  stop();
+  emit({ ...first, updatedAt: 22 });
+  assert.deepEqual(rolls, ["a", "b", "c"]);
+});
+
+test("Firebase's empty build clears the overlay while a broken local mirror is ignored", () => {
+  const empty = { role: "survivor", language: "ru", updatedAt: 42 };
+  assert.deepEqual(readObsPayload(empty, "firebase"), { ...empty, perks: [] });
+  assert.equal(readObsPayload(empty, "local"), null);
+  assert.equal(readObsPayload(null, "firebase"), null);
+});
+
+test("Firebase and local representations yield the same roll fingerprint", () => {
+  const local = {
+    role: "killer", language: "en", updatedAt: 42, perks: [perk("a")],
+    vote: { endsAt: 100, tally: { 1: 2, 2: 3, 3: 0, 4: 0 } },
+  };
+  const remote = {
+    updatedAt: 42, language: "en", role: "killer",
+    vote: { tally: [null, 2, 3, 0, 0], endsAt: 100 },
+    perks: [{ name: { ru: "a", en: "a" }, icon: perk("a").icon, slug: "a" }],
+  };
+  const parsed = readObsPayload(local, "local");
+  assert.deepEqual(parsed, local);
+  assert.equal(JSON.stringify(parsed), JSON.stringify(readObsPayload(remote, "firebase")));
+});
+
+test("opening a foreign room never shows the local board as its initial roll", (t) => {
+  const code = getOrCreateRoomCode();
+  const other = code === "ABCDEFGH" ? "ABCDEFGJ" : "ABCDEFGH";
+  localStorage.setItem(STATE_KEY, JSON.stringify({
+    role: "survivor", language: "ru", perks: [perk("local")],
+  }));
+  t.after(() => window.history.replaceState({}, "", "/"));
+  window.history.replaceState({}, "", "/?obs=1&room=" + other);
+  assert.equal(loadLastObsState(), null);
+  window.history.replaceState({}, "", "/?obs=1&room=" + code);
+  assert.equal(loadLastObsState()?.perks[0].slug, "local");
 });

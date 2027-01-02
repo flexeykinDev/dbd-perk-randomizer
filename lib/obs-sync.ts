@@ -149,7 +149,12 @@ function randomRoomCode(): string {
  *  visitor who's never opened the OBS Overlay modal never starts writing to
  *  Firebase on every single generate. */
 function peekRoomCode(): string | null {
-  return safeGet("local", ROOM_STORAGE_KEY);
+  const room = safeGet("local", ROOM_STORAGE_KEY);
+  return room && validRoom(room) ? room : null;
+}
+
+function validRoom(room: string): boolean {
+  return room.length === ROOM_CODE_LENGTH && [...room].every((c) => ROOM_CODE_ALPHABET.includes(c));
 }
 
 /** This browser's OBS room code, creating and persisting one on first call.
@@ -164,6 +169,8 @@ export function getOrCreateRoomCode(): string {
   return code;
 }
 
+let publishGeneration = 0;
+
 export function publishObsState(
   payload: Omit<ObsSyncPayload, "updatedAt">,
 ): void {
@@ -173,13 +180,15 @@ export function publishObsState(
 
   const room = peekRoomCode();
   if (!room) return;
+  const generation = ++publishGeneration;
 
   // Status set before the SDK is even here: a publish is in flight from the
   // player's point of view the moment they roll, and leaving the row on its
   // previous value until a network import resolves would show "synced" for a
   // build that has not been sent yet.
   setPublishStatus({ state: "syncing" });
-  void loadFirebase().then((fb) => {
+  void loadFirebase().then(async (fb) => {
+    if (generation !== publishGeneration) return;
     if (!fb) {
       // A room exists but Firebase isn't configured or could not load — the
       // cross-profile bridge silently can't work, which is exactly the case
@@ -187,7 +196,12 @@ export function publishObsState(
       setPublishStatus({ state: "error" });
       return;
     }
-    publishToRoom(fb, room, full);
+    await publishToRoom(fb, room, full);
+    if (generation === publishGeneration) {
+      setPublishStatus({ state: "synced", lastSyncedAt: Date.now() });
+    }
+  }).catch(() => {
+    if (generation === publishGeneration) setPublishStatus({ state: "error" });
   });
 }
 
@@ -195,7 +209,7 @@ function publishToRoom(
   fb: NonNullable<Awaited<ReturnType<typeof loadFirebase>>>,
   room: string,
   full: ObsSyncPayload,
-): void {
+): Promise<void> {
   const roomRef = fb.ref(fb.db, `obs-rooms/${room}`);
   // Firebase's set() rejects a value tree containing a literal `undefined`
   // *synchronously* — it throws before ever returning the promise the
@@ -205,19 +219,6 @@ function publishToRoom(
   // JSON round-tripping drops `undefined`-valued keys the same way
   // JSON.stringify always has, which is exactly what Firebase needs here.
   const firebaseSafe = JSON.parse(JSON.stringify(full)) as ObsSyncPayload;
-  fb.set(roomRef, firebaseSafe)
-    .then(() => {
-      setPublishStatus({ state: "synced", lastSyncedAt: Date.now() });
-    })
-    .catch(() => {
-      // Still best-effort — a failure here is not a crash, because the
-      // same-profile BroadcastChannel path above already covers an overlay
-      // sharing this browser. But it is no longer silent: this is exactly
-      // the case where the overlay running in OBS's own profile stops
-      // updating while everything on the streamer's screen still looks
-      // fine, so the status is surfaced rather than swallowed.
-      setPublishStatus({ state: "error" });
-    });
   // Deliberately no onDisconnect(...).remove() here: Firebase fires that on
   // *any* dropped connection — a laptop sleeping, a brief wifi hiccup, even
   // just backgrounding the tab — not just an intentionally closed session,
@@ -228,10 +229,50 @@ function publishToRoom(
   // build is a far smaller problem than that, and at a few hundred bytes
   // per room, leaving abandoned rooms in the database costs nothing
   // meaningful at this site's scale.
+  return fb.set(roomRef, firebaseSafe);
+}
+
+// JSON parsing alone does not ensure the overlay can iterate over the pieces
+// or dereference a translated label and the vote tally.
+export function readObsPayload(value: unknown, source: "local" | "firebase"): ObsSyncPayload | null {
+  if (!value || typeof value !== "object") return null;
+  const data = value as Partial<ObsSyncPayload>;
+  const { role, language, character, updatedAt, vote } = data;
+  // Realtime Database drops empty arrays. An empty build is a valid reset.
+  const pieces = source === "firebase" && data.perks == null ? [] : data.perks;
+  if ((role !== "killer" && role !== "survivor") ||
+      (language !== "en" && language !== "ru") ||
+      (character != null && typeof character !== "string") ||
+      ((source === "firebase" || updatedAt !== undefined) && !Number.isFinite(updatedAt)) ||
+      !Array.isArray(pieces)) return null;
+
+  // Rebuild only the fields we display in a fixed order. The database can
+  // return different key ordering and represent a 1-based tally as an array.
+  const perks: ObsPerk[] = [];
+  for (const piece of pieces) {
+    if (typeof piece?.slug !== "string" || typeof piece.icon !== "string" ||
+        typeof piece.name?.ru !== "string" || typeof piece.name?.en !== "string") return null;
+    const { slug, icon, name: { ru, en } } = piece;
+    perks.push({ slug, icon, name: { ru, en } });
+  }
+  // Legacy local snapshots predate updatedAt.
+  const payload: ObsSyncPayload = { role, language, perks, updatedAt: updatedAt ?? 0 };
+  if (character != null) payload.character = character;
+  if (vote != null) {
+    const { endsAt, tally } = vote;
+    if (!Number.isFinite(endsAt) ||
+        !([1, 2, 3, 4] as const).every((slot) => Number.isFinite(tally?.[slot]))) return null;
+    payload.vote = { endsAt, tally: { 1: tally[1], 2: tally[2], 3: tally[3], 4: tally[4] } };
+  }
+  return payload;
 }
 
 export function loadLastObsState(): ObsSyncPayload | null {
-  return safeGetJSON<ObsSyncPayload | null>("local", STORAGE_KEY, null);
+  if (typeof window !== "undefined") {
+    const room = new URLSearchParams(window.location.search).get("room");
+    if (room && room !== peekRoomCode()) return null;
+  }
+  return readObsPayload(safeGetJSON<unknown>("local", STORAGE_KEY, null), "local");
 }
 
 /** @param room The OBS overlay's own room code, read from its URL
@@ -244,22 +285,40 @@ export function subscribeObsState(
 ): () => void {
   if (typeof window === "undefined") return () => {};
 
-  const ch = getChannel();
+  // A local board should never replace a different streamer's room.
+  const local = !room || room === peekRoomCode();
+  const ch = local ? getChannel() : null;
+  let latest: ObsSyncPayload | null = null;
+  let cancelled = false;
+  function deliver(payload: ObsSyncPayload | null) {
+    if (cancelled || !payload) return;
+    // The local mirror, BroadcastChannel and the room can all deliver
+    // the same roll. A delayed room snapshot must not undo a newer roll.
+    if (latest && payload.updatedAt < latest.updatedAt) return;
+    if (latest && payload.updatedAt === latest.updatedAt &&
+        JSON.stringify(payload) === JSON.stringify(latest)) return;
+    latest = payload;
+    callback(payload);
+  }
   function handleMessage(e: MessageEvent<ObsSyncPayload>) {
-    callback(e.data);
+    deliver(readObsPayload(e.data, "local"));
   }
   ch?.addEventListener("message", handleMessage);
 
   function handleStorage(e: StorageEvent) {
     if (e.key !== STORAGE_KEY || !e.newValue) return;
     try {
-      callback(JSON.parse(e.newValue) as ObsSyncPayload);
+      deliver(readObsPayload(JSON.parse(e.newValue), "local"));
     } catch {
       // Ignore a malformed write — the overlay just keeps showing whatever
       // it last had rather than crashing on someone else's bad data.
     }
   }
-  window.addEventListener("storage", handleStorage);
+  if (local) {
+    window.addEventListener("storage", handleStorage);
+    // A publisher may have rolled between the first render and our listeners.
+    deliver(loadLastObsState());
+  }
 
   /* Attached late, for the same reason as in lib/daily-count.ts: the caller
      needs its cleanup synchronously and the SDK arrives when it arrives.
@@ -267,14 +326,12 @@ export function subscribeObsState(
      unmounting while the import is still in flight — without it the listener
      would attach to a subscription nobody is holding any more. */
   let stopRoom: (() => void) | null = null;
-  let cancelled = false;
-  if (room) {
+  if (room && validRoom(room)) {
     void loadFirebase().then((fb) => {
       if (!fb || cancelled) return;
       const roomRef = fb.ref(fb.db, `obs-rooms/${room}`);
       const handleValue = (snapshot: DataSnapshot) => {
-        const value = snapshot.val() as ObsSyncPayload | null;
-        if (value) callback(value);
+        deliver(readObsPayload(snapshot.val(), "firebase"));
       };
       fb.onValue(roomRef, handleValue);
       stopRoom = () => fb.off(roomRef, "value", handleValue);

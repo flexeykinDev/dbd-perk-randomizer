@@ -11,6 +11,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
+  connectTwitchChat,
   createChatDispatcher,
   hasPermission,
   type TwitchCommand,
@@ -59,6 +60,76 @@ test("a plain viewer's command is dispatched with its argument", () => {
   assert.equal(handle(line(VIEWER, "!reroll 3")), "triggered");
   assert.equal(triggered.length, 1);
   assert.equal(triggered[0].args, "3");
+});
+
+test("duplicate triggers cannot reroll and paste on the same line", () => {
+  const second: TwitchCommand = {
+    trigger: "!Reroll",
+    permission: "everyone",
+    cooldownMs: 0,
+    onTrigger: () => assert.fail("a duplicate trigger fired"),
+  };
+  const { handle, triggered } = harness({ permission: "mods", cooldownMs: 5000 }, [second]);
+  assert.equal(handle(line(VIEWER, "!reroll")), "denied");
+  assert.equal(handle(line(MOD, "!reroll")), "triggered");
+  assert.equal(handle(line(MOD, "!reroll")), "cooling-down");
+  assert.equal(triggered.length, 1);
+});
+
+test("a channel marker inside another chat's text is not a command", () => {
+  const { handle } = harness();
+  assert.equal(handle(line(VIEWER, `hello PRIVMSG #${CHANNEL} :!reroll`, "other")), "ignored");
+});
+
+test("a reconnect retains message IDs and disconnect stops pending events and retries", (t) => {
+  t.mock.timers.enable({ apis: ["setTimeout"] });
+  const sockets: Socket[] = [];
+  class Socket {
+    onopen = () => {};
+    onclose = () => {};
+    onerror = () => {};
+    onmessage!: (event: { data: string }) => void;
+    sent: string[] = [];
+    constructor() { sockets.push(this); }
+    send(data: string) { this.sent.push(data); }
+    close() { this.onclose(); }
+  }
+  const original = globalThis.WebSocket;
+  globalThis.WebSocket = Socket as unknown as typeof WebSocket;
+  t.after(() => { globalThis.WebSocket = original; });
+  const states: string[] = [];
+  const messages: string[] = [];
+  const commands: string[] = [];
+  const stop = connectTwitchChat({
+    channel: CHANNEL,
+    commands: [{
+      trigger: "!reroll", permission: "everyone", cooldownMs: 0,
+      onTrigger: (args) => commands.push(args),
+    }],
+    onStateChange: (state) => states.push(state),
+    onMessage: (_, text) => messages.push(text),
+  });
+  const first = sockets[0];
+  first.onopen();
+  assert.ok(first.sent.includes(`JOIN #${CHANNEL}`));
+  const a = line("id=a", "!reroll 1");
+  const b = line("id=b", "!reroll 1");
+  first.onmessage({ data: `${a}\r\n${a}\r\n:tmi.twitch.tv RECONNECT\r\n` });
+  t.mock.timers.tick(3000);
+  assert.equal(sockets.length, 2);
+  const second = sockets[1];
+  second.onopen();
+  first.onmessage({ data: line("id=stale", "!reroll 3") });
+  second.onmessage({ data: `${a}\r\n${b}\r\n` });
+  second.close();
+  stop();
+  second.onmessage({ data: line("id=late", "!reroll 2") });
+  second.onerror();
+  t.mock.timers.tick(6000);
+  assert.equal(sockets.length, 2);
+  assert.equal(states.at(-1), "disconnected");
+  assert.deepEqual(commands, ["1", "1"]);
+  assert.deepEqual(messages, ["!reroll 1", "!reroll 1"]);
 });
 
 test("a command with no argument passes an empty string, not undefined", () => {

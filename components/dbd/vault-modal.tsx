@@ -164,9 +164,10 @@ export function VaultModal({
           ref={attachCard}
           {...dialogProps}
           onClick={(e) => e.stopPropagation()}
-          initial={{ opacity: 0, scale: 0.97 }}
+          transition={{ duration: 0.16, ease: "easeOut" }}
+          initial={{ opacity: 0, scale: 0.99 }}
           animate={{ opacity: 1, scale: 1 }}
-          exit={{ opacity: 0, scale: 0.97 }}
+          exit={{ opacity: 0, scale: 0.99 }}
           className="modal-card library-dialog flex w-full max-w-2xl flex-col overflow-hidden rounded-2xl border border-border bg-background shadow-2xl"
         >
           <div className="flex items-center justify-between border-b border-border p-4">

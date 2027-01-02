@@ -1,0 +1,222 @@
+/* Fog · local edition */
+:root:not([data-theme=light]):not([data-theme=pixel]){
+ --background:#090f10;--surface:#141d1e;--surface-hover:#233031;--border:#334041;--foreground:#f6f3eb;--muted:#aab8b6;
+ --accent:#ffbe72;--accent-strong:#ffda99;--accent-foreground:#201608;
+ --role-survivor:#88dece;--role-killer:#ff887b;--highlight-survivor:#90e1ce;--highlight-killer:#ff998b;
+}
+:root{--display:var(--font-oswald),Impact,sans-serif;--mono:var(--font-plex-mono),monospace}
+:root[data-theme=light]{--accent:#884308;--surface:#fffcf6;--background:#eeeae1;--muted:#4e5653;--border:#c9c6bd;--surface-hover:#e3e1d9;--role-survivor:#03655c}
+.app-shell:has(.dbd-home){
+ background:linear-gradient(to bottom,transparent 0%,var(--background) 100%) 0 0/100% max(50vw,620px) no-repeat,
+ url("./fog.webp") 65% 3.2rem/max(100%,1296px) auto no-repeat;
+}
+:root[data-theme=light] .app-shell:has(.dbd-home){background:linear-gradient(#eeeae1cc,#eeeae1),url("./fog.webp") center top/cover}
+.fog-nav {background:#080e10c9;backdrop-filter:blur(16px);border-color:#ffffff20;color:#fff}
+.fog-nav nav, .app-shell > footer > div {max-width:72rem}
+.fog-nav nav {min-height:4.25rem}
+.fog-brand {font:600 1.25rem var(--display);letter-spacing:.03em;text-transform:uppercase;color:#fff}
+.fog-brand b{font-weight:400;color:#cddad7}
+.fog-nav nav>div :is(button,a){border:0;border-radius:4px;color:#d9e3df;min-height:2.5rem}
+.fog-nav nav>div :is(button,a):hover{background:#ffffff14}
+.fog-nav .clock-dot,.fog-nav .clock-shine{display:none}
+.fog-nav nav>div a:first-child{margin-right:1rem}
+.dbd-home {max-width:65rem}
+.fog-heading {margin:clamp(1rem,5vh,4rem) 0 1.65rem}
+.fog-caption{display:flex;align-items:center;gap:1rem;font:500 .75rem var(--mono);letter-spacing:.17em;color:var(--accent);text-transform:uppercase}
+.fog-caption::before{content:"";width:2rem;height:2px;background:currentColor}
+.fog-caption a{color:var(--muted);letter-spacing:.035em;border-left:1px solid var(--border);padding-left:1rem}
+.fog-caption a:hover{text-decoration:underline}
+.fog-heading h1{font:600 clamp(2.6rem,5.3vw,4.4rem)/1.13 var(--display);letter-spacing:-.03em;text-transform:uppercase;margin-top:.55rem}
+.dbd-home .build-board{gap:1.15rem}
+.board-tools{gap:.4rem;border-bottom:1px solid var(--border);padding-bottom:.65rem}
+.board-tools > button[aria-pressed],.board-tools div>button:not([role=switch]),.board-tools button[aria-controls="setup-panel"]{
+ display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:2.6rem;
+ border-radius:4px;font-weight:500;
+}
+.board-tools > button[aria-pressed]{color:var(--foreground);background:var(--background);border:1px solid var(--border);padding-inline:1rem}
+.board-tools > button[aria-pressed=true]{color:var(--side);background:color-mix(in srgb,var(--side) 12%,var(--background));border-color:color-mix(in srgb,var(--side) 65%,transparent)}
+.board-tools button[aria-controls="setup-panel"]{margin-left:auto}
+.fog-utilities > div:first-child{background:none;border:0;padding:0;gap:0}
+.board-tools .fog-utilities button,.board-tools button[aria-controls="setup-panel"]{color:var(--foreground);padding-inline:.75rem}
+.board-tools button:hover,.fog-actions button:hover{color:var(--accent);background:var(--surface-hover)}
+#setup-panel button,.more-panel input,.fog-actions button,.fog-actions a{border-radius:4px}
+.fog-cards, .fog-loadout{max-width:none;gap:1rem}
+.dbd-home .fog-cards [data-perk-card]{
+ --pos:12%;border-radius:5px;border-color:color-mix(in srgb,var(--side) 20%,var(--border));
+ background:linear-gradient(180deg,#07121282, #111b1dee 68%,#101819 95%),url("./fog.webp") var(--pos) 50% / 400% auto no-repeat,#10191a;
+ color:#f7f4ee;isolation:isolate;gap:0;padding:.75rem .65rem 1.1rem;min-height:clamp(15rem,21vw,17.5rem);
+}
+.dbd-home .fog-cards [data-perk-card]:nth-child(2){--pos:59%}
+.dbd-home .fog-cards [data-perk-card]:nth-child(3){--pos:78%}
+.dbd-home .fog-cards [data-perk-card]:nth-child(4){--pos:98%}
+.dbd-home .fog-cards [data-perk-card]::before{
+ top:38%;width:41%;max-width:6.4rem;border-color:color-mix(in srgb,var(--side) 48%,transparent);
+ background:linear-gradient(135deg,color-mix(in srgb,var(--side) 12%,#101919),#0b1214);
+ outline:1px solid color-mix(in srgb,var(--side) 17%,transparent);outline-offset:5px;
+ transition:transform .25s,border-color .25s;
+}
+.dbd-home .fog-cards [data-perk-card]:hover{border-color:var(--side);translate:0 -3px}
+.dbd-home .fog-cards [data-perk-card]:hover::before{transform:translate(-50%,-50%) rotate(45deg) scale(1.05);border-color:var(--side)}
+.dbd-home .fog-cards [data-perk-card] img.icon-art{position:absolute;top:38%;translate:0 -50%;width:58%;height:auto;max-width:9rem;filter:drop-shadow(0 3px 4px #0006)}
+.fog-index{position:absolute;left:1rem;top:.8rem;color:#c0d0cc;font:400 .72rem var(--mono);letter-spacing:.12em}
+.fog-perk-name{font:500 clamp(1rem,1.52vw,1.3rem)/1.16 var(--display);margin-top:auto;min-height:2.32em;display:flex;align-items:center;justify-content:center;text-wrap:balance;overflow-wrap:anywhere}
+.fog-origin{font-size:.77rem;line-height:1.3;color:#b1bfbe;margin-top:.1rem}
+.dbd-home [data-perk-card] button{color:#e2eeed;background:#0a1315db;border-radius:4px}
+.fog-loadout{background:var(--surface);border-radius:5px;justify-content:space-evenly}
+.fog-loadout [data-piece-slug]{border-radius:5px}
+.dbd-home .board-roll {border-radius:3px;min-height:3.6rem;font:550 1.145rem var(--display);letter-spacing:.045em;text-transform:uppercase;min-width:min(100%,25rem);justify-content:center;position:relative;bottom:auto;margin-top:0}
+.board-roll kbd{font:500 .72rem var(--mono)}
+.dbd-home .fog-actions{display:flex;flex-flow:row wrap;justify-content:center;gap:.5rem 1.5rem}
+.fog-export{width:100%;max-width:none;display:flex;flex-flow:row wrap;justify-content:center}
+.dbd-home details summary{list-style:none;font:500 .74rem var(--mono);text-transform:uppercase;letter-spacing:.12em}
+.dbd-home details summary:before{content:"+ ";color:var(--accent)}
+.dbd-home details[open] summary:before{content:"− "}
+.app-shell footer{background:transparent}
+.app-shell footer img{width:1.6rem;height:1.6rem}
+.app-shell footer>div{padding-block:1.1rem}
+/* Dialogs, library and pickers */
+.app-shell .modal-card, .modal-card, .more-panel, [role=listbox] {
+ border-radius:7px; border:1px solid var(--border);color:var(--foreground);
+ background-color:var(--surface);text-align:left;box-shadow:0 24px 96px #0008;
+}
+.modal-card {border-top:2px solid color-mix(in srgb,var(--accent) 70%,var(--surface))}
+.modal-card :is(input:not([type=checkbox],[type=range]),select),.modal-card button:not([role=switch]),.modal-card :is(.rounded-xl,.rounded-2xl){border-radius:4px}
+.modal-card input:focus-visible, .dbd-home button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.modal-card > div:first-child:has(button) {padding:1.05rem 1.3rem;gap:.75rem}
+.modal-card > div:first-child :is(p.font-semibold,h2),.library-dialog>div:first-child p:first-child,.obs-top h2,.detail-heading .font-semibold{
+ font:500 1.45rem/1.26 var(--display);letter-spacing:.01em;
+}
+.modal-card .text-hint,.obs-editor .text-hint{font-size:.8rem;line-height:1.5}
+.modal-card button[aria-label]:hover{color:var(--accent)}
+.modal-card .overflow-y-auto,.modal-scroll {scrollbar-color:var(--muted) transparent}
+.modal-card .sticky:has(input){padding-block:.75rem}
+.modal-card .grid button:has(img){background:var(--background);border-radius:4px}
+.modal-card .grid button:has(img):hover{background:var(--surface-hover);border-color:var(--accent)}
+.library-dialog .modal-scroll>button {background:var(--background);border-radius:4px}
+.library-dialog .modal-scroll>button:hover{background:var(--surface-hover)}
+.library-dialog .modal-scroll>button>p:first-child{font:500 1.14rem var(--display);color:var(--accent)}
+.library-dialog li:has(img){border-radius:4px}
+.library-dialog .preset-pieces {border-top:1px solid var(--border);padding-top:.75rem}
+.modal-card.detail-card{max-width:35rem}
+.detail-card .detail-heading{padding:1.4rem 1.5rem .85rem}
+.detail-card .detail-heading .icon-art{width:4rem;height:4rem}
+.detail-card .detail-heading .font-semibold{font-size:1.65rem}
+.detail-card .detail-effect,.detail-card .detail-actions{padding-inline:1.5rem}
+.detail-card .detail-tabs button,.obs-top [role=tab]{border-radius:0}
+.detail-tabs button[aria-pressed=true],.obs-top [role=tab][aria-selected=true]{border-bottom-color:var(--accent);color:var(--accent)}
+.detail-effect li>span:first-child{border-radius:0;transform:rotate(45deg);background:var(--accent)}
+.detail-actions{background:var(--background);padding-block:.7rem}
+.detail-actions button{color:var(--accent)}
+.more-panel {padding:.6rem;z-index:45}
+.board-tools .more-panel button{justify-content:flex-start}
+/* OBS studio */
+.modal-card.obs-editor {max-width:72rem;max-height:calc(100dvh - 2.5rem);padding:0 1.5rem 1.5rem}
+.obs-editor {text-align:left}
+.obs-editor .obs-top {background:var(--surface);padding-top:1.2rem}
+.obs-top header>div>span{border-radius:4px}
+.obs-top [role=tablist]{gap:1.65rem}
+.obs-editor .obs-workspace > div:first-child {display:flex;flex-direction:column;align-self:start}
+.obs-link code {font:400 .78rem var(--mono);line-height:1.7}
+.obs-link :is(button,a,code){border-radius:4px}
+.obs-monitor,.fog-monitor{order:-1}
+.fog-monitor h3{font:500 1.2rem var(--display);color:var(--foreground)}
+.fog-monitor [data-scene=true]{background:url("./fog.webp") 70% center/cover no-repeat #091214}
+.fog-monitor [data-scene]{border-radius:4px}
+.fog-ruler {display:flex;justify-content:space-between;align-items:center;font:400 .78rem var(--mono);color:var(--muted);gap:.65rem;margin-top:.35rem}
+.fog-ruler button{color:var(--accent);min-height:2rem;font-family:inherit;text-align:right}
+.obs-workspace h3:not(.fog-monitor h3){color:var(--foreground);font:500 1.02rem var(--display);letter-spacing:.035em}
+.obs-workspace>div+div>div:first-child {background:transparent;padding:.85rem 0;border-width:0 0 1px}
+.obs-editor [role=radiogroup] {border-radius:4px;gap:.25rem}
+.obs-editor [role=radio]{border-radius:3px;padding:.45rem .6rem;font-size:.83rem}
+.obs-editor [role=radio][aria-checked=true]{border-color:var(--accent);background:var(--accent);color:var(--accent-foreground)}
+.obs-editor [role=radio]:hover{outline:1px solid var(--accent)}
+.obs-editor input[type=range]{accent-color:var(--accent)}
+.obs-editor:not(.modal-card){background:var(--surface);border:1px solid var(--border);border-radius:6px;max-width:76rem;padding:0 1.5rem 1.5rem}
+.fog-medallion {position:relative;display:grid;place-items:center;isolation:isolate;filter:drop-shadow(0 3px 4px #0009)}
+.fog-medallion::before,.fog-medallion::after{content:"";position:absolute;inset:0;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);background:linear-gradient(140deg,#ffe6bc,#b77637,#fff1ce);z-index:-2}
+.fog-medallion::after{inset:3%;z-index:-1;background:linear-gradient(#071c20b0,#070d0ef0),url("./fog.webp") 76% center /cover}
+.fog-medallion img{width:78%;height:auto;filter:drop-shadow(0 1px 3px black)}
+[data-obs-piece][data-frame=fog]>span:last-child:not(.fog-medallion){font-family:var(--display);text-transform:uppercase;letter-spacing:.04em;color:#fff4db;background:#090e10ed;border-bottom:2px solid #ffbc70;border-radius:1px}
+/* Compact screens */
+@media(max-width:940px){
+ .fog-heading{margin:1rem 0}
+ .board-tools{justify-content:flex-start}
+ .board-tools .fog-utilities{width:100%;order:5}
+ .board-tools .fog-utilities>div{width:100%;justify-content:space-between}
+ .fog-cards{gap:.65rem}
+ .dbd-home .fog-cards [data-perk-card]{min-height:14rem}
+ .fog-origin{font-size:.72rem}
+}
+@media(max-width:639px){
+ .fog-nav nav{min-height:3.5rem;gap:4px}
+ .fog-brand{font-size:1rem}
+ .fog-brand b{display:none}
+ .fog-nav nav>div{gap:.25rem}
+ .fog-nav nav>div a:first-child{margin:0}
+ .fog-nav nav>div :is(a,button){padding-inline:.4rem;font-size:.78rem}
+ .fog-nav nav>a svg{width:1.5rem}
+ .app-shell:has(.dbd-home){background-position:0 0,82% 2.7rem;background-size:100% 29rem,60rem auto}
+ .fog-heading{margin:.5rem 0 1rem}
+ .fog-heading h1{font-size:clamp(2rem,8vw,3rem)}
+ .fog-caption{font-size:.65rem;gap:.65rem}
+ .fog-caption::before{width:1rem}
+ .fog-caption a{padding-left:.6rem}
+ .board-tools {gap:.22rem;justify-content:space-between;padding-bottom:.25rem}
+ .board-tools > button[aria-pressed],.board-tools div>button:not([role=switch]),.board-tools button[aria-controls="setup-panel"]{padding-inline:.48rem;min-height:2.55rem;font-size:.8rem;gap:.32rem}
+ .board-tools [aria-controls="setup-panel"] {font-size:0!important;margin-left:0;gap:0!important;min-width:2.55rem}
+ .board-tools [aria-controls="setup-panel"] svg{width:1.1rem;height:1.1rem}
+ .board-tools .fog-utilities button{padding-inline:.55rem}
+ .dbd-home .build-board{gap:.8rem}
+ .dbd-home .fog-cards [data-perk-card]{min-height:clamp(10.75rem,46vw,13.25rem);padding:.5rem .45rem .7rem}
+ .dbd-home .fog-cards [data-perk-card] img.icon-art,.dbd-home .fog-cards [data-perk-card]::before{top:34%}
+ .dbd-home .fog-cards [data-perk-card] img.icon-art{max-width:6.25rem}
+ .dbd-home .fog-cards [data-perk-card]::before{max-width:4.2rem}
+ .fog-index{top:.45rem;left:.55rem;font-size:.6rem}
+ .fog-perk-name{font-size:.96rem}
+ .fog-origin{font-size:.68rem}
+ .dbd-home .board-roll{min-height:3.1rem;font-size:1rem}
+ .fog-export{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.15rem}
+ .fog-export button{font-size:.78rem;padding-inline:.18rem}
+ .modal-card.obs-editor{padding:0 .9rem 1rem;scrollbar-gutter:auto}
+ .obs-top [role=tablist]{gap:.5rem}
+ .modal-card .text-hint{font-size:.75rem}
+ .modal-card > div:first-child:has(button){padding:.85rem}
+ .detail-card .detail-heading,.detail-card .detail-effect,.detail-card .detail-actions{padding-inline:1rem}
+ .detail-card .detail-heading .font-semibold{font-size:1.28rem}
+ .detail-card .detail-heading .icon-art{width:3rem;height:3rem}
+ .library-dialog .preset-pieces{grid-template-columns:1fr}
+ .preset-pieces>span{flex-direction:row}
+ .preset-pieces>span>span{text-align:left}
+ .fog-ruler{font-size:.68rem}
+}
+@media(max-width:365px){.board-tools button[aria-pressed] svg{display:none}.fog-nav nav>div{gap:0}.fog-nav nav>div :is(button,a){padding-inline:.25rem}}
+@media(prefers-reduced-motion:reduce){.dbd-home .fog-cards [data-perk-card]::before{transition:none}}
+
+#setup-panel [role=switch],.fog-actions [role=switch]{border-radius:20px}
+.fog-loadout{display:grid;grid-template-columns:1fr 2fr 1fr;gap:1rem;align-items:start}
+.fog-loadout>div{min-width:0}
+.fog-loadout [data-testid=loadout-slot-addons]>div,.fog-loadout [data-testid=loadout-slot-addons]>div>div{width:100%;justify-content:space-evenly}
+.fog-loadout .group{width:100%;min-width:0}
+.fog-loadout .group>span:last-child,.fog-loadout [data-testid=loadout-slot-power] .power-owner{width:100%;overflow-wrap:anywhere;text-wrap:balance;font-size:.88rem}
+.fog-loadout [data-testid]>span:first-child{font-family:var(--mono);letter-spacing:.13em;margin-bottom:.3rem}
+.fog-loadout [data-piece-slug]:hover{border-color:var(--side)}
+.fog-loadout [data-testid=loadout-slot-addons] .group>div:first-child{width:clamp(5rem,10vw,8rem);height:clamp(5rem,10vw,8rem)}
+.fog-heading h1,.fog-caption,.board-tools .fog-utilities>div>button,.board-tools button[aria-controls=setup-panel]{text-shadow:0 2px 6px var(--background)}
+@media(max-width:639px){
+ .fog-loadout {grid-template-columns:1fr 1fr;gap:1.2rem .75rem;padding:.9rem}
+ .fog-loadout [data-testid=loadout-slot-addons]{grid-column:span 2;grid-row:2}
+ .fog-loadout [data-testid=loadout-slot-addons] .group>div:first-child{width:5.5rem;height:5.5rem}
+ .fog-loadout [data-testid=loadout-slot-addons]>div>div{gap:.75rem}
+ .fog-utilities:has(>div>button:nth-of-type(3))>div:first-child{display:grid;grid-template-columns:1fr 1fr}
+ .fog-utilities:has(>div>button:nth-of-type(3))>div:first-child>span{display:none}
+ .fog-utilities:has(>div>button:nth-of-type(3))>div:first-child>div>button{width:100%}
+ .board-tools .fog-utilities>div>button,.board-tools .fog-utilities>div>div>button{background:#0b1417a8;border:1px solid #ffffff20;color:#fff}
+ .fog-caption a{color:var(--foreground)}
+ .fog-caption,.fog-heading h1{text-shadow:0 2px 5px var(--background)}
+ .app-shell:has(.dbd-home){background-image:linear-gradient(to bottom,#090f1022,#090f10 98%),url("./fog.webp")}
+ .fog-heading{margin-top:.35rem}
+ .fog-cards .fog-origin{overflow-wrap:anywhere}
+}
+@media(min-width:640px) and (max-width:850px){
+ .fog-loadout .group>div:first-child{width:5.5rem;height:5.5rem}
+}

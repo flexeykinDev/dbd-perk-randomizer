@@ -74,7 +74,7 @@ export function ExportRow({
         : perks.length === 0;
 
   return (
-    <div className="flex w-full max-w-xs flex-col gap-2 sm:w-auto sm:max-w-none sm:flex-row sm:items-center sm:justify-center">
+    <div className="fog-export flex w-full max-w-xs flex-col gap-2 sm:w-auto sm:max-w-none sm:flex-row sm:items-center sm:justify-center">
       <button
         type="button"
         onClick={onCopyAll}

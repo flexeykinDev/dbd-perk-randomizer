@@ -121,9 +121,12 @@ test("the Slots frame is a real reel, not one icon in a box", async ({ page }) =
 });
 
 test("the reels spin, and settle left to right", async ({ page }) => {
+  // Sample the motion on a controlled frame clock so scheduler stalls
+  // cannot make two distinct reel stops appear on the same frame.
+  await page.clock.install();
   await openOverlay(page, "&bg=slots&frame=slots&anim=spin");
 
-  const track = await page.evaluate(
+  const tracking = page.evaluate(
     () =>
       new Promise<{ settleFrame: number[]; travelled: number[] }>((resolve) => {
         const strips = () =>
@@ -158,6 +161,8 @@ test("the reels spin, and settle left to right", async ({ page }) => {
         requestAnimationFrame(tick);
       }),
   );
+  await page.clock.runFor(2700);
+  const track = await tracking;
 
   // Each reel actually scrolled a long way, rather than cutting to the result.
   for (const d of track.travelled) {

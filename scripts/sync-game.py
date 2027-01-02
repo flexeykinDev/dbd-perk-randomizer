@@ -1,9 +1,9 @@
 """Rebuild bilingual card text after the wiki inventory scrape."""
+import argparse
 import html
 import json
 import re
 import subprocess
-import sys
 import tempfile
 import unicodedata
 from pathlib import Path
@@ -66,7 +66,21 @@ def render(entry, lang, fallback):
     return text
 
 
-def sync(cache, offline):
+def normalize_copy(text, lang):
+    text = re.sub(r"([,:;])(?=[a-zA-Zа-яА-ЯёЁ])", r"\1 ", text).replace("сек..", "сек.")
+    if lang == "ru":
+        text = re.sub(r"(нажмите|удерживайте|удерживать|используйте|используете) кнопка активной способности",
+                      r"\1 кнопку активной способности", text, flags=re.IGNORECASE)
+        text = text.replace("нажмите использовать предмет", "нажмите кнопку «Использовать предмет»")
+    return text
+
+
+def numbers(value):
+    # 1/2/3 and 3/2/1 describe different progressions.
+    return set(re.findall(r"\d+(?:\.\d+)?(?:/\d+(?:\.\d+)?)*", value.replace(",", ".")))
+
+
+def sync(cache, offline, check=False):
     def fetch(kind, lang=""):
         path = cache / (kind + ("-" + lang if lang else "") + ".json")
         if not offline:
@@ -80,6 +94,11 @@ def sync(cache, offline):
     aliases = {v: k for k, v in load(DATA / "perk-slug-aliases.json")["aliases"].items()}
     wiki = load(DATA / "perk-descriptions.json")
     bundles = {"perks": {}, "loadout": {}}
+    # Hand-edited summaries belong to the exact bilingual text they describe.
+    previous = {}
+    for group in bundles:
+        path = DATA / ("game-" + group + ".json")
+        previous[group] = load(path) if path.exists() else {}
     names = {}
     fixes = load(DATA / "overrides/game.json")
     curated = {k: load(DATA / ("overrides/" + k + ".json"))["entries"]
@@ -118,36 +137,65 @@ def sync(cache, offline):
             if fix and all(card[l] == fix[l] for l in card):
                 card = {l: fix.get(l + "Fixed", t) for l, t in card.items()}
             for lang, text in card.items():
-                card[lang] = re.sub(r"([,:;])(?=[a-zA-Zа-яА-ЯёЁ])", r"\1 ", text).replace("сек..", "сек.")
+                card[lang] = normalize_copy(text, lang)
             group = "perks" if perk else "loadout"
-            override = curated[group].get(key, {})
+            reviewed = previous[group].get(key, {})
+            same_pair = all(reviewed.get(lang) == card[lang] for lang in ("ru", "en"))
+            if same_pair:
+                card.update((k, v) for k, v in reviewed.items() if k in ("ruCore", "enCore") and v)
+            # A wiki summary can match every number but invert a condition.
+            # Never re-import it over an existing game record, even on a later run.
+            override = {} if reviewed else curated[group].get(key, {})
+            if reviewed and not same_pair:
+                print("Review changed card:", key)
             for lang in ("ru", "en"):
                 full = card[lang]
+                field = lang + "Core"
+                if field in card:
+                    continue
                 summary = override.get(lang)
                 localized = override.get("description" + lang.title())
                 if isinstance(localized, dict):
                     summary = "\n".join(localized.get("core", []))
-                def numbers(value):
-                    return set(re.findall(r"\d+(?:[.,]\d+)?", value.replace(",", ".")))
                 if isinstance(summary, str) and summary and numbers(summary) == numbers(full) and key not in fixes:
-                    card[lang + "Core"] = summary.replace("**", "")
+                    card[field] = summary.replace("**", "")
+                elif perk:
+                    # Keep both perk fields available until editorial review.
+                    card[field] = full
                 elif kind == "addons":
                     # The game's lead paragraph is lore only when emphasis begins later.
                     raw = (ru if lang == "ru" else en)[uid]["description"]
                     intro, sep, body = raw.partition("<br><br>")
                     if sep and "<b>" not in intro and "<b>" in body and "\n" in full and not numbers(intro):
-                        card[lang + "Core"] = full.split("\n", 1)[1]
+                        card[field] = full.split("\n", 1)[1]
             bundles[group][key] = card
         print(kind, len(used))
     end = fetch("versions")
     if any(end[k]["version"] != version for k in KINDS):
         raise ValueError("Patch changed during sync")
-    for key, data in {**bundles, "names": names, "version": version}.items():
+    outputs = {**bundles, "names": names, "version": version}
+    if check:
+        changed = []
+        for key, data in outputs.items():
+            path = DATA / ("game-" + key + ".json")
+            if not path.exists() or load(path) != data:
+                changed.append(path.name)
+        if changed:
+            raise ValueError("Game data differs: " + ", ".join(changed))
+        return
+    for key, data in outputs.items():
         (DATA / ("game-" + key + ".json")).write_text(
             json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("cache", type=Path, nargs="?", help="Read a saved API snapshot offline")
+    parser.add_argument("--check", action="store_true", help="Compare without writing game files")
+    args = parser.parse_args()
     with tempfile.TemporaryDirectory() as tmp:
-        offline = len(sys.argv) == 2
-        sync(Path(sys.argv[1] if offline else tmp), offline)
+        cache = args.cache or Path(tmp)
+        sync(cache, args.cache is not None, check=args.check)
+        if not args.check:
+            # Reuse the same snapshot so a second import cannot silently change the first.
+            sync(cache, True, check=True)

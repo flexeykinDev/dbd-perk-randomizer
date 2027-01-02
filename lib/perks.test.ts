@@ -15,6 +15,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
   getAvailablePool,
+  getRandomPerks,
   getPerkBySlug,
   getPerksByRole,
   getTeachablePerks,
@@ -143,4 +144,10 @@ test("the classifier still produces the tags the shipped data carries", () => {
       `${perk.slug}: the classifier and the shipped tags disagree`,
     );
   }
+});
+
+
+test("a zero-slot weighted roll returns no perks", () => {
+  const favorites = new Set([getPerksByRole("survivor")[0].slug]);
+  assert.deepEqual(getRandomPerks("survivor", 0, undefined, Math.random, favorites), []);
 });

@@ -40,7 +40,7 @@ async function chooseMode(page: Page, option: RegExp) {
 async function boardPerks(page: Page, count = 4): Promise<string[]> {
   await expect(page.locator("[data-perk-card]")).toHaveCount(count);
   return page
-    .locator("[data-perk-card] img[alt]")
+    .locator('[data-perk-card] img[alt]:not([alt=""])')
     .evaluateAll((imgs) => imgs.map((img) => img.getAttribute("alt") ?? ""));
 }
 
@@ -171,7 +171,7 @@ test.describe("DBD randomizer", () => {
     await expect(page.getByRole("dialog").getByAltText("Персонаж", { exact: true })).toBeVisible();
     // RU locale (see playwright.config.ts) shows the translated character
     // name, not the English slug — "Квентин", not "Quentin".
-    await expect(page.getByText("Квентин", { exact: true })).toBeVisible();
+    await expect(page.getByRole("dialog").getByText("Квентин", { exact: true })).toBeVisible();
   });
 
   test("a perk's description text actually arrives and renders", async ({ page }) => {
@@ -187,9 +187,7 @@ test.describe("DBD randomizer", () => {
     // the off-screen ShareCard, and narrowing to the visible modal keeps
     // the assertions about what a person is actually looking at.
     const modal = page.locator(".modal-card");
-    // Core Effect is the default tab; its bullets are the derived summary,
-    // and there are none at all while the placeholder is showing.
-    await expect(modal.getByRole("listitem").first()).not.toBeEmpty();
+    await expect(modal.getByText(/75\/100\/125%/)).toBeVisible();
 
     await modal.getByRole("button", { name: "Подробно" }).click();
     // Real prose rather than a stub — this perk is about med-kits in both
@@ -924,8 +922,8 @@ test.describe("OBS Overlay modal", () => {
     // drifted from the preset, a streamer would size their Browser Source
     // wrong and see a cropped overlay.
     await dialog.getByRole("button", { name: "Настройка в OBS" }).click();
-    await expect(dialog.getByText("1100")).toBeVisible();
-    await expect(dialog.getByText("420")).toBeVisible();
+    await expect(dialog.getByText("1100", { exact: true })).toBeVisible();
+    await expect(dialog.getByText("420", { exact: true })).toBeVisible();
   });
 
   test("the custom dials only appear for the Custom preset, and drive the link", async ({

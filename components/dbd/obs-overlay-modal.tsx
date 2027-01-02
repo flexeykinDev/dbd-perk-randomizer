@@ -144,6 +144,7 @@ export function ObsOverlayModal({
     <AnimatePresence>
       {open && (
         <motion.div
+          transition={{ duration: 0.14 }}
           initial={{ opacity: 0, pointerEvents: "none" }}
           animate={{ opacity: 1, pointerEvents: "auto" }}
           exit={{ opacity: 0, pointerEvents: "none" }}
@@ -155,10 +156,10 @@ export function ObsOverlayModal({
           )}
         >
           <motion.div
-            initial={isPage ? false : { opacity: 0, scale: 0.96, y: 10 }}
+            initial={isPage ? false : { opacity: 0, scale: 0.99, y: 4 }}
             animate={isPage ? undefined : { opacity: 1, scale: 1, y: 0 }}
-            exit={isPage ? undefined : { opacity: 0, scale: 0.96, y: 10 }}
-            transition={{ type: "spring", stiffness: 400, damping: 34 }}
+            exit={isPage ? undefined : { opacity: 0, scale: 0.99, y: 4 }}
+            transition={{ duration: 0.16, ease: [0.2, 0, 0, 1] }}
             onClick={(e) => e.stopPropagation()}
             ref={attachCard}
             {...dialogProps}
@@ -241,6 +242,21 @@ export function ObsOverlayModal({
                   type="button"
                   role="tab"
                   aria-selected={panelTab === tab}
+                  tabIndex={panelTab === tab ? 0 : -1}
+                  onKeyDown={(event) => {
+                    const tabs = Array.from(event.currentTarget.parentElement!.querySelectorAll("button"));
+                    const index = tabs.indexOf(event.currentTarget);
+                    const next = {
+                      ArrowRight: (index + 1) % tabs.length,
+                      ArrowLeft: (index + tabs.length - 1) % tabs.length,
+                      Home: 0,
+                      End: tabs.length - 1,
+                    }[event.key];
+                    if (next === undefined) return;
+                    event.preventDefault();
+                    tabs[next].focus();
+                    tabs[next].click();
+                  }}
                   onClick={(event) => {
                     event.currentTarget.closest(".modal-card")?.scrollTo(0, 0);
                     setPanelTab(tab);

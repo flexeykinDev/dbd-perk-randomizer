@@ -112,11 +112,129 @@
   "boil-over": {
     "ru": "Пока убийца вас несёт: когда убийца падает с высоты не менее 1.2 м, попытки вырваться приносят на 33% больше прогресса; вы вырываетесь на 60/70/80% сильнее; убийца не видит ауры крюков в радиусе 16 м.",
     "en": "You are a battler and do everything to escape a foe's grasp. While being carried by the Killer, the following effects apply: Increases the strength of the Struggle Effects on the Killer from your Wiggling by 60/70/80 %. Suppresses the ability of the Killer to read the Auras of all Hooks within 16 metres. Grants +33 % of your current Wiggle progression upon landing, if the Killer drops from height. \"Buck and Wild,Swing to be free,Your hands just can't keep ahold of me.\" — Kate Denson's \"Boil Over\"",
-    "enFixed": "While carried by the Killer:\nWhenever the Killer falls from at least 1.2m, you gain 33% of your current wiggle progress.\nYour wiggle is 60/70/80% stronger.\nWithin 16m, the Killer cannot see Hook Auras."
+    "enFixed": "While carried by the Killer:\nWhenever the Killer falls from at least 1.25m, you gain 33% of your current wiggle progress.\nYour wiggle is 60/70/80% stronger.\nWithin 16m, the Killer cannot see Hook Auras.",
+    "ruFixed": "Пока убийца вас несёт, вы раскачиваете его на 60/70/80% сильнее, а он не видит ауры крюков в радиусе 16 м.\nПри падении убийцы с высоты не менее 1,25 м вы получаете дополнительно 33% от уже накопленного прогресса сопротивления."
   },
   "sloppy-butcher": {
     "ru": "Когда вы попадаете по выжившему базовой атакой, тот: получает эффект \"Кровотечение\" на 90 сек.; получает эффект \"Травма\" на 90 сек. У выживших с эффектом \"Кровотечение\" прогресс лечения снижается на 15/20/25% быстрее. Травмированные выжившие лечатся медленнее. Кровоточащие выжившие: теряют прогресс лечения, если их не лечат; оставляют больше луж крови.",
     "en": "\"You know where to hit to make them bleed.\" Survivors hit with your vicious Basic Attack suffer from the following effects for 70/80/90 seconds: Inflicts the Haemorrhage and Mangled Status Effects. Modifies the potency of Haemorrhage: Increases the Spawn frequency of Pools of Blood by 50/75/100 %. Increases the Regression rate of partial Healing progression by +25 %. \"It is in its sadistic nature. There is no swift kill as it delights in the obscene spectacle of our agonising suffering.\"",
     "enFixed": "Whenever you damage a Survivor with a basic attack:\nThey gain Hemorrhage for 90s.\nThey gain Mangled for 90s.\nSurvivors with Hemorrhage lose healing progress 15/20/25% faster."
+  },
+  "we-ll-make-it": {
+    "ru": "После того, как вы снимаете выжившего с крюка, вы лечите остальных на 70/80/90% быстрее в течение 100 сек.",
+    "en": "Whenever you unhook a Survivor, for 70/80/90s, you heal other Survivors 100% faster.",
+    "ruFixed": "После того, как вы снимаете выжившего с крюка, вы лечите остальных на 100% быстрее в течение 70/80/90 сек."
+  },
+  "cull-the-weak": {
+    "ru": "Когда вы вешаете на крюк выжившего, которым не одержимы, то получаете жетоны (1).\nПока объект одержимости жив, за каждый жетон остальные выжившие:\nлечатся на 2/2,5/3% медленнее;\nремонтируют на 2/2,5/3% медленнее;\nломают крюки на 2/2,5/3% медленнее.\nОбъект одержимости:\nлечит других выживших на 33% быстрее;\nснимает выживших с крюков на 33 быстрее.",
+    "en": "Whenever you hook a Survivor that is not the Obsession, earn 1 token.\nWhile the Obsession is alive, for each Token:\nOther Survivors heal 2/2.5/3% slower.\nOther Survivors repair 2/2.5/3% slower.\nOther Survivors sabotage Hooks 2/2.5/3% slower.\nThe Obsession:\nHeals other Survivors 33% faster.\nUnhooks other Survivors 33% faster.",
+    "ruFixed": "Когда вы вешаете на крюк выжившего, которым не одержимы, то получаете жетоны (1).\nПока объект одержимости жив, за каждый жетон остальные выжившие:\nлечатся на 2/2,5/3% медленнее;\nремонтируют на 2/2,5/3% медленнее;\nломают крюки на 2/2,5/3% медленнее.\nОбъект одержимости:\nлечит других выживших на 33% быстрее;\nснимает выживших с крюков на 33% быстрее."
+  },
+  "addon:hinami-s-umbrella": {
+    "ru": "В день, когда ее мать жестоко убили, шел дождь.\nУскоряет восстановление после «Прыжка кагунэ» на 10%.",
+    "en": "It was raining the day her mother was viciously taken from her.\nIncreases the amount of time added to the Enraged countdown for each perfectly timed grab-attack by 10 seconds.",
+    "ruFixed": "В день, когда ее мать жестоко убили, шел дождь.\nКаждый идеально выполненный захват добавляет к таймеру ярости на 10 сек. больше."
+  },
+  "addon:kid-s-drawing": {
+    "ru": "Неподписанный рисунок маленького ребенка. Увеличивает количество сна, получаемого за применение способностей сна, на 10 сек.",
+    "en": "An unattributed drawing clearly crafted by a young child. Increases the amount of Sleep gained from attacking with Dream Abilities by 10%.",
+    "ruFixed": "Неподписанный рисунок маленького ребенка. Атаки способностями сна накапливают на 10% больше сна."
+  },
+  "addon:bffs": {
+    "ru": "Неестественно холодное серебряное ожерелье, разделенное на четыре части по числу лучших друзей.\nЗарабатывайте жетоны за попадания по выжившим во время «Дикого бешенства»:второе попадание подряд: 2 жетонаТретье попадание подряд: 3 жетонаЧетвертое попадание подряд: 4 жетонаПятое попадание подряд: 5 жетонов\nКогда на ворота подается питание, если собрано 15 или больше жетонов, получите 6% «Спешки», пока вы не используете «Дикое бешенство».\n«Спешка» повышает скорость передвижения убийцы.",
+    "en": "An unnaturally cold silver necklace split into four, one for each best friend.\nEarn tokens for hitting Survivors during Feral Frenzy:Second chained hit: 2 tokensThird chained hit: 3 tokensFourth chained hit: 4 tokensFifth chained hit: 5 tokens\nOnce the gates are powered, if 15 or more tokens have been collected, gain 6% Haste when not using Feral Frenzy.\nHaste increases Killer movement speed.",
+    "enFixed": "An unnaturally cold silver necklace split into four, one for each best friend.\nEarn tokens for hitting Survivors during Feral Frenzy: Second chained hit: 2 tokens.\nThird chained hit: 3 tokens.\nFourth chained hit: 4 tokens.\nFifth chained hit: 5 tokens.\nOnce the gates are powered, if 15 or more tokens have been collected, gain 6% Haste when not using Feral Frenzy.\nHaste increases Killer movement speed.",
+    "ruFixed": "Неестественно холодное серебряное ожерелье, разделенное на четыре части по числу лучших друзей.\nЗарабатывайте жетоны за попадания по выжившим во время «Дикого бешенства»: второе попадание подряд: 2 жетона.\nТретье попадание подряд: 3 жетона.\nЧетвертое попадание подряд: 4 жетона.\nПятое попадание подряд: 5 жетонов.\nКогда на ворота подается питание, если собрано 15 или больше жетонов, получите 6% «Спешки», пока вы не используете «Дикое бешенство».\n«Спешка» повышает скорость передвижения убийцы."
+  },
+  "addon:mysterious-elixir": {
+    "ru": "Жидкость, выделенная из самого Тумана. Напоминает снадобье, которое пила она, но с некоторыми изменениями.\nПри попадании высасывающей железы в окно на нем появляется метка. Если вы выпрыгиваете в помеченное окно, оно блокируется на 10 сек., после чего метка исчезает. Одновременно может быть отмечено только одно окно.",
+    "en": "A liquid moulded from The Fog itself. Though similar to the concoction she drank, there seem to be slight alterations.\nWhenever you hit a Window with Leeching Gland, it is markedWhenever you vault the marked Window, it is blocked for 10 seconds, then the mark is removed. Only one Window can be marked at a time.",
+    "enFixed": "A liquid moulded from The Fog itself. Though similar to the concoction she drank, there seem to be slight alterations.\nWhenever you hit a Window with Leeching Gland, it is marked.\nWhenever you vault the marked Window, it is blocked for 10 seconds, then the mark is removed. Only one Window can be marked at a time."
+  },
+  "addon:thorny-vines": {
+    "ru": "Густо переплетенные лозы с шипами, укрепляющие своды межпространственных туннелей.\nЗамедляют запечатывание порталов выжившими на 8%. Увеличивают расстояние от портала, на котором способность «Из Бездны» обнаруживает выживших, на 1 м.",
+    "en": "Thick, thorny vines that stretch and reinforce the interdimensional tunnels.\nIncreases time required for Survivors to seal Portals by 8%Increases the distance from Portals at which Survivors can be detected by Of The Abyss by 1 meter.",
+    "enFixed": "Thick, thorny vines that stretch and reinforce the interdimensional tunnels.\nIncreases time required for Survivors to seal Portals by 8%.\nIncreases the distance from Portals at which Survivors can be detected by Of The Abyss by 1 meter.",
+    "ruFixed": "Густо переплетенные лозы с шипами, укрепляющие своды межпространственных туннелей.\nВыжившим требуется на 8% больше времени для запечатывания порталов. Увеличивают расстояние от портала, на котором способность «Из Бездны» обнаруживает выживших, на 1 м."
+  },
+  "hyperfocus": {
+    "ru": "Если вы отлично проходите базовую проверку реакции, то получаете жетоны (1 шт., максимум — 6).\nЗа каждый жетон базовые проверки реакции:\nпроисходят на 4% чаще;\nпроходят на 4% быстрее;\nдают +10/20/30% к прогрессу за отличное прохождение.\nВы потеряете все жетоны, если провалите базовую проверку, пройдете ее хорошо или прекратите ремонт.",
+    "en": "Whenever you hit a great basic Skill Check, you earn 1 Token, up to 6.\nFor each Token, basic Skill Checks:\nAppear 4% more often.\nSpin 4% faster.\nWhenever you hit a great, give 10/20/30% more progress.\nWhenever you miss a basic Skill Check, hit a good Skill Check, or stop healing or repairing, lose all Tokens.",
+    "ruFixed": "Если вы отлично проходите базовую проверку реакции, то получаете жетоны (1 шт., максимум — 6).\nЗа каждый жетон базовые проверки реакции:\nпроисходят на 4% чаще;\nпроходят на 4% быстрее;\nдают +10/20/30% к прогрессу за отличное прохождение.\nВы потеряете все жетоны, если провалите базовую проверку, пройдете ее хорошо или прекратите лечение или ремонт."
+  },
+  "dark-arrogance": {
+    "ru": "Вы совершаете базовые прыжки в окна на 15% быстрее.\nПри успешном попадании ваша базовая атака восстанавливается на 13/14/15% быстрее.\nСлепота, оглушение доской и последствия промаха базовой атакой длятся на 15% дольше.",
+    "en": "You basic-vault Windows 15% faster.\nYour successful basic-attack cooldown is 13/14/15% shorter.\nWhenever you are blinded or Pallet-stunned the duration is 15% longer.",
+    "ruFixed": "Вы совершаете базовые прыжки в окна на 15% быстрее.\nПри успешном попадании ваша базовая атака восстанавливается на 13/14/15% быстрее.\nОслепление и оглушение доской длятся на 15% дольше."
+  },
+  "mad-grit": {
+    "ru": "Когда вы несете выжившего:\nесли промахиваетесь базовой атакой, она перезаряжается на 100% быстрее;\nесли попадаете по выжившему базовой атакой, попытки выжившего у вас в руках освободиться не дают прогресс в течение 2/3/4 сек.",
+    "en": "While carrying a Survivor:\nWhenever you miss a basic-attack, your cooldown is 100% shorter.\nWhenever you damage a Survivor with a basic attack, the carried Survivor gains no wiggle progress for 2/3/4s.",
+    "ruFixed": "Когда вы несете выжившего:\nесли промахиваетесь базовой атакой, время её восстановления сокращается на 100%;\nесли попадаете по выжившему базовой атакой, прогресс сопротивления выжившего у вас в руках останавливается в течение 2/3/4 сек."
+  },
+  "keep-them-waiting": {
+    "ru": "Когда ваша базовая атака наносит урон выжившему, которым вы не одержимы, вы получаете жетоны (1 шт., максимум — 6/7/8).\nЗа каждый жетон ваша успешная базовая атака перезаряжается на 5% быстрее.\nКогда объект одержимости получает урон, вы теряете жетоны (2 шт.).\nЕсли объект одержимости мертв, вы не получаете жетоны.",
+    "en": "Whenever you damage a Survivor who is not the Obsession with a basic-attack, you earn 1 Token, up to 6/7/8.\nFor each Token, your successful basic-attack cooldown is 5% shorter.\nWhenever the Obsession takes damage, lose 2 Tokens.\nWhile the Obsession is dead, you cannot earn Tokens.",
+    "ruFixed": "Когда ваша базовая атака наносит урон выжившему, которым вы не одержимы, вы получаете жетоны (1 шт., максимум — 6/7/8).\nЗа каждый жетон время восстановления после успешной базовой атаки сокращается на 5%.\nКогда объект одержимости получает урон, вы теряете жетоны (2 шт.).\nЕсли объект одержимости мертв, вы не получаете жетоны."
+  },
+  "discordance": {
+    "ru": "Когда в пределах 64/96/128 м от вас генератор чинят не менее 2 выживших, вы получаете уведомление.\nПока ремонтом занято не менее 2 выживших, вы видите его ауру. Если 2 или более выживших перестанут чинить генератор, эффект сохранится еще на 4 сек.",
+    "en": "Within 64/96/128m of you, whenever a Generator is being repaired by at least 2 Survivors, you are alerted.\nWhile that Generator is being repaired by at least 2 Survivors, you see its Aura. When it is no longer being repaired by at least 2 Survivors, this ends after 4s.",
+    "ruFixed": "Когда в пределах 64/96/128 м от вас генератор чинят не менее 2 выживших, вы получаете уведомление.\nПока ремонтом занято не менее 2 выживших, вы видите его ауру. Когда генератор будут чинить меньше 2 выживших, эффект сохранится еще на 4 сек."
+  },
+  "addon:iridescent-button": {
+    "ru": "Будто бы стеклянный значок с символом Легиона, отлитый из самого Тумана. Его теплая поверхность вибрирует от мощи Сущности.\nВо время «Дикого бешенства» все доски, через которые вы особым образом перепрыгиваете, ломаются особым образом.",
+    "en": "A glass-like button molded from The Fog that captures The Legion’s likeness. The surface is warm and reverberating with The Entity's power.\nWhile in Feral Frenzy, whenever you special-vault Pallets, the Pallets special-break. While in Feral Frenzy, during a special-vault you cannot be blinded.",
+    "ruFixed": "Будто бы стеклянный значок с символом Легиона, отлитый из самого Тумана. Его теплая поверхность вибрирует от мощи Сущности.\nВ «Диком бешенстве» особый прыжок через доску ломает её. Во время любого особого прыжка в этом режиме вас нельзя ослепить."
+  },
+  "addon:fragrant-tuft-of-hair": {
+    "ru": "Клок белокурых волос с чьей-то головы. Источает женственный цветочный аромат.\nВ режиме «Воплощение зла»:\nвыжившие получают «Уязвимость». Дальность выпадов увеличивается на 50%.«Удар мясника» становится недоступен.\nВыживших с эффектом «Уязвимость» можно смертельно ранить базовой атакой, даже если они не ранены.",
+    "en": "A tuft of blond hair which was forcefully torn off someone's scalp. Releases hints of feminine floral fragrance.\nIn Evil Incarnate Mode:\nSurvivors are Exposed. Lunge range is increased by 50%. Slaughtering Strike cannot be used.\nExposed survivors will be downed by basic attacks even if uninjured.",
+    "ruFixed": "Клок белокурых волос с чьей-то головы. Источает женственный цветочный аромат.\nВ режиме «Воплощение зла»:\nвыжившие получают «Уязвимость». Дальность выпадов увеличивается на 50%. «Удар мясника» становится недоступен.\nВыживших с эффектом «Уязвимость» можно смертельно ранить базовой атакой, даже если они не ранены."
+  },
+  "addon:framed-newspaper": {
+    "ru": "Однажды она попала в развлекательную рубрику городской газеты, но этого было мало.\nУвеличивает максимальное количество зарядов «Очертя голову» на 6 и скорость их перезарядки на 15%.«Очертя голову» можно использовать при половине заряда.",
+    "en": "She had once made it onto the entertainment section of the city's newspaper but she wanted more.\nIncreases Headlong Flight's charges by 6 and its recharge rate by 15%. Headlong Flight must be at least half-charged to activate.",
+    "ruFixed": "Однажды она попала в развлекательную рубрику городской газеты, но этого было мало.\nУвеличивает максимальное количество зарядов «Очертя голову» на 6 и скорость их перезарядки на 15%. «Очертя голову» можно использовать при половине заряда."
+  },
+  "addon:lorenza-s-remains": {
+    "ru": "Даже ручная птичка пала жертвой кровожадности Красу.\n«Иссушение I» вызывает слепоту.«Иссушение II» замедляет на 4%.\n«Слепота» не дает выжившим видеть ауры.\n«Замедление» снижает скорость передвижения выжившего.",
+    "en": "Even her pet bird would fall victim to the Krasue's thirst for blood.\nLeeched I applies Blindness. Leeched II applies 4% Hindered.\nBlindness prevents Survivors from seeing auras.\nHindered reduces Survivor movement speed.",
+    "ruFixed": "Даже ручная птичка пала жертвой кровожадности Красу.\n«Иссушение I» вызывает слепоту. «Иссушение II» замедляет на 4%.\n«Слепота» не дает выжившим видеть ауры.\n«Замедление» снижает скорость передвижения выжившего."
+  },
+  "addon:obsidian-goblet": {
+    "ru": "Древний на вид кубок, высеченный из куска обсидиана.«Кара обреченных» позволяет особым действием ломать доски и разрушаемые стены. Увеличивает время перезарядки «Кары обреченных» на 20%.",
+    "en": "An ancient looking goblet carved from pure obsidian. You can special-break Pallets and Breakable walls with Punishment of the Damned. Increases Punishment of the Damned's cooldown by 20%.",
+    "ruFixed": "Древний на вид кубок, высеченный из куска обсидиана. «Кара обреченных» позволяет особым действием ломать доски и разрушаемые стены. Увеличивает время перезарядки «Кары обреченных» на 20%."
+  },
+  "addon:burning-man-painting": {
+    "ru": "Схема отеля «Лэйквью». Поверх этого пропитанного виной места нарисованы красные языки пламени. При отсутствии «Кары обреченных» позволяет видеть ауры выживших в радиусе 3 м. в течение 6 сек.",
+    "en": "A diagram of the Lakeview Hotel. Red flames are painted over this place of guilt. When missing Punishment of the Damned, see the auras of Survivors within 3 meters for 6 seconds.",
+    "ruFixed": "Схема отеля «Лэйквью». Поверх этого пропитанного виной места нарисованы красные языки пламени. При промахе «Карой обреченных» позволяет видеть ауры выживших в радиусе 3 м. в течение 6 сек."
+  },
+  "addon:forgotten-videotape": {
+    "ru": "Кассета, на которую записан отдых влюбленных в Сайлент Хилле. Ее оставили в отеле «Лэйквью», несмотря на дорогие воспоминания. Ускоряет распространение «Обрядов осуждения» на 10%.",
+    "en": "A videotape of two lovers vacationing in Silent Hill. Despite its sentimental value, it was left behind in the Lakeview Hotel. Increases the speed at which Punishment of the Damned travels by 10%.",
+    "ruFixed": "Кассета, на которую записан отдых влюбленных в Сайлент Хилле. Ее оставили в отеле «Лэйквью», несмотря на дорогие воспоминания. Повышает скорость распространения «Кары обреченных» на 10%."
+  },
+  "addon:leather-gloves": {
+    "ru": "Перчатки хладнокровного и расчетливого комбинатора. От них веет холодным профессионализмом. Ускоряют перезарядку «Заразного порыва» на 8%.",
+    "en": "Gloves of a cold, calculating schemer. They impart an air of icy professionalism. Decreases the time to recharge Virulent Bound by 8%.",
+    "ruFixed": "Перчатки хладнокровного и расчетливого комбинатора. От них веет холодным профессионализмом. Сокращают время перезарядки «Заразного порыва» на 8%."
+  },
+  "addon:shadow-dance-blood": {
+    "ru": "Символ Онмене-Вивуфо, олицетворяющий темную синергию, отпечатан кровью на колоколе.\nВ режиме невидимости сокращает время, необходимое для базовых прыжков через окна, поломки досок, разрушаемых стен и генераторов, на 60%.",
+    "en": "The Yiwarick symbol, representing dark synergy, is stamped in blood on the body of the Bell.\nWhile Cloaked, you basic-vault Windows, basic-break Pallets and Breakable Walls, and damage Generators 60% faster.",
+    "ruFixed": "Символ Онмене-Вивуфо, олицетворяющий темную синергию, отпечатан кровью на колоколе.\nВ режиме невидимости вы на 60% быстрее перепрыгиваете через окна, ломаете доски и разрушаемые стены и повреждаете генераторы базовым действием."
+  },
+  "addon:shadow-dance-white": {
+    "ru": "Символ Онмене-Вивуфо, олицетворяющий темную синергию, выведен белой краской на колоколе.\nВ режиме невидимости сокращает время, необходимое для базовых прыжков через окна, поломки досок, разрушаемых стен и генераторов, на 40%.",
+    "en": "The Yiwarick symbol, representing dark synergy, is finger-drawn in white ink on the body of the Bell.\nWhile Cloaked, you basic-vault Windows, basic-break Pallets and Breakable Walls, and damage Generators 40% faster.",
+    "ruFixed": "Символ Онмене-Вивуфо, олицетворяющий темную синергию, выведен белой краской на колоколе.\nВ режиме невидимости вы на 40% быстрее перепрыгиваете через окна, ломаете доски и разрушаемые стены и повреждаете генераторы базовым действием."
+  },
+  "addon:sheep-block": {
+    "ru": "Бело-синий деревянный кубик с изображением двух пасущихся овечек и буквы «О». Ускоряет перезарядку будильников на 10%.",
+    "en": "A white and blue wooden block depicting two wooly lamb grazing and the letter \"S\". Increases the Alarm Clocks' cooldown by 10%.",
+    "ruFixed": "Бело-синий деревянный кубик с изображением двух пасущихся овечек и буквы «О». Увеличивает время перезарядки будильников на 10%."
   }
 }

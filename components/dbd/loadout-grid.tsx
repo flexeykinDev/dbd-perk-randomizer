@@ -1,7 +1,8 @@
 "use client";
 
+import { entranceFor, type CardEntrance } from "./card-entrance";
 import { useState, type ReactNode } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import { Copy, X } from "lucide-react";
 import type { Addon, LoadoutPiece, PerkRole } from "@/lib/types";
 import { withBasePath } from "@/lib/asset-path";
@@ -31,6 +32,7 @@ const KIND_LABEL: Record<LoadoutPiece["kind"], { ru: string; en: string }> = {
  *  middle, one Offering slot on the right — instead of a generic card
  *  grid, so a build reads at a glance the same way it does in-game. */
 export function LoadoutGrid({
+  entrance = "classic",
   pieces,
   role,
   language,
@@ -38,6 +40,7 @@ export function LoadoutGrid({
   emptyMessage,
   onCopy,
 }: {
+  entrance?: CardEntrance;
   pieces: LoadoutPiece[];
   role: PerkRole;
   language: "en" | "ru";
@@ -45,6 +48,7 @@ export function LoadoutGrid({
   emptyMessage?: string;
   onCopy: (piece: LoadoutPiece) => void;
 }) {
+  const reduced = useReducedMotion();
   const t = useT();
   const [detailPiece, setDetailPiece] = useState<LoadoutPiece | null>(null);
   const roleColor = ROLE_COLOR[role];
@@ -87,13 +91,13 @@ export function LoadoutGrid({
           phone widths let the 3 differently-sized slot groups reflow into
           a lopsided 2-then-1 layout (Item+Add-ons on one row, Offering
           alone on the next) instead of reading as one clean stack. */}
-      <div className="flex w-full max-w-4xl flex-col items-center justify-center gap-5 rounded-2xl border border-border bg-surface/40 p-4 sm:flex-row sm:flex-wrap sm:items-start sm:gap-8 sm:p-5">
+      <div className="fog-loadout flex w-full max-w-4xl flex-col items-center justify-center gap-5 rounded-2xl border border-border bg-surface/40 p-4 sm:flex-row sm:flex-wrap sm:items-start sm:gap-8 sm:p-5">
         {role === "survivor" ? (
           <SlotGroup
             testId="loadout-slot-item"
             label={t({ ru: "Предмет", en: "Item" })}
           >
-            <PieceSlot
+            <PieceSlot entrance={reduced ? "minimal" : entrance}
               slot={0}
               piece={itemPiece}
               size="lg"
@@ -123,7 +127,7 @@ export function LoadoutGrid({
           label={t({ ru: "Аддоны", en: "Add-ons" })}
         >
           <div className="flex gap-2">
-            <PieceSlot
+            <PieceSlot entrance={reduced ? "minimal" : entrance}
               slot={1}
               piece={addonPieces[0] ?? null}
               size="sm"
@@ -133,7 +137,7 @@ export function LoadoutGrid({
               onOpenDetail={setDetailPiece}
               onCopy={onCopy}
             />
-            <PieceSlot
+            <PieceSlot entrance={reduced ? "minimal" : entrance}
               slot={2}
               piece={addonPieces[1] ?? null}
               size="sm"
@@ -150,7 +154,7 @@ export function LoadoutGrid({
           testId="loadout-slot-offering"
           label={t({ ru: "Подношение", en: "Offering" })}
         >
-          <PieceSlot
+          <PieceSlot entrance={reduced ? "minimal" : entrance}
             slot={3}
             piece={offeringPiece}
             size="lg"
@@ -196,6 +200,7 @@ function SlotGroup({
 type TFn = (text: { ru: string; en: string }) => string;
 
 function PieceSlot({
+  entrance,
   piece,
   size,
   roleColor,
@@ -205,6 +210,7 @@ function PieceSlot({
   onCopy,
   slot = 0,
 }: {
+  entrance: CardEntrance;
   piece: LoadoutPiece | null;
   size: "lg" | "sm";
   /** Position in the row, left to right, purely for the reveal stagger. */
@@ -228,21 +234,7 @@ function PieceSlot({
           {piece ? (
             <motion.div
               key={`${piece.kind}:${piece.slug}`}
-              /* A loadout is assembled, not revealed all at once: each slot
-                 drops in slightly after the one to its left, with a spring
-                 rather than a linear fade so it lands instead of arriving.
-                 The rotation is small on purpose — enough to read as a card
-                 being set down, not enough to notice as a spin. */
-              initial={{ opacity: 0, scale: 0.62, y: -14, rotate: -7 }}
-              animate={{ opacity: 1, scale: 1, y: 0, rotate: 0 }}
-              exit={{ opacity: 0, scale: 0.86, y: 8, transition: { duration: 0.14 } }}
-              transition={{
-                type: "spring",
-                stiffness: 430,
-                damping: 27,
-                mass: 0.7,
-                delay: slot * 0.075,
-              }}
+              {...entranceFor(entrance, slot)}
               role="button"
               tabIndex={0}
               /* What a piece actually is, published on the element itself.
@@ -280,16 +272,6 @@ function PieceSlot({
                 roleColor.hoverBorder,
               )}
             >
-              <motion.span
-                aria-hidden
-                className={cn(
-                  "pointer-events-none absolute inset-0 rounded-xl",
-                  roleColor.glow,
-                )}
-                initial={{ opacity: 0.55 }}
-                animate={{ opacity: 0 }}
-                transition={{ duration: 0.55, delay: slot * 0.075, ease: "easeOut" }}
-              />
               {isNewLoadoutPiece(piece) && (
                 <span className="absolute top-0.5 left-0.5 z-10 rounded-full bg-black/60 px-1 py-px text-micro font-bold text-white/90 shadow">
                   {t({ ru: "НОВОЕ", en: "NEW" })}
@@ -381,24 +363,12 @@ function PowerSlot({
             className="size-24 rounded-xl border-2 border-dashed border-border/50 bg-background/30 sm:size-28 lg:size-32"
           />
         )}
-        {portrait && (
-          <span
-            className={cn(
-              "absolute -right-2 -bottom-2 flex size-9 items-center justify-center overflow-hidden rounded-full border-2 bg-surface shadow-md",
-              roleColor.border,
-            )}
-          >
-            {/* eslint-disable-next-line @next/next/no-img-element -- next/image ignores basePath for unoptimized runtime src, see lib/asset-path.ts */}
-            <img
-              src={withBasePath(portrait)}
-              alt=""
-              aria-hidden
-              className="size-full object-cover"
-            />
-          </span>
-        )}
       </div>
-      <span className="w-24 text-center text-body leading-tight text-foreground sm:w-28 lg:w-32">
+      <span className="power-owner">
+        {portrait && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={withBasePath(portrait)} className={cn("character-face border", roleColor.border)} alt="" />
+        )}
         {character ? getCharacterName(character, language) : " "}
       </span>
     </div>
@@ -480,7 +450,13 @@ function LoadoutDetailModal({
                     <span className={cn("font-medium", roleColor.text)}>
                       {t(KIND_LABEL[piece.kind])}
                     </span>
-                    {character && <span className="text-muted">· {getCharacterName(character, language)}</span>}
+                    {character && <span className="flex items-center gap-2 text-muted">
+                      {getCharacterPortrait(character) && (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img src={withBasePath(getCharacterPortrait(character)!)} className="character-face" alt="" />
+                      )}
+                      {getCharacterName(character, language)}
+                    </span>}
                     {itemType && (
                       <span className="text-muted">
                         ·{" "}

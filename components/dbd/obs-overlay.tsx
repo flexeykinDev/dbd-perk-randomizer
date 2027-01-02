@@ -1,5 +1,7 @@
 "use client";
 
+import { fogPosition } from "@/lib/use-obs-mode";
+
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { entranceMotion } from "@/lib/obs-entrance";
@@ -245,6 +247,7 @@ export function ObsOverlay() {
     state?.perks.filter((p) => pieceKind(p.slug) === "perk") ?? [];
   const loadoutPieces =
     state?.perks.filter((p) => pieceKind(p.slug) !== "perk") ?? [];
+  const autoFog = !usePositions && options.frame === "fog";
   const hasBothGroups = perkPieces.length > 0 && loadoutPieces.length > 0;
 
   function renderCard(
@@ -261,7 +264,7 @@ export function ObsOverlay() {
         // The only handle on the rendered overlay. Nothing could address a
         // piece before this, which is why the surface that goes out live on
         // a stream was the one with no test looking at it.
-        data-obs-piece={perk.slug}
+        data-obs-piece={perk.slug} data-frame={options.frame}
         /* A reel provides its own motion — the strip scrolling and braking IS
            the entrance. Letting the `spin` entrance also translate the whole
            card means two vertical motions at once, and the wells visibly
@@ -286,7 +289,12 @@ export function ObsOverlay() {
         {/* A chosen frame REPLACES this plate rather than stacking on it —
             a reel well inside a black rounded rectangle reads as two boxes,
             not as a machine. See ObsCardFrame. */}
-        {options.frame === "plain" ? (
+        {options.frame === "fog" ? (
+          <span className="fog-medallion" style={{ width: iconSize + 14, height: iconSize + 14 }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={withBasePath(perk.icon)} alt={perk.name[state!.language]} width={iconSize} height={iconSize} />
+          </span>
+        ) : options.frame === "plain" ? (
         <span
           // Soft, low-contrast card instead of a bright neon-style ring —
           // a thin translucent border plus a subtle drop shadow for depth,
@@ -376,7 +384,7 @@ export function ObsOverlay() {
         // (see globals.css) — visibility, unlike display:none, lets a
         // descendant opt back in even while an ancestor is hidden.
         "obs-overlay-root fixed inset-0 overflow-hidden p-4",
-        usePositions ? "" : "flex flex-col items-center justify-center",
+        usePositions || autoFog ? "" : "flex flex-col items-center justify-center",
       )}
       style={
         usePositions
@@ -408,10 +416,10 @@ export function ObsOverlay() {
             en: "Waiting for a build from the main site…",
           })}
         </p>
-      ) : usePositions ? (
+      ) : usePositions || autoFog ? (
         <AnimatePresence mode="popLayout">
           {state.perks.map((perk, index) =>
-            renderCard(perk, index, options.positions![index]),
+            renderCard(perk, index, autoFog ? fogPosition(index, state.perks.length, perkPieces.length) : options.positions![index]),
           )}
         </AnimatePresence>
       ) : (

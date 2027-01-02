@@ -45,7 +45,7 @@ test("every background parses", () => {
 });
 
 test("every frame parses", () => {
-  for (const frame of ["plain", "ritual", "slots"] as const) {
+  for (const frame of ["plain", "ritual", "slots", "fog"] as const) {
     assert.equal(optionsFor(`?frame=${frame}`).frame, frame);
   }
 });

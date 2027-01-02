@@ -157,6 +157,10 @@ Steam news API and flags any BHVR patch newer than the last scrape in the PR.
 Corrections go in `data/overrides/perks.json`, which the next scrape bakes in
 and which stops mattering once the wiki agrees.
 
+For a game patch, follow the [data update runbook](docs/game-data-updates.md).
+It covers the bilingual game bundles, exact-source corrections, and the checks
+to run before merging.
+
 ### OBS sync
 
 OBS renders a browser source in its own Chromium profile, with no

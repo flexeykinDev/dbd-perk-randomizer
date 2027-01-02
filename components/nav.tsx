@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Dices, ArrowLeft } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { useT } from "@/lib/i18n";
 import { useIsObsMode } from "@/lib/use-obs-mode";
 import { ClockLink } from "./clock-link";
@@ -17,7 +17,7 @@ export function Nav() {
   if (isObsMode) return null;
 
   return (
-    <header className="border-b border-border/60">
+    <header className="fog-nav border-b border-border/60">
       {/* Tighter on a phone. This bar was 137px of an 844px screen — a sixth
           of the first view, for a wordmark and three controls — because the
           padding and the gap were both tuned at desktop width. */}
@@ -29,8 +29,11 @@ export function Nav() {
           href="/"
           className="tap flex items-center gap-2 text-control font-semibold text-foreground"
         >
-          <Dices className="size-5 text-accent" strokeWidth={2} />
-          {t({ ru: "Рандомайзер перков DBD", en: "DBD Perk Randomizer" })}
+          <svg width="32" height="36" viewBox="0 0 32 36" aria-hidden fill="currentColor" className="text-accent">
+            <path d="M3 32 7 6l5-3-3 15 1 1-3 11zm8 3 4-28 5-6-2 16-2 1-1 13zm9-4 3-24 5-3-1 9-2 2-1 13z"/>
+            <path d="m0 12 32 10-3 3L1 15z"/>
+          </svg>
+          <span className="fog-brand">DBD <b>Randomizer</b></span>
         </Link>
         <div className="flex items-center gap-2">
           <a

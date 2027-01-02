@@ -121,6 +121,9 @@ export function createChatDispatcher(
   onMessage?: (user: string, text: string, roles: TwitchSenderRoles) => void,
 ): (rawLine: string) => ChatLineOutcome {
   const privmsgMarker = ` PRIVMSG #${channel} :`;
+  // Keep the replay window across socket reconnects. Identical message text
+  // with different IDs still represents separate chat messages.
+  const recentIds = new Set<string>();
   const matchers = commands.map((command) => ({
     command,
     re: new RegExp(`^${escapeRegExp(command.trigger.toLowerCase())}(?:\\s+(.*))?$`, "i"),
@@ -135,8 +138,13 @@ export function createChatDispatcher(
     if (rawLine.startsWith("PING")) return "pong";
 
     const { tags, rest: line } = parseTags(rawLine);
-    const markerIndex = line.indexOf(privmsgMarker);
-    if (markerIndex === -1) return "ignored";
+    const markerIndex = line.indexOf(" ");
+    if (markerIndex < 1 || !line.startsWith(privmsgMarker, markerIndex)) return "ignored";
+    if (tags.id) {
+      if (recentIds.has(tags.id)) return "ignored";
+      recentIds.add(tags.id);
+      if (recentIds.size > 1024) recentIds.delete(recentIds.values().next().value!);
+    }
     const text = line.slice(markerIndex + privmsgMarker.length).trim();
     const roles = rolesFromTags(tags);
 
@@ -157,24 +165,21 @@ export function createChatDispatcher(
       }
     }
 
-    let outcome: ChatLineOutcome = "no-match";
     for (const matcher of matchers) {
       const match = text.match(matcher.re);
       if (!match) continue;
-      if (!hasPermission(roles, matcher.command.permission)) {
-        outcome = "denied";
-        continue;
-      }
+      // If two settings use the same trigger, the first one owns the line,
+      // including its permission and cooldown checks.
+      if (!hasPermission(roles, matcher.command.permission)) return "denied";
       const at = now();
       if (at - matcher.lastTriggerAt < matcher.command.cooldownMs) {
-        outcome = "cooling-down";
-        continue;
+        return "cooling-down";
       }
       matcher.lastTriggerAt = at;
       matcher.command.onTrigger(match[1]?.trim() ?? "", roles);
-      outcome = "triggered";
+      return "triggered";
     }
-    return outcome;
+    return "no-match";
   };
 }
 
@@ -200,6 +205,7 @@ export function connectTwitchChat(options: TwitchChatOptions): () => void {
     ws = socket;
 
     socket.onopen = () => {
+      if (stopped || ws !== socket) return;
       const anonNick = `justinfan${Math.floor(10000 + Math.random() * 90000)}`;
       socket.send("CAP REQ :twitch.tv/tags");
       socket.send(`NICK ${anonNick}`);
@@ -210,16 +216,23 @@ export function connectTwitchChat(options: TwitchChatOptions): () => void {
     socket.onmessage = (event) => {
       const raw = typeof event.data === "string" ? event.data : "";
       for (const rawLine of raw.split("\r\n")) {
+        if (stopped || ws !== socket) return;
+        if (rawLine === ":tmi.twitch.tv RECONNECT") {
+          socket.close();
+          return;
+        }
         if (handleLine(rawLine) === "pong") socket.send("PONG :tmi.twitch.tv");
       }
     };
 
     socket.onerror = () => {
+      if (stopped || ws !== socket) return;
       options.onStateChange("error");
     };
 
     socket.onclose = () => {
-      if (stopped) return;
+      if (stopped || ws !== socket) return;
+      ws = null;
       // A clean toggle-off sets `stopped` before calling ws.close(), so any
       // close event that reaches here is unexpected (network blip, Twitch
       // restarting the connection, etc.) — reconnect rather than going

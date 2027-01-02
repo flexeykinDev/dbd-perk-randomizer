@@ -231,10 +231,11 @@ export function useObsOverlayOptions(open: boolean) {
       (positions ?? DEFAULT_SLOT_POSITIONS)[index] ?? DEFAULT_SLOT_POSITIONS[index],
     characterPositionOrDefault: characterPosition ?? DEFAULT_CHARACTER_POSITION,
 
-    dragSlot(index: number, clientX: number, clientY: number) {
+    dragSlot(index: number, clientX: number, clientY: number, initial?: ObsIconPosition[]) {
       const pos = clientToPercent(clientX, clientY);
       setPositions((prev) => {
-        const base = prev ? [...prev] : [...DEFAULT_SLOT_POSITIONS];
+        const base = [...(prev ?? DEFAULT_SLOT_POSITIONS)];
+        if (!prev && initial) base.splice(0, initial.length, ...initial);
         base[index] = pos;
         return base;
       });
@@ -338,6 +339,7 @@ export const MAX_PREVIEW_SLOTS = DEFAULT_SLOT_POSITIONS.length;
  *  filtered 7-item one puts every piece after a hidden one at the position
  *  dragged for a different piece. */
 export interface PreviewPiece {
+  kind?: "item" | "addon" | "offering";
   slug: string;
   icon: string;
   name: { en: string; ru: string };
